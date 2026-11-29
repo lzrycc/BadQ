@@ -123,8 +123,29 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       - if: steps.guard.outputs.enabled == 'true'
-        name: Deploy Workers
-        run: npm run deploy:workers
+        name: Deploy contact worker (required)
+        run: npx wrangler deploy -c workers/contact-worker/wrangler.toml
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - if: steps.guard.outputs.enabled == 'true'
+        name: Deploy ai worker (needs R2 enabled)
+        continue-on-error: true
+        run: npx wrangler deploy -c workers/ai-worker/wrangler.toml
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - if: steps.guard.outputs.enabled == 'true'
+        name: Deploy admin worker (needs R2 enabled)
+        continue-on-error: true
+        run: npx wrangler deploy -c workers/admin-worker/wrangler.toml
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - if: steps.guard.outputs.enabled == 'true'
+        name: Deploy automation worker (needs R2 enabled)
+        continue-on-error: true
+        run: npx wrangler deploy -c workers/automation-worker/wrangler.toml
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
