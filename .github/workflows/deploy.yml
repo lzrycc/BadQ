@@ -218,13 +218,14 @@ jobs:
           fi
           echo "Zone badq.com id: $ZONE_ID"
 
-          # Remove only address records (A/AAAA/CNAME) at a name; keep MX/TXT/CAA/NS intact.
-          clear_addr_records() {
-            local name="$1" rec_id rec_type rec_content
+          # Remove address records (A/AAAA/CNAME) at a name whose content differs
+          # from $2 (keep MX/TXT/CAA/NS and already-correct records intact).
+          clear_conflicting_records() {
+            local name="$1" keep="$2" rec_id rec_type rec_content
             curl -s "${AUTH[@]}" "$CF_API/zones/$ZONE_ID/dns_records?name=$name&per_page=100" -o /tmp/recs.json
-            jq -r '.result[]? | select(.type=="A" or .type=="AAAA" or .type=="CNAME") | "\(.id)\t\(.type)\t\(.content)"' /tmp/recs.json |
+            jq -r '.result[]? | select(.type=="A" or .type=="AAAA" or .type=="CNAME") | select(.content != $keep) | "\(.id)\t\(.type)\t\(.content)"' --arg keep "$keep" /tmp/recs.json |
             while IFS=$'\t' read -r rec_id rec_type rec_content; do
-              echo "Removing old $name record: $rec_type -> $rec_content"
+              echo "Removing conflicting $name record: $rec_type -> $rec_content"
               curl -s -X DELETE "${AUTH[@]}" "$CF_API/zones/$ZONE_ID/dns_records/$rec_id" -o /dev/null
             done
           }
@@ -247,7 +248,7 @@ jobs:
           }
 
           # 2. Bind badq.com (apex) to the Pages project and cut DNS over to it
-          clear_addr_records badq.com
+          clear_conflicting_records badq.com badq.pages.dev
           HTTP_CODE=$(curl -s -o /tmp/pd.json -w "%{http_code}" -X POST "${AUTH[@]}" \
             "$CF_API/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/badq/domains" -d '{"name":"badq.com"}')
           if [ "$HTTP_CODE" != "200" ]; then
@@ -262,31 +263,39 @@ jobs:
           fi
           ensure_cname badq.com badq.pages.dev
 
-          # 3. Attach assets.badq.com to the badq-assets R2 bucket
-          clear_addr_records assets.badq.com
-          HTTP_CODE=$(curl -s -o /tmp/r2d.json -w "%{http_code}" -X POST "${AUTH[@]}" \
-            "$CF_API/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets/badq-assets/domains/custom" \
-            -d "{\"domain\":\"assets.badq.com\",\"enabled\":true,\"zoneId\":\"$ZONE_ID\"}")
-          if [ "$HTTP_CODE" != "200" ]; then
-            if ! jq -e '.errors[]?.message | test("already|exist|duplicate"; "i")' /tmp/r2d.json >/dev/null 2>&1; then
-              echo "ERROR: R2 custom domain attach returned HTTP $HTTP_CODE"
-              cat /tmp/r2d.json
-              exit 1
+          # 3. Attach assets.badq.com to the badq-assets R2 bucket.
+          #    If already attached, leave DNS untouched (the auto-created record
+          #    is correct; deleting it would break the fallback logic below).
+          R2D_STATUS=$(curl -s -o /tmp/r2d_get.json -w "%{http_code}" "${AUTH[@]}" \
+            "$CF_API/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets/badq-assets/domains/custom/assets.badq.com")
+          if [ "$R2D_STATUS" = "200" ]; then
+            echo "R2 custom domain assets.badq.com already attached; leaving DNS untouched"
+          else
+            clear_conflicting_records assets.badq.com __never_matches__
+            HTTP_CODE=$(curl -s -o /tmp/r2d.json -w "%{http_code}" -X POST "${AUTH[@]}" \
+              "$CF_API/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets/badq-assets/domains/custom" \
+              -d "{\"domain\":\"assets.badq.com\",\"enabled\":true,\"zoneId\":\"$ZONE_ID\"}")
+            if [ "$HTTP_CODE" != "200" ]; then
+              if ! jq -e '.errors[]?.message | test("already|exist|duplicate"; "i")' /tmp/r2d.json >/dev/null 2>&1; then
+                echo "ERROR: R2 custom domain attach returned HTTP $HTTP_CODE"
+                cat /tmp/r2d.json
+                exit 1
+              fi
+              echo "R2 custom domain assets.badq.com already attached"
+            else
+              echo "R2 custom domain assets.badq.com attached"
             fi
-            echo "R2 custom domain assets.badq.com already attached"
-          else
-            echo "R2 custom domain assets.badq.com attached"
-          fi
-          # The attach call normally auto-creates the DNS record for in-account zones.
-          # Wait briefly, then fall back to a proxied CNAME to the account's R2 S3
-          # endpoint if it did not.
-          sleep 15
-          assets_rec=$(curl -s "${AUTH[@]}" "$CF_API/zones/$ZONE_ID/dns_records?name=assets.badq.com" | jq -r '.result[0].id // empty')
-          if [ -z "$assets_rec" ]; then
-            echo "assets.badq.com DNS record not auto-created; creating fallback CNAME"
-            ensure_cname assets.badq.com "${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
-          else
-            echo "assets.badq.com DNS record present (id $assets_rec)"
+            # The attach call normally auto-creates the DNS record for in-account zones.
+            # Wait briefly, then fall back to a proxied CNAME to the account's R2 S3
+            # endpoint if it did not.
+            sleep 15
+            assets_rec=$(curl -s "${AUTH[@]}" "$CF_API/zones/$ZONE_ID/dns_records?name=assets.badq.com" | jq -r '.result[0].id // empty')
+            if [ -z "$assets_rec" ]; then
+              echo "assets.badq.com DNS record not auto-created; creating fallback CNAME"
+              ensure_cname assets.badq.com "${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+            else
+              echo "assets.badq.com DNS record present (id $assets_rec)"
+            fi
           fi
 
           # 4. Purge zone cache so stale old-site responses are dropped
