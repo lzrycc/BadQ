@@ -55,10 +55,10 @@ const metadata = {
 };
 
 const defaultVisuals: Record<string, string> = {
-  'black-luxury-underwear-set': 'https://assets.badq.com/images/badq/products/sup-series/jungle-mandala-exotic-lace-set-app-1-1200w.webp',
-  'classic-lace-garter-belt': 'https://assets.badq.com/images/badq/products/badq-classic-lace-garter-belt.webp',
-  'garter-belt-stockings-pro-set': 'https://assets.badq.com/images/badq/products/badq-garter-belt-stockings-pro-set-front.webp',
-  'lingerie-care-kit': 'https://assets.badq.com/images/badq/products/badq-electric-pump.webp',
+  'black-luxury-underwear-set': 'https://assets.badq.com/images/badq/products/sup-series/sup-jungle-mandala-app-1-1200w.webp',
+  'classic-lace-garter-belt': 'https://assets.badq.com/images/badq/products/sup-series/sup-ocean-voyager-1-1200w.webp',
+  'garter-belt-stockings-pro-set': 'https://assets.badq.com/images/badq/products/sup-series/sup-ocean-voyager-2-1200w.webp',
+  'lingerie-care-kit': 'https://assets.badq.com/images/badq/products/badq-electric-pump-768w.webp',
 };
 const rawVisuals = ((productVisualsData as any)?.visuals || []) as Array<{ id: string; image: string }>;
 const yamlVisuals = Object.fromEntries(rawVisuals.map((v) => [v.id, v.image]).filter(([, img]) => img));
@@ -71,7 +71,7 @@ const defaultUseCases = [
     scenario: 'A customer wants beautiful, comfortable lingerie for everyday confidence.',
     solution: 'The Black Luxury Underwear Set pairs soft stretch lace with an adjustable, forgiving fit.',
     products: ['Black Luxury Underwear Set', 'Classic Lace Garter Belt', 'Lingerie Care Kit'],
-    img: 'https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/sup-cheetah-surge-1-1200w.webp',
   },
   {
     title: 'Silk Nightwear',
@@ -79,7 +79,7 @@ const defaultUseCases = [
     scenario: 'A customer plans a romantic weekend away and wants elegant sleepwear.',
     solution: 'The Dark Turquoise Silk Nightdress feels incredible against the skin and packs beautifully for travel.',
     products: ['Dark Turquoise Silk Nightdress', 'Ruffle Bloom Silk Chemise', 'Classic Satin Nightshirt'],
-    img: 'https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/sup-touring-1-1200w.webp',
   },
   {
     title: 'Sensual Loungewear',
@@ -87,7 +87,7 @@ const defaultUseCases = [
     scenario: 'A customer wants comfortable loungewear that still feels special.',
     solution: 'The Flowing Lotus Lace Bodysuit combines four-way stretch with delicate lace detailing.',
     products: ['Flowing Lotus Lace Bodysuit', 'Soft Breeze Sheer Babydoll', 'Mini Lace Bra & Panty Set'],
-    img: 'https://assets.badq.com/images/badq/products/sup-series/flowing-lotus-lace-bodysuit-1-1200w.webp',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/sup-flowing-lotus-1-1200w.webp',
   },
   {
     title: 'Statement Nights',
@@ -95,7 +95,7 @@ const defaultUseCases = [
     scenario: 'A customer wants a show-stopping piece for an anniversary night.',
     solution: 'The Midnight Ruffle Strappy Set delivers dramatic strappy detailing with adjustable hardware.',
     products: ['Midnight Ruffle Strappy Set', 'Giant Bow Babydoll Set', 'Open-Fishnet Bodystocking'],
-    img: 'https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/sup-leviathan-wake-1-1200w.webp',
   },
 ];
 const rawCases = ((useCasesData as any)?.cases || []) as Array<{
@@ -155,12 +155,16 @@ const faqLd = faqItems.map((f: { q: string; a: string }) => ({ question: f.q, an
 const faqCategories = [{ id: 'lingerie', label: t('faq.tab.lingerie') || 'Lingerie Sets' }];
 
 const catalogCategoryKeys = [
-  'lingerie-sets',
-  'babydolls-slips',
-  'teddies-bodysuits',
-  'silk-nightwear',
-  'garters-hosiery',
-  'bodystockings',
+  'lingerie',
+  'corsets',
+  'bras',
+  'swim',
+  'dresses',
+  'clubwear',
+  'costumes',
+  'plus-size',
+  'clothing',
+  'shoes',
   'accessories',
 ];
 const catalogCategories = catalogCategoryKeys.map((key) => ({
@@ -191,19 +195,19 @@ const categoryCards: CategoryCard[] = catalogCategoryKeys
 const moodCards = [
   {
     slug: 'romance-honeymoon',
-    img: 'https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/sup-touring-1-1200w.webp',
   },
   {
     slug: 'bold-provocative',
-    img: 'https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/sup-leviathan-wake-1-1200w.webp',
   },
   {
     slug: 'everyday-comfort',
-    img: 'https://assets.badq.com/images/badq/products/sup-series/dolphin-wave-silk-chemise-1-1200w.webp',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/sup-dolphin-wave-app-1-1200w.webp',
   },
   {
     slug: 'exotic-prints',
-    img: 'https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/sup-cheetah-surge-1-1200w.webp',
   },
 ].map((m) => ({ ...m, label: t('home.series.' + m.slug) || m.slug.replace(/-/g, ' ') }));
 ---
@@ -314,7 +318,7 @@ const moodCards = [
                   </a>
                 ) : (
                   <a
-                    href={lh(act.href || '/lingerie-sets')}
+                    href={lh(act.href || '/lingerie')}
                     class="inline-flex items-center gap-2 px-8 py-4 border border-white/20 text-white/80 font-medium rounded-full hover:bg-white/10 hover:text-white transition-all backdrop-blur-sm"
                   >
                     {act.text || 'Explore Lingerie Sets'}
@@ -333,7 +337,7 @@ const moodCards = [
                     <span class="text-lg">→</span>
                   </a>
                   <a
-                    href={lh('/lingerie-sets')}
+                    href={lh('/lingerie')}
                     class="inline-flex items-center gap-2 px-8 py-4 border border-white/20 text-white/80 font-medium rounded-full hover:bg-white/10 hover:text-white transition-all backdrop-blur-sm"
                   >
                     {t('home.preview.title') || 'Explore Lingerie Sets'}
@@ -414,7 +418,7 @@ const moodCards = [
         <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
           {
             t('home.categorySection.desc') ||
-              'Seven categories, one standard — premium fabrics and hand-inspected quality in every piece.'
+              'Eleven categories, one standard — premium fabrics and hand-inspected quality in every piece.'
           }
         </p>
       </div>
@@ -615,12 +619,12 @@ const moodCards = [
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         <a
-          href={lh('/lingerie-sets')}
+          href={lh('/lingerie')}
           class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
         >
           <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-cyan-50 flex items-center justify-center p-8">
             <div
-              class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp')] bg-contain bg-center bg-no-repeat group-hover:scale-105 transition-transform duration-700"
+              class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/sup-cheetah-surge-1-1200w.webp')] bg-contain bg-center bg-no-repeat group-hover:scale-105 transition-transform duration-700"
             >
             </div>
           </div>
@@ -650,7 +654,7 @@ const moodCards = [
         >
           <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-gray-50 flex items-center justify-center p-8">
             <div
-              class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/badq-electric-pump.webp')] bg-contain bg-center bg-no-repeat group-hover:scale-105 transition-transform duration-700"
+              class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/badq-electric-pump-768w.webp')] bg-contain bg-center bg-no-repeat group-hover:scale-105 transition-transform duration-700"
             >
             </div>
           </div>
@@ -784,7 +788,7 @@ const moodCards = [
           class="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-blue-100 to-cyan-100 group cursor-pointer"
         >
           <div
-            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/tropical-breeze-sheer-babydoll-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
+            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/sup-tropical-breeze-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
           >
           </div>
         </div>
@@ -792,7 +796,7 @@ const moodCards = [
           class="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-blue-100 to-sky-100 group cursor-pointer"
         >
           <div
-            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
+            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/sup-cheetah-surge-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
           >
           </div>
         </div>
@@ -800,7 +804,7 @@ const moodCards = [
           class="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-cyan-100 to-teal-100 group cursor-pointer"
         >
           <div
-            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
+            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/sup-touring-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
           >
           </div>
         </div>
@@ -808,7 +812,7 @@ const moodCards = [
           class="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-sky-100 to-blue-100 group cursor-pointer"
         >
           <div
-            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
+            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/sup-leviathan-wake-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
           >
           </div>
         </div>
@@ -1050,7 +1054,7 @@ const moodCards = [
               <img
                 src={
                   card.image ||
-                  'https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp'
+                  'https://assets.badq.com/images/badq/products/sup-series/sup-touring-1-1200w.webp'
                 }
                 alt={card.title || 'BadQ technology'}
                 class="w-full h-full object-cover"
@@ -1089,7 +1093,7 @@ const moodCards = [
       <div class="bg-white border border-gray-200 rounded-2xl hover:shadow-md transition-shadow overflow-hidden">
         <div
           class="h-36 bg-cover bg-center"
-          style="background-image: url('https://assets.badq.com/images/badq/hero/badq-hero-design-concept.webp')"
+          style="background-image: url('https://assets.badq.com/images/badq/hero/badq-hero-design-concept-480w.webp')"
         >
         </div>
         <div class="p-6">
@@ -1107,7 +1111,7 @@ const moodCards = [
       <div class="bg-white border border-gray-200 rounded-2xl hover:shadow-md transition-shadow overflow-hidden">
         <div
           class="h-36 bg-cover bg-center"
-          style="background-image: url('https://assets.badq.com/images/badq/products/sup-series/medusa-glow-sheer-lace-set-1-1200w.webp')"
+          style="background-image: url('https://assets.badq.com/images/badq/products/sup-series/sup-medusa-glow-1-1200w.webp')"
         >
         </div>
         <div class="p-6">
@@ -1125,7 +1129,7 @@ const moodCards = [
       <div class="bg-white border border-gray-200 rounded-2xl hover:shadow-md transition-shadow overflow-hidden">
         <div
           class="h-36 bg-cover bg-center"
-          style="background-image: url('https://assets.badq.com/images/badq/categories/badq-rescue-operations.webp')"
+          style="background-image: url('https://assets.badq.com/images/badq/categories/badq-rescue-operations-768w.webp')"
         >
         </div>
         <div class="p-6">
@@ -1159,7 +1163,7 @@ const moodCards = [
         >
           <div
             class="h-48 md:h-auto md:w-48 shrink-0 bg-cover bg-center"
-            style="background-image: url('https://assets.badq.com/images/badq/why/badq-quality-test.webp')"
+            style="background-image: url('https://assets.badq.com/images/badq/why/badq-quality-test-300w.webp')"
           >
           </div>
           <div class="p-6">
@@ -1201,7 +1205,7 @@ const moodCards = [
         >
           <div
             class="h-48 md:h-auto md:w-48 shrink-0 bg-cover bg-center"
-            style="background-image: url('https://assets.badq.com/images/badq/why/badq-warranty.webp')"
+            style="background-image: url('https://assets.badq.com/images/badq/factory/badq-production-department-1200w.webp')"
           >
           </div>
           <div class="p-6">
@@ -1255,7 +1259,7 @@ const moodCards = [
       <div class="grid md:grid-cols-3 gap-6">
         <div class="relative group overflow-hidden rounded-2xl aspect-[4/3]">
           <img
-            src="https://assets.badq.com/images/badq/lifestyle/badq-lifestyle-1.webp"
+            src="https://assets.badq.com/images/badq/news/badq-outdoor-events-768w.webp"
             alt={t('home.lifestyle.altSup') || 'BadQ lingerie worn with confidence'}
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
@@ -1403,7 +1407,7 @@ const moodCards = [
     <div class="grid md:grid-cols-3 gap-6">
       <div class="rounded-2xl overflow-hidden aspect-[4/3]">
         <img
-          src="https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp"
+          src="https://assets.badq.com/images/badq/products/sup-series/sup-touring-1-1200w.webp"
           alt={t('home.alt.community1') || 'Lingerie Set'}
           class="w-full h-full object-cover"
           loading="lazy"
@@ -1411,7 +1415,7 @@ const moodCards = [
       </div>
       <div class="rounded-2xl overflow-hidden aspect-[4/3]">
         <img
-          src="https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp"
+          src="https://assets.badq.com/images/badq/products/sup-series/sup-cheetah-surge-1-1200w.webp"
           alt={t('home.alt.community2') || 'Customer moment'}
           class="w-full h-full object-cover"
           loading="lazy"
@@ -1419,7 +1423,7 @@ const moodCards = [
       </div>
       <div class="rounded-2xl overflow-hidden aspect-[4/3]">
         <img
-          src="https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp"
+          src="https://assets.badq.com/images/badq/products/sup-series/sup-touring-1-1200w.webp"
           alt={t('home.alt.community3') || 'BadQ Dark Turquoise Silk Nightdress'}
           class="w-full h-full object-cover"
           loading="lazy"
@@ -1472,7 +1476,7 @@ const moodCards = [
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <div class="rounded-xl overflow-hidden bg-gray-100 aspect-[4/3]">
             <img
-              src="https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp"
+              src="https://assets.badq.com/images/badq/products/sup-series/sup-touring-1-1200w.webp"
               alt={t('home.community.altOceanVoyager') || 'BadQ Dark Turquoise Silk Nightdress'}
               class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
               loading="lazy"
@@ -1480,7 +1484,7 @@ const moodCards = [
           </div>
           <div class="rounded-xl overflow-hidden bg-gray-100 aspect-[4/3]">
             <img
-              src="https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp"
+              src="https://assets.badq.com/images/badq/products/sup-series/sup-cheetah-surge-1-1200w.webp"
               alt={t('home.community.altCheetahSurge') || 'lingerie Cheetah Surge'}
               class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
               loading="lazy"
@@ -1488,7 +1492,7 @@ const moodCards = [
           </div>
           <div class="rounded-xl overflow-hidden bg-gray-100 aspect-[4/3]">
             <img
-              src="https://assets.badq.com/images/badq/products/sup-series/tropical-breeze-sheer-babydoll-1-1200w.webp"
+              src="https://assets.badq.com/images/badq/products/sup-series/sup-tropical-breeze-1-1200w.webp"
               alt={t('home.community.altSoftBreeze') || 'lingerie Soft Breeze'}
               class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
               loading="lazy"
@@ -1645,7 +1649,7 @@ const moodCards = [
         <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden text-center">
           <div
             class="h-32 bg-cover bg-center"
-            style="background-image: url('https://assets.badq.com/images/Helen-contact-480x463.webp')"
+            style="background-image: url('https://assets.badq.com/images/Helen-contact-480x463-480w.webp')"
           >
           </div>
           <div class="p-6">
@@ -1656,7 +1660,7 @@ const moodCards = [
         <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden text-center">
           <div
             class="h-32 bg-cover bg-center"
-            style="background-image: url('https://assets.badq.com/images/badq/use-cases/badq-professional-use-case.webp')"
+            style="background-image: url('https://assets.badq.com/images/badq/use-cases/badq-professional-use-case-768w.webp')"
           >
           </div>
           <div class="p-6">

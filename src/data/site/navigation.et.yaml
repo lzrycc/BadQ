@@ -3,18 +3,26 @@ header:
   links:
     - text: Tooted
       links:
-        - text: Aluspesu komplektid
-          href: /lingerie-sets/
-        - text: Babydollid ja öösärgid
-          href: /babydolls-slips/
-        - text: Teddyd ja bodysuitid
-          href: /teddies-bodysuits/
-        - text: Siidööriided
-          href: /silk-nightwear/
-        - text: Sukapaelad ja sukad
-          href: /garters-hosiery/
-        - text: Kehasukad
-          href: /bodystockings/
+        - text: Aluspesu
+          href: /lingerie/
+        - text: Korsetid
+          href: /corsets/
+        - text: Rinnahoidjad
+          href: /bras/
+        - text: Ujumisriided
+          href: /swim/
+        - text: Kleidid
+          href: /dresses/
+        - text: Klubiired
+          href: /clubwear/
+        - text: Kostüümid
+          href: /costumes/
+        - text: Suured suurused
+          href: /plus-size/
+        - text: Rõivad
+          href: /clothing/
+        - text: Kingad
+          href: /shoes/
         - text: Tarvikud ja hooldus
           href: /accessories/
         - text: Kuva kõik
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Tooted
       links:
-        - text: Aluspesu komplektid
-          href: /lingerie-sets/
-        - text: Babydollid ja öösärgid
-          href: /babydolls-slips/
-        - text: Teddyd ja bodysuitid
-          href: /teddies-bodysuits/
-        - text: Siidööriided
-          href: /silk-nightwear/
-        - text: Sukapaelad ja sukad
-          href: /garters-hosiery/
-        - text: Kehasukad
-          href: /bodystockings/
+        - text: Aluspesu
+          href: /lingerie/
+        - text: Korsetid
+          href: /corsets/
+        - text: Rinnahoidjad
+          href: /bras/
+        - text: Ujumisriided
+          href: /swim/
+        - text: Kleidid
+          href: /dresses/
+        - text: Klubiired
+          href: /clubwear/
+        - text: Kostüümid
+          href: /costumes/
+        - text: Suured suurused
+          href: /plus-size/
+        - text: Rõivad
+          href: /clothing/
+        - text: Kingad
+          href: /shoes/
         - text: Tarvikud ja hooldus
           href: /accessories/
         - text: Kuva kõik

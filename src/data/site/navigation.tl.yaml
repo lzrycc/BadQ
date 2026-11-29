@@ -3,18 +3,26 @@ header:
   links:
     - text: Mga Produkto
       links:
-        - text: Mga set ng lingerie
-          href: /lingerie-sets/
-        - text: Mga babydoll at pantulog
-          href: /babydolls-slips/
-        - text: Mga teddy at bodysuit
-          href: /teddies-bodysuits/
-        - text: Mga pangtulog na seda
-          href: /silk-nightwear/
-        - text: Mga garter belt at medyas
-          href: /garters-hosiery/
-        - text: Mga bodystocking
-          href: /bodystockings/
+        - text: Panloob na Kasuotan
+          href: /lingerie/
+        - text: Mga Korset
+          href: /corsets/
+        - text: Mga Bra
+          href: /bras/
+        - text: Damitan sa Paglangoy
+          href: /swim/
+        - text: Mga Damit
+          href: /dresses/
+        - text: Panlahok na Kasuotan
+          href: /clubwear/
+        - text: Mga Kostyum
+          href: /costumes/
+        - text: Malalaking Sukat
+          href: /plus-size/
+        - text: Mga Damitan
+          href: /clothing/
+        - text: Mga Sapatos
+          href: /shoes/
         - text: Mga aksesorya at pangangalaga
           href: /accessories/
         - text: Tingnan ang Lahat
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Mga Produkto
       links:
-        - text: Mga set ng lingerie
-          href: /lingerie-sets/
-        - text: Mga babydoll at pantulog
-          href: /babydolls-slips/
-        - text: Mga teddy at bodysuit
-          href: /teddies-bodysuits/
-        - text: Mga pangtulog na seda
-          href: /silk-nightwear/
-        - text: Mga garter belt at medyas
-          href: /garters-hosiery/
-        - text: Mga bodystocking
-          href: /bodystockings/
+        - text: Panloob na Kasuotan
+          href: /lingerie/
+        - text: Mga Korset
+          href: /corsets/
+        - text: Mga Bra
+          href: /bras/
+        - text: Damitan sa Paglangoy
+          href: /swim/
+        - text: Mga Damit
+          href: /dresses/
+        - text: Panlahok na Kasuotan
+          href: /clubwear/
+        - text: Mga Kostyum
+          href: /costumes/
+        - text: Malalaking Sukat
+          href: /plus-size/
+        - text: Mga Damitan
+          href: /clothing/
+        - text: Mga Sapatos
+          href: /shoes/
         - text: Mga aksesorya at pangangalaga
           href: /accessories/
         - text: Tingnan ang Lahat

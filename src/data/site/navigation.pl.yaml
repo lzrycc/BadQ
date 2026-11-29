@@ -3,18 +3,26 @@ header:
   links:
     - text: Produkty
       links:
-        - text: Komplety bielizny
-          href: /lingerie-sets/
-        - text: Babydolle i halki
-          href: /babydolls-slips/
-        - text: Teddie i body
-          href: /teddies-bodysuits/
-        - text: Jedwabna bielizna nocna
-          href: /silk-nightwear/
-        - text: Pasy do pończoch i pończochy
-          href: /garters-hosiery/
-        - text: Bodystockingi
-          href: /bodystockings/
+        - text: Bielizna
+          href: /lingerie/
+        - text: Gorsety
+          href: /corsets/
+        - text: Biustonosze
+          href: /bras/
+        - text: Stroje kąpielowe
+          href: /swim/
+        - text: Sukienki
+          href: /dresses/
+        - text: Odzież klubowa
+          href: /clubwear/
+        - text: Kostiumy
+          href: /costumes/
+        - text: Duże rozmiary
+          href: /plus-size/
+        - text: Odzież
+          href: /clothing/
+        - text: Buty
+          href: /shoes/
         - text: Akcesoria i pielęgnacja
           href: /accessories/
         - text: Zobacz wszystkie
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produkty
       links:
-        - text: Komplety bielizny
-          href: /lingerie-sets/
-        - text: Babydolle i halki
-          href: /babydolls-slips/
-        - text: Teddie i body
-          href: /teddies-bodysuits/
-        - text: Jedwabna bielizna nocna
-          href: /silk-nightwear/
-        - text: Pasy do pończoch i pończochy
-          href: /garters-hosiery/
-        - text: Bodystockingi
-          href: /bodystockings/
+        - text: Bielizna
+          href: /lingerie/
+        - text: Gorsety
+          href: /corsets/
+        - text: Biustonosze
+          href: /bras/
+        - text: Stroje kąpielowe
+          href: /swim/
+        - text: Sukienki
+          href: /dresses/
+        - text: Odzież klubowa
+          href: /clubwear/
+        - text: Kostiumy
+          href: /costumes/
+        - text: Duże rozmiary
+          href: /plus-size/
+        - text: Odzież
+          href: /clothing/
+        - text: Buty
+          href: /shoes/
         - text: Akcesoria i pielęgnacja
           href: /accessories/
         - text: Zobacz wszystkie

@@ -3,18 +3,26 @@ header:
   links:
     - text: Tuotteet
       links:
-        - text: Alusasusarjat
-          href: /lingerie-sets/
-        - text: Babydollit ja yöpaidat
-          href: /babydolls-slips/
-        - text: Teddyt ja bodyt
-          href: /teddies-bodysuits/
-        - text: Silkkiyöasut
-          href: /silk-nightwear/
-        - text: Sukanauhavyöt ja sukat
-          href: /garters-hosiery/
-        - text: Kokovartalosukkahousut
-          href: /bodystockings/
+        - text: Alusasut
+          href: /lingerie/
+        - text: Korsaatit
+          href: /corsets/
+        - text: Rintaliivit
+          href: /bras/
+        - text: Uima-asut
+          href: /swim/
+        - text: Mekot
+          href: /dresses/
+        - text: Biletasut
+          href: /clubwear/
+        - text: Asut
+          href: /costumes/
+        - text: Plus Koko
+          href: /plus-size/
+        - text: Vaatteet
+          href: /clothing/
+        - text: Kengät
+          href: /shoes/
         - text: Asusteet & hoito
           href: /accessories/
         - text: Näytä kaikki
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Tuotteet
       links:
-        - text: Alusasusarjat
-          href: /lingerie-sets/
-        - text: Babydollit ja yöpaidat
-          href: /babydolls-slips/
-        - text: Teddyt ja bodyt
-          href: /teddies-bodysuits/
-        - text: Silkkiyöasut
-          href: /silk-nightwear/
-        - text: Sukanauhavyöt ja sukat
-          href: /garters-hosiery/
-        - text: Kokovartalosukkahousut
-          href: /bodystockings/
+        - text: Alusasut
+          href: /lingerie/
+        - text: Korsaatit
+          href: /corsets/
+        - text: Rintaliivit
+          href: /bras/
+        - text: Uima-asut
+          href: /swim/
+        - text: Mekot
+          href: /dresses/
+        - text: Biletasut
+          href: /clubwear/
+        - text: Asut
+          href: /costumes/
+        - text: Plus Koko
+          href: /plus-size/
+        - text: Vaatteet
+          href: /clothing/
+        - text: Kengät
+          href: /shoes/
         - text: Asusteet & hoito
           href: /accessories/
         - text: Näytä kaikki

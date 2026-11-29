@@ -4,17 +4,25 @@ header:
     - text: สินค้า
       links:
         - text: ชุดชั้นใน
-          href: /lingerie-sets/
-        - text: บาบี้ดอลล์และชุดนอน
-          href: /babydolls-slips/
-        - text: เท็ดดี้และบอดี้สูท
-          href: /teddies-bodysuits/
-        - text: ชุดนอนผ้าไหม
-          href: /silk-nightwear/
-        - text: เข็มขัดรั้งถุงเท้าและถุงเท้า
-          href: /garters-hosiery/
-        - text: ถุงนุ่งทั้งตัว
-          href: /bodystockings/
+          href: /lingerie/
+        - text: ชุดรัดเอว
+          href: /corsets/
+        - text: บรา
+          href: /bras/
+        - text: ชุดว่ายน้ำ
+          href: /swim/
+        - text: ชุดเดรส
+          href: /dresses/
+        - text: ชุดไปคลับ
+          href: /clubwear/
+        - text: ชุดคอสเพลย์
+          href: /costumes/
+        - text: ไซซ์ใหญ่
+          href: /plus-size/
+        - text: เสื้อผ้า
+          href: /clothing/
+        - text: รองเท้า
+          href: /shoes/
         - text: อุปกรณ์เสริมและการดูแล
           href: /accessories/
         - text: ดูทั้งหมด
@@ -48,17 +56,25 @@ footer:
     - title: สินค้า
       links:
         - text: ชุดชั้นใน
-          href: /lingerie-sets/
-        - text: บาบี้ดอลล์และชุดนอน
-          href: /babydolls-slips/
-        - text: เท็ดดี้และบอดี้สูท
-          href: /teddies-bodysuits/
-        - text: ชุดนอนผ้าไหม
-          href: /silk-nightwear/
-        - text: เข็มขัดรั้งถุงเท้าและถุงเท้า
-          href: /garters-hosiery/
-        - text: ถุงนุ่งทั้งตัว
-          href: /bodystockings/
+          href: /lingerie/
+        - text: ชุดรัดเอว
+          href: /corsets/
+        - text: บรา
+          href: /bras/
+        - text: ชุดว่ายน้ำ
+          href: /swim/
+        - text: ชุดเดรส
+          href: /dresses/
+        - text: ชุดไปคลับ
+          href: /clubwear/
+        - text: ชุดคอสเพลย์
+          href: /costumes/
+        - text: ไซซ์ใหญ่
+          href: /plus-size/
+        - text: เสื้อผ้า
+          href: /clothing/
+        - text: รองเท้า
+          href: /shoes/
         - text: อุปกรณ์เสริมและการดูแล
           href: /accessories/
         - text: ดูทั้งหมด

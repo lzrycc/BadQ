@@ -105,12 +105,16 @@ const LANGUAGES: Record<string, string> = {
 };
 
 const CATEGORY_LABELS: Record<string, string> = {
-  'lingerie-sets': 'Lingerie Sets',
-  'babydolls-slips': 'Babydolls & Slips',
-  'teddies-bodysuits': 'Teddies & Bodysuits',
-  'silk-nightwear': 'Silk Nightwear',
-  'garters-hosiery': 'Garter Belts & Hosiery',
-  bodystockings: 'Bodystockings',
+  lingerie: 'Lingerie',
+  corsets: 'Corsets',
+  bras: 'Bras',
+  swim: 'Swimwear',
+  dresses: 'Dresses',
+  clubwear: 'Clubwear',
+  costumes: 'Costumes',
+  'plus-size': 'Plus Size',
+  clothing: 'Clothing',
+  shoes: 'Shoes',
   accessories: 'Accessories & Care',
 };
 

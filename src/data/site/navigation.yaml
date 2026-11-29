@@ -3,18 +3,26 @@ header:
   links:
     - text: Products
       links:
-        - text: Lingerie Sets
-          href: /lingerie-sets/
-        - text: Babydolls & Slips
-          href: /babydolls-slips/
-        - text: Teddies & Bodysuits
-          href: /teddies-bodysuits/
-        - text: Silk Nightwear
-          href: /silk-nightwear/
-        - text: Garter Belts & Hosiery
-          href: /garters-hosiery/
-        - text: Bodystockings
-          href: /bodystockings/
+        - text: Lingerie
+          href: /lingerie/
+        - text: Corsets
+          href: /corsets/
+        - text: Bras
+          href: /bras/
+        - text: Swimwear
+          href: /swim/
+        - text: Dresses
+          href: /dresses/
+        - text: Clubwear
+          href: /clubwear/
+        - text: Costumes
+          href: /costumes/
+        - text: Plus Size
+          href: /plus-size/
+        - text: Clothing
+          href: /clothing/
+        - text: Shoes
+          href: /shoes/
         - text: Accessories & Care
           href: /accessories/
         - text: All Products
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Products
       links:
-        - text: Lingerie Sets
-          href: /lingerie-sets/
-        - text: Babydolls & Slips
-          href: /babydolls-slips/
-        - text: Teddies & Bodysuits
-          href: /teddies-bodysuits/
-        - text: Silk Nightwear
-          href: /silk-nightwear/
-        - text: Garter Belts & Hosiery
-          href: /garters-hosiery/
-        - text: Bodystockings
-          href: /bodystockings/
+        - text: Lingerie
+          href: /lingerie/
+        - text: Corsets
+          href: /corsets/
+        - text: Bras
+          href: /bras/
+        - text: Swimwear
+          href: /swim/
+        - text: Dresses
+          href: /dresses/
+        - text: Clubwear
+          href: /clubwear/
+        - text: Costumes
+          href: /costumes/
+        - text: Plus Size
+          href: /plus-size/
+        - text: Clothing
+          href: /clothing/
+        - text: Shoes
+          href: /shoes/
         - text: Accessories & Care
           href: /accessories/
         - text: All Products

@@ -203,9 +203,16 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   '/products/tropical-breeze-sheer-babydoll': '/products/soft-breeze-sheer-babydoll/',
   '/products/rheo-adjustable-strappy-teddy': '/products/flex-adjustable-strappy-teddy/',
   // 2026-11 taxonomy restructure: the two original category pages moved to
-  // garment-type URLs (/lingerie/ → /lingerie-sets/, /accessory/ → /accessories/).
-  '/lingerie': '/lingerie-sets/',
+  // garment-type URLs (/accessory/ → /accessories/), then the 11-category
+  // restructure replaced the old category URLs with the new taxonomy.
+  // NOTE: '/lingerie' is now a real category page — no redirect for it.
   '/accessory': '/accessories/',
+  '/lingerie-sets': '/lingerie/',
+  '/babydolls-slips': '/lingerie/',
+  '/teddies-bodysuits': '/lingerie/',
+  '/silk-nightwear': '/clothing/',
+  '/garters-hosiery': '/accessories/',
+  '/bodystockings': '/lingerie/',
 };
 
 function getLegacyRedirectTarget(pathname: string): string | null {

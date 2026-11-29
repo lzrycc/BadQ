@@ -3,18 +3,26 @@ header:
   links:
     - text: Προϊόντα
       links:
-        - text: Σετ εσωρούχων
-          href: /lingerie-sets/
-        - text: Babydoll & νυχτικά
-          href: /babydolls-slips/
-        - text: Teddy & body
-          href: /teddies-bodysuits/
-        - text: Νυχτικά μεταξιού
-          href: /silk-nightwear/
-        - text: Τζάρτερ και κάλτσες
-          href: /garters-hosiery/
-        - text: Ολόσωμες κάλτσες
-          href: /bodystockings/
+        - text: Εσώρουχα
+          href: /lingerie/
+        - text: Κορσέδες
+          href: /corsets/
+        - text: Σουτιέν
+          href: /bras/
+        - text: Μαγιό
+          href: /swim/
+        - text: Φορέματα
+          href: /dresses/
+        - text: Ρούχα Διασκέδασης
+          href: /clubwear/
+        - text: Κοστούμια
+          href: /costumes/
+        - text: Μεγάλα Μεγέθη
+          href: /plus-size/
+        - text: Ρουχισμός
+          href: /clothing/
+        - text: Παπούτσια
+          href: /shoes/
         - text: Αξεσουάρ & φροντίδα
           href: /accessories/
         - text: Προβολή όλων
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Προϊόντα
       links:
-        - text: Σετ εσωρούχων
-          href: /lingerie-sets/
-        - text: Babydoll & νυχτικά
-          href: /babydolls-slips/
-        - text: Teddy & body
-          href: /teddies-bodysuits/
-        - text: Νυχτικά μεταξιού
-          href: /silk-nightwear/
-        - text: Τζάρτερ και κάλτσες
-          href: /garters-hosiery/
-        - text: Ολόσωμες κάλτσες
-          href: /bodystockings/
+        - text: Εσώρουχα
+          href: /lingerie/
+        - text: Κορσέδες
+          href: /corsets/
+        - text: Σουτιέν
+          href: /bras/
+        - text: Μαγιό
+          href: /swim/
+        - text: Φορέματα
+          href: /dresses/
+        - text: Ρούχα Διασκέδασης
+          href: /clubwear/
+        - text: Κοστούμια
+          href: /costumes/
+        - text: Μεγάλα Μεγέθη
+          href: /plus-size/
+        - text: Ρουχισμός
+          href: /clothing/
+        - text: Παπούτσια
+          href: /shoes/
         - text: Αξεσουάρ & φροντίδα
           href: /accessories/
         - text: Προβολή όλων

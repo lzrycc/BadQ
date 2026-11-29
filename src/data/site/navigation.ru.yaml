@@ -3,18 +3,26 @@ header:
   links:
     - text: Товары
       links:
-        - text: Комплекты белья
-          href: /lingerie-sets/
-        - text: Бебидоллы и пеньюары
-          href: /babydolls-slips/
-        - text: Тедди и боди
-          href: /teddies-bodysuits/
-        - text: Шелковое белье для сна
-          href: /silk-nightwear/
-        - text: Пояса для чулок и колготки
-          href: /garters-hosiery/
-        - text: Бодистокинги
-          href: /bodystockings/
+        - text: Бельё
+          href: /lingerie/
+        - text: Корсеты
+          href: /corsets/
+        - text: Бюстгальтеры
+          href: /bras/
+        - text: Купальники
+          href: /swim/
+        - text: Платья
+          href: /dresses/
+        - text: Клубная одежда
+          href: /clubwear/
+        - text: Костюмы
+          href: /costumes/
+        - text: Большие размеры
+          href: /plus-size/
+        - text: Одежда
+          href: /clothing/
+        - text: Обувь
+          href: /shoes/
         - text: Аксессуары и уход
           href: /accessories/
         - text: Посмотреть все
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Товары
       links:
-        - text: Комплекты белья
-          href: /lingerie-sets/
-        - text: Бебидоллы и пеньюары
-          href: /babydolls-slips/
-        - text: Тедди и боди
-          href: /teddies-bodysuits/
-        - text: Шелковое белье для сна
-          href: /silk-nightwear/
-        - text: Пояса для чулок и колготки
-          href: /garters-hosiery/
-        - text: Бодистокинги
-          href: /bodystockings/
+        - text: Бельё
+          href: /lingerie/
+        - text: Корсеты
+          href: /corsets/
+        - text: Бюстгальтеры
+          href: /bras/
+        - text: Купальники
+          href: /swim/
+        - text: Платья
+          href: /dresses/
+        - text: Клубная одежда
+          href: /clubwear/
+        - text: Костюмы
+          href: /costumes/
+        - text: Большие размеры
+          href: /plus-size/
+        - text: Одежда
+          href: /clothing/
+        - text: Обувь
+          href: /shoes/
         - text: Аксессуары и уход
           href: /accessories/
         - text: Посмотреть все

@@ -3,18 +3,26 @@ header:
   links:
     - text: المنتجات
       links:
-        - text: أطقم ملابس داخلية
-          href: /lingerie-sets/
-        - text: بيبي دول وقمصان نوم
-          href: /babydolls-slips/
-        - text: تيدي وبودي
-          href: /teddies-bodysuits/
-        - text: ملابس نوم حريرية
-          href: /silk-nightwear/
-        - text: أحزمة الأربطة والجوارب
-          href: /garters-hosiery/
-        - text: ملابس الجسم
-          href: /bodystockings/
+        - text: ملابس داخلية
+          href: /lingerie/
+        - text: مشدات
+          href: /corsets/
+        - text: حمالات صدر
+          href: /bras/
+        - text: ملابس سباحة
+          href: /swim/
+        - text: فساتين
+          href: /dresses/
+        - text: ملابس السهرة
+          href: /clubwear/
+        - text: أزياء تنكرية
+          href: /costumes/
+        - text: مقاسات كبيرة
+          href: /plus-size/
+        - text: ملابس
+          href: /clothing/
+        - text: أحذية
+          href: /shoes/
         - text: الإكسسوارات والعناية
           href: /accessories/
         - text: عرض الكل
@@ -47,18 +55,26 @@ footer:
   links:
     - title: المنتجات
       links:
-        - text: أطقم ملابس داخلية
-          href: /lingerie-sets/
-        - text: بيبي دول وقمصان نوم
-          href: /babydolls-slips/
-        - text: تيدي وبودي
-          href: /teddies-bodysuits/
-        - text: ملابس نوم حريرية
-          href: /silk-nightwear/
-        - text: أحزمة الأربطة والجوارب
-          href: /garters-hosiery/
-        - text: ملابس الجسم
-          href: /bodystockings/
+        - text: ملابس داخلية
+          href: /lingerie/
+        - text: مشدات
+          href: /corsets/
+        - text: حمالات صدر
+          href: /bras/
+        - text: ملابس سباحة
+          href: /swim/
+        - text: فساتين
+          href: /dresses/
+        - text: ملابس السهرة
+          href: /clubwear/
+        - text: أزياء تنكرية
+          href: /costumes/
+        - text: مقاسات كبيرة
+          href: /plus-size/
+        - text: ملابس
+          href: /clothing/
+        - text: أحذية
+          href: /shoes/
         - text: الإكسسوارات والعناية
           href: /accessories/
         - text: عرض الكل

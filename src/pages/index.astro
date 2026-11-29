@@ -20,11 +20,11 @@ const metadata = {
 };
 
 const defaultVisuals: Record<string, string> = {
-  'black-luxury-underwear-set': 'https://assets.badq.com/images/badq/products/sup-series/jungle-mandala-exotic-lace-set-app-1-1200w.webp',
+  'black-luxury-underwear-set': 'https://assets.badq.com/images/badq/products/sup-series/sup-jungle-mandala-app-1-1200w.webp',
 
-  'classic-lace-garter-belt': 'https://assets.badq.com/images/badq/products/badq-classic-lace-garter-belt.webp',
-  'garter-belt-stockings-pro-set': 'https://assets.badq.com/images/badq/products/badq-garter-belt-stockings-pro-set-front.webp',
-  'lingerie-care-kit': 'https://assets.badq.com/images/badq/products/badq-electric-pump.webp',
+  'classic-lace-garter-belt': 'https://assets.badq.com/images/badq/products/sup-series/sup-ocean-voyager-1-1200w.webp',
+  'garter-belt-stockings-pro-set': 'https://assets.badq.com/images/badq/products/sup-series/sup-ocean-voyager-2-1200w.webp',
+  'lingerie-care-kit': 'https://assets.badq.com/images/badq/products/badq-electric-pump-768w.webp',
 };
 const rawVisuals = ((productVisualsData as any)?.visuals || []) as Array<{ id: string; image: string }>;
 const yamlVisuals = Object.fromEntries(rawVisuals.map((v) => [v.id, v.image]).filter(([, img]) => img));
@@ -73,12 +73,16 @@ interface CategoryCard {
 }
 
 const categoryOrder = [
-  'lingerie-sets',
-  'babydolls-slips',
-  'teddies-bodysuits',
-  'silk-nightwear',
-  'garters-hosiery',
-  'bodystockings',
+  'lingerie',
+  'corsets',
+  'bras',
+  'swim',
+  'dresses',
+  'clubwear',
+  'costumes',
+  'plus-size',
+  'clothing',
+  'shoes',
   'accessories',
 ];
 const categoryCards: CategoryCard[] = categoryOrder
@@ -181,7 +185,7 @@ const categoryCards: CategoryCard[] = categoryOrder
               <span class="text-lg">→</span>
             </a>
             <a
-              href="/lingerie-sets/"
+              href="/lingerie/"
               class="inline-flex items-center gap-2 px-8 py-4 border border-white/20 text-white/80 font-medium rounded-full hover:bg-white/10 hover:text-white transition-all backdrop-blur-sm"
             >
               Explore Lingerie Sets
@@ -230,7 +234,7 @@ const categoryCards: CategoryCard[] = categoryOrder
       >
         <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-sky-50 flex items-center justify-center p-6">
           <img
-            src="https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp"
+            src="https://assets.badq.com/images/badq/products/sup-series/sup-touring-1-1200w.webp"
             alt="Romance & Honeymoon"
             class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
@@ -250,7 +254,7 @@ const categoryCards: CategoryCard[] = categoryOrder
       >
         <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-teal-50 flex items-center justify-center p-6">
           <img
-            src="https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp"
+            src="https://assets.badq.com/images/badq/products/sup-series/sup-leviathan-wake-1-1200w.webp"
             alt="Bold & Provocative"
             class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
@@ -270,7 +274,7 @@ const categoryCards: CategoryCard[] = categoryOrder
       >
         <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-gray-50 flex items-center justify-center p-6">
           <img
-            src="https://assets.badq.com/images/badq/products/sup-series/dolphin-wave-silk-chemise-1-1200w.webp"
+            src="https://assets.badq.com/images/badq/products/sup-series/sup-dolphin-wave-app-1-1200w.webp"
             alt="Everyday Comfort"
             class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
@@ -290,7 +294,7 @@ const categoryCards: CategoryCard[] = categoryOrder
       >
         <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-cyan-50 flex items-center justify-center p-6">
           <img
-            src="https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp"
+            src="https://assets.badq.com/images/badq/products/sup-series/sup-cheetah-surge-1-1200w.webp"
             alt="Exotic Prints"
             class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
@@ -331,7 +335,7 @@ const categoryCards: CategoryCard[] = categoryOrder
           .map((p) => {
             const img =
               productVisuals[p.id] ||
-              'https://assets.badq.com/images/badq/products/sup-series/jungle-mandala-exotic-lace-set-app-1-1200w.webp';
+              'https://assets.badq.com/images/badq/products/sup-series/sup-jungle-mandala-app-1-1200w.webp';
             return (
               <a
                 href={'/products/' + p.id + '/'}
@@ -377,7 +381,7 @@ const categoryCards: CategoryCard[] = categoryOrder
         <span class="text-sm font-semibold text-primary tracking-[0.15em] uppercase">Shop by Category</span>
         <h2 class="mt-4 text-4xl md:text-5xl font-bold text-secondary">Browse the Full Collection</h2>
         <p class="mt-4 text-lg text-gray-500">
-          Seven categories, one standard — premium fabrics and hand-inspected quality in every piece.
+          Eleven categories, one standard — premium fabrics and hand-inspected quality in every piece.
         </p>
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -408,7 +412,7 @@ const categoryCards: CategoryCard[] = categoryOrder
         >
           <span class="text-3xl">→</span>
           <h3 class="mt-4 font-bold text-white">View All Products</h3>
-          <span class="inline-block mt-2 text-xs font-medium text-white/80">20 styles and counting</span>
+          <span class="inline-block mt-2 text-xs font-medium text-white/80">37 styles and counting</span>
         </a>
       </div>
     </div>
@@ -432,7 +436,7 @@ const categoryCards: CategoryCard[] = categoryOrder
               <img
                 src={
                   card.image ||
-                  'https://assets.badq.com/images/badq/products/sup-series/jungle-mandala-exotic-lace-set-app-1-1200w.webp'
+                  'https://assets.badq.com/images/badq/products/sup-series/sup-jungle-mandala-app-1-1200w.webp'
                 }
                 alt={card.title || 'badq technology'}
                 class="w-full h-full object-cover"
@@ -645,7 +649,7 @@ const categoryCards: CategoryCard[] = categoryOrder
         <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden text-center">
           <div
             class="h-32 bg-cover bg-center"
-            style="background-image: url('https://assets.badq.com/images/Helen-contact-480x463.webp')"
+            style="background-image: url('https://assets.badq.com/images/Helen-contact-480x463-480w.webp')"
           >
           </div>
           <div class="p-6">
@@ -656,7 +660,7 @@ const categoryCards: CategoryCard[] = categoryOrder
         <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden text-center">
           <div
             class="h-32 bg-cover bg-center"
-            style="background-image: url('https://assets.badq.com/images/badq/use-cases/badq-professional-use-case.webp')"
+            style="background-image: url('https://assets.badq.com/images/badq/use-cases/badq-professional-use-case-768w.webp')"
           >
           </div>
           <div class="p-6">

@@ -3,18 +3,26 @@ header:
   links:
     - text: Produkter
       links:
-        - text: Undertøyssett
-          href: /lingerie-sets/
-        - text: Babydolls & underkjoler
-          href: /babydolls-slips/
-        - text: Teddies & bodys
-          href: /teddies-bodysuits/
-        - text: Silke nattøy
-          href: /silk-nightwear/
-        - text: Strømpebærere & strømper
-          href: /garters-hosiery/
-        - text: Helkroppstrømper
-          href: /bodystockings/
+        - text: Undertøy
+          href: /lingerie/
+        - text: Korsetter
+          href: /corsets/
+        - text: BH-er
+          href: /bras/
+        - text: Badetøy
+          href: /swim/
+        - text: Kjoler
+          href: /dresses/
+        - text: Festklær
+          href: /clubwear/
+        - text: Kostymer
+          href: /costumes/
+        - text: Plus Size
+          href: /plus-size/
+        - text: Klær
+          href: /clothing/
+        - text: Sko
+          href: /shoes/
         - text: Tilbehør & pleie
           href: /accessories/
         - text: Se alle
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produkter
       links:
-        - text: Undertøyssett
-          href: /lingerie-sets/
-        - text: Babydolls & underkjoler
-          href: /babydolls-slips/
-        - text: Teddies & bodys
-          href: /teddies-bodysuits/
-        - text: Silke nattøy
-          href: /silk-nightwear/
-        - text: Strømpebærere & strømper
-          href: /garters-hosiery/
-        - text: Helkroppstrømper
-          href: /bodystockings/
+        - text: Undertøy
+          href: /lingerie/
+        - text: Korsetter
+          href: /corsets/
+        - text: BH-er
+          href: /bras/
+        - text: Badetøy
+          href: /swim/
+        - text: Kjoler
+          href: /dresses/
+        - text: Festklær
+          href: /clubwear/
+        - text: Kostymer
+          href: /costumes/
+        - text: Plus Size
+          href: /plus-size/
+        - text: Klær
+          href: /clothing/
+        - text: Sko
+          href: /shoes/
         - text: Tilbehør & pleie
           href: /accessories/
         - text: Se alle

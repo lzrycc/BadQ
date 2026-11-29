@@ -9,7 +9,7 @@ meta:
 hero:
   tagline: About us
   image:
-    src: https://assets.badq.com/images/badq/factory/badq-factory-building.webp
+    src: https://assets.badq.com/images/badq/factory/badq-factory-building-1200w.webp
     alt: BadQ factory and workshop
   title: |
     Beautiful lingerie, <br />
@@ -56,7 +56,7 @@ features3_more:
       description: Project-by-project design for boutiques, bridal brands, and retail partners.
       icon: tabler:hammer
   image:
-    src: https://assets.badq.com/images/badq/factory/badq-design-discussion-2.webp
+    src: https://assets.badq.com/images/badq/factory/badq-design-discussion-2-1200w.webp
     alt: Lingerie design and development discussion
 steps2_values:
   title: Our values

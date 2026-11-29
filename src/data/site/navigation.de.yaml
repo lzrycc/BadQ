@@ -3,18 +3,26 @@ header:
   links:
     - text: Produkte
       links:
-        - text: Dessous-Sets
-          href: /lingerie-sets/
-        - text: Babydolls & Slips
-          href: /babydolls-slips/
-        - text: Teddies & Bodys
-          href: /teddies-bodysuits/
-        - text: Seiden-Nachtwäsche
-          href: /silk-nightwear/
-        - text: Strapse & Strümpfe
-          href: /garters-hosiery/
-        - text: Bodystockings
-          href: /bodystockings/
+        - text: Dessous
+          href: /lingerie/
+        - text: Korsetts
+          href: /corsets/
+        - text: BHs
+          href: /bras/
+        - text: Bademode
+          href: /swim/
+        - text: Kleider
+          href: /dresses/
+        - text: Clubwear
+          href: /clubwear/
+        - text: Kostüme
+          href: /costumes/
+        - text: Plus Size
+          href: /plus-size/
+        - text: Kleidung
+          href: /clothing/
+        - text: Schuhe
+          href: /shoes/
         - text: Accessoires & Pflege
           href: /accessories/
         - text: Alle anzeigen
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produkte
       links:
-        - text: Dessous-Sets
-          href: /lingerie-sets/
-        - text: Babydolls & Slips
-          href: /babydolls-slips/
-        - text: Teddies & Bodys
-          href: /teddies-bodysuits/
-        - text: Seiden-Nachtwäsche
-          href: /silk-nightwear/
-        - text: Strapse & Strümpfe
-          href: /garters-hosiery/
-        - text: Bodystockings
-          href: /bodystockings/
+        - text: Dessous
+          href: /lingerie/
+        - text: Korsetts
+          href: /corsets/
+        - text: BHs
+          href: /bras/
+        - text: Bademode
+          href: /swim/
+        - text: Kleider
+          href: /dresses/
+        - text: Clubwear
+          href: /clubwear/
+        - text: Kostüme
+          href: /costumes/
+        - text: Plus Size
+          href: /plus-size/
+        - text: Kleidung
+          href: /clothing/
+        - text: Schuhe
+          href: /shoes/
         - text: Accessoires & Pflege
           href: /accessories/
         - text: Alle anzeigen

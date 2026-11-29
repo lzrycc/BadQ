@@ -10,7 +10,7 @@ const verified = session ? verifySessionToken(session) : null;
 const initial = {
   frontmatter: {
     title: '',
-    category: 'sheer',
+    category: 'lingerie',
     inStock: true,
     featured: false,
     draft: false,
@@ -129,7 +129,7 @@ const initial = {
         if (description) frontmatter.description = description;
         const image = data.get('image')?.toString().trim();
         if (image) frontmatter.image = image;
-        frontmatter.category = data.get('category')?.toString() || 'sheer';
+        frontmatter.category = data.get('category')?.toString() || 'lingerie';
         if (gallery.length) frontmatter.gallery = gallery;
         if (specs.length) frontmatter.specs = specs;
         if (Object.keys(price).length) frontmatter.price = price;

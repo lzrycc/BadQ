@@ -5,12 +5,16 @@ import { APP_PRODUCTS } from 'astrowind:config';
 import { cleanSlug, PRODUCT_PERMALINK_PATTERN } from './permalinks';
 
 const PRODUCT_CATEGORY_LABELS: Record<ProductCategory, string> = {
-  'lingerie-sets': 'Lingerie Sets',
-  'babydolls-slips': 'Babydolls & Slips',
-  'teddies-bodysuits': 'Teddies & Bodysuits',
-  'silk-nightwear': 'Silk Nightwear',
-  'garters-hosiery': 'Garter Belts & Hosiery',
-  bodystockings: 'Bodystockings',
+  lingerie: 'Lingerie',
+  corsets: 'Corsets',
+  bras: 'Bras',
+  swim: 'Swimwear',
+  dresses: 'Dresses',
+  clubwear: 'Clubwear',
+  costumes: 'Costumes',
+  'plus-size': 'Plus Size',
+  clothing: 'Clothing',
+  shoes: 'Shoes',
   accessories: 'Accessories & Care',
 };
 
@@ -40,6 +44,7 @@ const getNormalizedProduct = async (product: CollectionEntry<'product'>): Promis
     image,
     gallery = [],
     category: rawCategory,
+    subcategory,
     series: rawSeries,
     tags: rawTags = [],
     specs = [],
@@ -87,6 +92,7 @@ const getNormalizedProduct = async (product: CollectionEntry<'product'>): Promis
     gallery,
     category,
     categoryLabel: category ? PRODUCT_CATEGORY_LABELS[category] : undefined,
+    subcategory,
     series,
     seriesLabel: series ? PRODUCT_SERIES_LABELS[series] : undefined,
     tags,
@@ -187,12 +193,16 @@ export const findRelatedProducts = async (product: Product, max = 3): Promise<Ar
 };
 
 const CATEGORY_ORDER: ProductCategory[] = [
-  'lingerie-sets',
-  'babydolls-slips',
-  'teddies-bodysuits',
-  'silk-nightwear',
-  'garters-hosiery',
-  'bodystockings',
+  'lingerie',
+  'corsets',
+  'bras',
+  'swim',
+  'dresses',
+  'clubwear',
+  'costumes',
+  'plus-size',
+  'clothing',
+  'shoes',
   'accessories',
 ];
 
@@ -234,12 +244,16 @@ export const getProductSeries = async (): Promise<Array<{ slug: ProductSeries; t
 };
 
 export const CATEGORY_SLUG_TO_URL: Record<ProductCategory, string> = {
-  'lingerie-sets': 'lingerie-sets',
-  'babydolls-slips': 'babydolls-slips',
-  'teddies-bodysuits': 'teddies-bodysuits',
-  'silk-nightwear': 'silk-nightwear',
-  'garters-hosiery': 'garters-hosiery',
-  bodystockings: 'bodystockings',
+  lingerie: 'lingerie',
+  corsets: 'corsets',
+  bras: 'bras',
+  swim: 'swim',
+  dresses: 'dresses',
+  clubwear: 'clubwear',
+  costumes: 'costumes',
+  'plus-size': 'plus-size',
+  clothing: 'clothing',
+  shoes: 'shoes',
   accessories: 'accessories',
 };
 

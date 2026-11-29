@@ -3,18 +3,26 @@ header:
   links:
     - text: Izdelki
       links:
-        - text: Kompleti spodnjega perila
-          href: /lingerie-sets/
-        - text: Babydoll in nočne obleke
-          href: /babydolls-slips/
-        - text: Teddy in body
-          href: /teddies-bodysuits/
-        - text: Svilena nočna perila
-          href: /silk-nightwear/
-        - text: Pasovi za nogavice in nogavice
-          href: /garters-hosiery/
-        - text: Body nogavice
-          href: /bodystockings/
+        - text: Perilo
+          href: /lingerie/
+        - text: Stezniki
+          href: /corsets/
+        - text: Nedrčki
+          href: /bras/
+        - text: Kopalke
+          href: /swim/
+        - text: Obleke
+          href: /dresses/
+        - text: Klubska oblačila
+          href: /clubwear/
+        - text: Kostumi
+          href: /costumes/
+        - text: Velike velikosti
+          href: /plus-size/
+        - text: Oblačila
+          href: /clothing/
+        - text: Čevlji
+          href: /shoes/
         - text: Dodatki in nega
           href: /accessories/
         - text: Poglej vse
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Izdelki
       links:
-        - text: Kompleti spodnjega perila
-          href: /lingerie-sets/
-        - text: Babydoll in nočne obleke
-          href: /babydolls-slips/
-        - text: Teddy in body
-          href: /teddies-bodysuits/
-        - text: Svilena nočna perila
-          href: /silk-nightwear/
-        - text: Pasovi za nogavice in nogavice
-          href: /garters-hosiery/
-        - text: Body nogavice
-          href: /bodystockings/
+        - text: Perilo
+          href: /lingerie/
+        - text: Stezniki
+          href: /corsets/
+        - text: Nedrčki
+          href: /bras/
+        - text: Kopalke
+          href: /swim/
+        - text: Obleke
+          href: /dresses/
+        - text: Klubska oblačila
+          href: /clubwear/
+        - text: Kostumi
+          href: /costumes/
+        - text: Velike velikosti
+          href: /plus-size/
+        - text: Oblačila
+          href: /clothing/
+        - text: Čevlji
+          href: /shoes/
         - text: Dodatki in nega
           href: /accessories/
         - text: Poglej vse

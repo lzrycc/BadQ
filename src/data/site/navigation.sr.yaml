@@ -3,18 +3,26 @@ header:
   links:
     - text: Производи
       links:
-        - text: Комплети доњег рубља
-          href: /lingerie-sets/
-        - text: Бебидол и спавачице
-          href: /babydolls-slips/
-        - text: Теди и боди
-          href: /teddies-bodysuits/
-        - text: Свилено спаваће рубље
-          href: /silk-nightwear/
-        - text: Корсетни појасеви и чарапе
-          href: /garters-hosiery/
-        - text: Бодистокингс
-          href: /bodystockings/
+        - text: Donji veš
+          href: /lingerie/
+        - text: Korzeti
+          href: /corsets/
+        - text: Brushalteri
+          href: /bras/
+        - text: Kupaći kostimi
+          href: /swim/
+        - text: Haljine
+          href: /dresses/
+        - text: Klubska odeća
+          href: /clubwear/
+        - text: Kostimi
+          href: /costumes/
+        - text: Velike veličine
+          href: /plus-size/
+        - text: Odeća
+          href: /clothing/
+        - text: Cipele
+          href: /shoes/
         - text: Аксесоари и нега
           href: /accessories/
         - text: Прикажи све
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Производи
       links:
-        - text: Комплети доњег рубља
-          href: /lingerie-sets/
-        - text: Бебидол и спавачице
-          href: /babydolls-slips/
-        - text: Теди и боди
-          href: /teddies-bodysuits/
-        - text: Свилено спаваће рубље
-          href: /silk-nightwear/
-        - text: Корсетни појасеви и чарапе
-          href: /garters-hosiery/
-        - text: Бодистокингс
-          href: /bodystockings/
+        - text: Donji veš
+          href: /lingerie/
+        - text: Korzeti
+          href: /corsets/
+        - text: Brushalteri
+          href: /bras/
+        - text: Kupaći kostimi
+          href: /swim/
+        - text: Haljine
+          href: /dresses/
+        - text: Klubska odeća
+          href: /clubwear/
+        - text: Kostimi
+          href: /costumes/
+        - text: Velike veličine
+          href: /plus-size/
+        - text: Odeća
+          href: /clothing/
+        - text: Cipele
+          href: /shoes/
         - text: Аксесоари и нега
           href: /accessories/
         - text: Прикажи све

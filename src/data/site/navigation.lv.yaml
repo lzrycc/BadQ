@@ -3,18 +3,26 @@ header:
   links:
     - text: Produkti
       links:
-        - text: Veļas komplekti
-          href: /lingerie-sets/
-        - text: Babydoll un naktskrekli
-          href: /babydolls-slips/
-        - text: Teddy un bodiji
-          href: /teddies-bodysuits/
-        - text: Zīda nakasveļa
-          href: /silk-nightwear/
-        - text: Zeķu jostas un zeķes
-          href: /garters-hosiery/
-        - text: Bodystocking
-          href: /bodystockings/
+        - text: Apakšveļa
+          href: /lingerie/
+        - text: Korsešu
+          href: /corsets/
+        - text: Krūšturi
+          href: /bras/
+        - text: Peldkostīmi
+          href: /swim/
+        - text: Kleitas
+          href: /dresses/
+        - text: Kluba apģērbs
+          href: /clubwear/
+        - text: Kostīmi
+          href: /costumes/
+        - text: Lelie izmēri
+          href: /plus-size/
+        - text: Apģērbs
+          href: /clothing/
+        - text: Kurpes
+          href: /shoes/
         - text: Aksesuāri un kopšana
           href: /accessories/
         - text: Skatīt visus
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produkti
       links:
-        - text: Veļas komplekti
-          href: /lingerie-sets/
-        - text: Babydoll un naktskrekli
-          href: /babydolls-slips/
-        - text: Teddy un bodiji
-          href: /teddies-bodysuits/
-        - text: Zīda nakasveļa
-          href: /silk-nightwear/
-        - text: Zeķu jostas un zeķes
-          href: /garters-hosiery/
-        - text: Bodystocking
-          href: /bodystockings/
+        - text: Apakšveļa
+          href: /lingerie/
+        - text: Korsešu
+          href: /corsets/
+        - text: Krūšturi
+          href: /bras/
+        - text: Peldkostīmi
+          href: /swim/
+        - text: Kleitas
+          href: /dresses/
+        - text: Kluba apģērbs
+          href: /clubwear/
+        - text: Kostīmi
+          href: /costumes/
+        - text: Lelie izmēri
+          href: /plus-size/
+        - text: Apģērbs
+          href: /clothing/
+        - text: Kurpes
+          href: /shoes/
         - text: Aksesuāri un kopšana
           href: /accessories/
         - text: Skatīt visus

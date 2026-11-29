@@ -44,12 +44,16 @@ export interface Taxonomy {
 }
 
 export type ProductCategory =
-  | 'lingerie-sets'
-  | 'babydolls-slips'
-  | 'teddies-bodysuits'
-  | 'silk-nightwear'
-  | 'garters-hosiery'
-  | 'bodystockings'
+  | 'lingerie'
+  | 'corsets'
+  | 'bras'
+  | 'swim'
+  | 'dresses'
+  | 'clubwear'
+  | 'costumes'
+  | 'plus-size'
+  | 'clothing'
+  | 'shoes'
   | 'accessories';
 
 export type ProductSeries = 'romance-honeymoon' | 'bold-provocative' | 'everyday-comfort' | 'exotic-prints';
@@ -83,6 +87,7 @@ export interface Product {
   gallery?: ProductGalleryImage[];
   category?: ProductCategory;
   categoryLabel?: string;
+  subcategory?: string;
   series?: ProductSeries;
   seriesLabel?: string;
   tags?: Taxonomy[];

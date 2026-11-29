@@ -3,18 +3,26 @@ header:
   links:
     - text: Produktai
       links:
-        - text: Apatinių rūbų rinkiniai
-          href: /lingerie-sets/
-        - text: Babydoll ir naktinukai
-          href: /babydolls-slips/
-        - text: Teddy ir kombinezonai
-          href: /teddies-bodysuits/
-        - text: Šilkiniai naktiniai
-          href: /silk-nightwear/
-        - text: Kojinių diržai ir kojinės
-          href: /garters-hosiery/
-        - text: Kūno kojinės
-          href: /bodystockings/
+        - text: Apatinis trikotažas
+          href: /lingerie/
+        - text: Korsetai
+          href: /corsets/
+        - text: Liemenėlės
+          href: /bras/
+        - text: Maudymosi kostiumėliai
+          href: /swim/
+        - text: Suknelės
+          href: /dresses/
+        - text: Vakariniai drabužiai
+          href: /clubwear/
+        - text: Kostiumai
+          href: /costumes/
+        - text: Dideli dydžiai
+          href: /plus-size/
+        - text: Drabužiai
+          href: /clothing/
+        - text: Batai
+          href: /shoes/
         - text: Aksesuarai ir priežiūra
           href: /accessories/
         - text: Žiūrėti visus
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produktai
       links:
-        - text: Apatinių rūbų rinkiniai
-          href: /lingerie-sets/
-        - text: Babydoll ir naktinukai
-          href: /babydolls-slips/
-        - text: Teddy ir kombinezonai
-          href: /teddies-bodysuits/
-        - text: Šilkiniai naktiniai
-          href: /silk-nightwear/
-        - text: Kojinių diržai ir kojinės
-          href: /garters-hosiery/
-        - text: Kūno kojinės
-          href: /bodystockings/
+        - text: Apatinis trikotažas
+          href: /lingerie/
+        - text: Korsetai
+          href: /corsets/
+        - text: Liemenėlės
+          href: /bras/
+        - text: Maudymosi kostiumėliai
+          href: /swim/
+        - text: Suknelės
+          href: /dresses/
+        - text: Vakariniai drabužiai
+          href: /clubwear/
+        - text: Kostiumai
+          href: /costumes/
+        - text: Dideli dydžiai
+          href: /plus-size/
+        - text: Drabužiai
+          href: /clothing/
+        - text: Batai
+          href: /shoes/
         - text: Aksesuarai ir priežiūra
           href: /accessories/
         - text: Žiūrėti visus

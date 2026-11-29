@@ -3,18 +3,26 @@ header:
   links:
     - text: Producten
       links:
-        - text: Lingerie-sets
-          href: /lingerie-sets/
-        - text: Babydolls & slips
-          href: /babydolls-slips/
-        - text: Teddies & bodys
-          href: /teddies-bodysuits/
-        - text: Zijden nachtkleding
-          href: /silk-nightwear/
-        - text: Kousenbanden & kousen
-          href: /garters-hosiery/
-        - text: Bodystockings
-          href: /bodystockings/
+        - text: Lingerie
+          href: /lingerie/
+        - text: Korsetten
+          href: /corsets/
+        - text: Beha's
+          href: /bras/
+        - text: Badkleding
+          href: /swim/
+        - text: Jurken
+          href: /dresses/
+        - text: Clubwear
+          href: /clubwear/
+        - text: Kostuums
+          href: /costumes/
+        - text: Plus Size
+          href: /plus-size/
+        - text: Kleding
+          href: /clothing/
+        - text: Schoenen
+          href: /shoes/
         - text: Accessoires & verzorging
           href: /accessories/
         - text: Alles bekijken
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Producten
       links:
-        - text: Lingerie-sets
-          href: /lingerie-sets/
-        - text: Babydolls & slips
-          href: /babydolls-slips/
-        - text: Teddies & bodys
-          href: /teddies-bodysuits/
-        - text: Zijden nachtkleding
-          href: /silk-nightwear/
-        - text: Kousenbanden & kousen
-          href: /garters-hosiery/
-        - text: Bodystockings
-          href: /bodystockings/
+        - text: Lingerie
+          href: /lingerie/
+        - text: Korsetten
+          href: /corsets/
+        - text: Beha's
+          href: /bras/
+        - text: Badkleding
+          href: /swim/
+        - text: Jurken
+          href: /dresses/
+        - text: Clubwear
+          href: /clubwear/
+        - text: Kostuums
+          href: /costumes/
+        - text: Plus Size
+          href: /plus-size/
+        - text: Kleding
+          href: /clothing/
+        - text: Schoenen
+          href: /shoes/
         - text: Accessoires & verzorging
           href: /accessories/
         - text: Alles bekijken

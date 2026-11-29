@@ -21,59 +21,93 @@ import type { MetaData } from '~/types';
 export const prerender = true;
 
 const CATEGORY_META: Record<string, { title: string; headline: string; intro: string; description: string }> = {
-  'lingerie-sets': {
-    title: 'Lingerie Sets — Lace Bra & Panty Sets',
-    headline: 'Lingerie Sets',
+  lingerie: {
+    title: 'Lingerie — Lace Sets, Teddies & Bodystockings',
+    headline: 'Lingerie',
     intro:
-      'Matching lace bra and panty sets in signature black, blush and jewel tones. Underwired lift, scalloped edges and gold-tone hardware — designed to be seen.',
+      'Matching lace bra and panty sets, glow-thread specials and sheer bodystockings in signature black, blush and jewel tones — designed to be seen.',
     description:
-      'Shop BadQ lingerie sets: premium lace bra and panty sets with silk-touch mesh, gold-tone hardware and sizes 32A–38DD. Discreet worldwide shipping.',
+      'Shop BadQ lingerie: premium lace sets, sheer bodystockings and signature pieces with gold-tone hardware and sizes S–2XL. Discreet worldwide shipping.',
   },
-  'babydolls-slips': {
-    title: 'Babydolls & Slips — Sheer Nightwear',
-    headline: 'Babydolls & Slips',
+  corsets: {
+    title: 'Corsets — Steel-Boned Overbust & Waspies',
+    headline: 'Corsets',
     intro:
-      'Floaty babydolls, silk chemises and mesh slips that move with you. Romantic silhouettes for slow evenings and honeymoon nights.',
+      'Spiral steel boning, brocade shells and lace-up backs. Overbust corsets and waspie cinchers that sculpt the waist and own the room.',
     description:
-      'Shop BadQ babydolls and slips: sheer babydoll sets, silk chemises and mesh slip dresses in soft, romantic silhouettes. Discreet worldwide shipping.',
+      'Shop BadQ corsets: steel-boned overbust corsets and waist cinchers in midnight brocade and leopard velvet. Discreet worldwide shipping.',
   },
-  'teddies-bodysuits': {
-    title: 'Teddies & Bodysuits — One-Piece Lingerie',
-    headline: 'Teddies & Bodysuits',
+  bras: {
+    title: 'Bras — Balconette, Bralette & Sheer Styles',
+    headline: 'Bras',
     intro:
-      'One-piece teddies and lace bodysuits with adjustable strapping and stretch-fit mesh. Sculpted lines, zero fuss.',
+      'Sheer mesh balconettes and cloud-soft bralettes. Lightly lined, unlined or completely sheer — lift without compromise.',
     description:
-      'Shop BadQ teddies and bodysuits: one-piece lace bodysuits and adjustable strappy teddies with stretch-fit mesh. Discreet worldwide shipping.',
+      'Shop BadQ bras: sheer balconette bras and everyday bralettes in stretch mesh, sizes S–2XL. Discreet worldwide shipping.',
   },
-  'silk-nightwear': {
-    title: 'Silk Nightwear — Satin & Silk Nightdresses',
-    headline: 'Silk Nightwear',
+  swim: {
+    title: 'Swim — Sheer Bikinis & Swimsuits',
+    headline: 'Swim',
     intro:
-      'Pure-touch silk and satin nightdresses and nightshirts. Cool against skin, elegant at breakfast, unmistakably BadQ.',
+      'Poolside pieces with boudoir energy: sheer swim sets, string bikinis and daring one-pieces for water that is anything but calm.',
     description:
-      'Shop BadQ silk nightwear: satin nightshirts and silk nightdresses in turquoise, ivory and classic black. Discreet worldwide shipping.',
+      'Shop BadQ swimwear: sheer swim sets and string bikinis in signature black and neon accents. Discreet worldwide shipping.',
   },
-  'garters-hosiery': {
-    title: 'Garter Belts & Hosiery — Lace Garters & Stockings',
-    headline: 'Garter Belts & Hosiery',
+  dresses: {
+    title: 'Dresses — Sheer Slips, Mesh & Satin',
+    headline: 'Dresses',
     intro:
-      'Lace garter belts, pro suspension sets and sheer stockings. The finishing layer that turns an outfit into a statement.',
+      'Sheer mesh midis, satin wrap dresses and lingerie-inspired slips that move from dinner to after without changing.',
     description:
-      'Shop BadQ garter belts and hosiery: lace garter belts, stocking sets and sheer hosiery in black and jewel tones. Discreet worldwide shipping.',
+      'Shop BadQ dresses: sheer midi dresses, satin wrap dresses and mesh slips in black and blush tones. Discreet worldwide shipping.',
   },
-  bodystockings: {
-    title: 'Bodystockings — Open-Fishnet & Sheer Styles',
-    headline: 'Bodystockings',
-    intro: 'Head-to-toe fishnet and sheer bodystockings. One size, maximal drama, minimal effort.',
+  clubwear: {
+    title: 'Clubwear — Neon, Mesh & Chain Sets',
+    headline: 'Clubwear',
+    intro:
+      'Neon chain dresses, sparkle mesh bodysuits and pieces engineered for blacklight, bass and the walk home at 4am.',
     description:
-      'Shop BadQ bodystockings: open-fishnet and sheer all-in-one bodystockings for boudoir looks. Discreet worldwide shipping.',
+      'Shop BadQ clubwear: neon chain harness dresses and sparkle mesh bodysuits built for the dance floor. Discreet worldwide shipping.',
+  },
+  costumes: {
+    title: 'Costumes — Roleplay Outfits & Sets',
+    headline: 'Costumes',
+    intro:
+      'French maid, schoolgirl and fantasy roleplay sets with real details — pleats, aprons and deliberately short hemlines.',
+    description:
+      'Shop BadQ costumes: roleplay outfits and fantasy sets with coordinated pieces and adjustable fits. Discreet worldwide shipping.',
+  },
+  'plus-size': {
+    title: 'Plus Size — Curve Lingerie & Robes',
+    headline: 'Plus Size',
+    intro:
+      'Built for curves, not stretched afterthoughts: curve-cut lingerie sets and satin robes sized 1X–4X with real structure.',
+    description:
+      'Shop BadQ plus size lingerie: curve-cut sets and satin robes in sizes 1X–4X, designed for full figures. Discreet worldwide shipping.',
+  },
+  clothing: {
+    title: 'Clothing — Robes, Nightshirts & Kimonos',
+    headline: 'Clothing',
+    intro:
+      'Sheer kimonos, silk nightshirts and satin robes — the layer between evening and everything after.',
+    description:
+      'Shop BadQ clothing: sheer kimonos, silk nightshirts and satin nightdresses in black, ivory and turquoise. Discreet worldwide shipping.',
+  },
+  shoes: {
+    title: 'Shoes — Stilettos & Heels',
+    headline: 'Shoes',
+    intro:
+      'Four-inch stilettos and velvet bow heels. The finishing line of every BadQ look — engineered to be photographed.',
+    description:
+      'Shop BadQ shoes: stiletto heels and velvet bow mary janes in sizes 36–41 EU. Discreet worldwide shipping.',
   },
   accessories: {
-    title: 'Accessories & Care — Lingerie Care Kit',
+    title: 'Accessories & Care — Garter Belts & Care Kits',
     headline: 'Accessories & Care',
-    intro: 'Everything that keeps your favorite pieces perfect: wash bags, delicate detergent and storage.',
+    intro:
+      'Lace garter belts, pro suspension sets and everything that keeps your favorite pieces perfect: wash bags, detergent and storage.',
     description:
-      'Shop BadQ lingerie accessories: fabric care kits to keep lace, silk and mesh looking new. Discreet worldwide shipping.',
+      'Shop BadQ accessories: lace garter belts, stocking sets and lingerie care kits. Discreet worldwide shipping.',
   },
 };
 

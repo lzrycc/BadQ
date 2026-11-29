@@ -3,18 +3,26 @@ header:
   links:
     - text: Produkty
       links:
-        - text: Súpravy spodného prádla
-          href: /lingerie-sets/
-        - text: Babydolly a nočné košele
-          href: /babydolls-slips/
-        - text: Teddy a body
-          href: /teddies-bodysuits/
-        - text: Hodvábne nočné prádlo
-          href: /silk-nightwear/
-        - text: Podväzkové pásy a pančuchy
-          href: /garters-hosiery/
-        - text: Body pančuchy
-          href: /bodystockings/
+        - text: Prádlá
+          href: /lingerie/
+        - text: Korzety
+          href: /corsets/
+        - text: Podprsenky
+          href: /bras/
+        - text: Plavky
+          href: /swim/
+        - text: Šaty
+          href: /dresses/
+        - text: Clubwear
+          href: /clubwear/
+        - text: Kostýmy
+          href: /costumes/
+        - text: Veľké veľkosti
+          href: /plus-size/
+        - text: Oblečenie
+          href: /clothing/
+        - text: Topánky
+          href: /shoes/
         - text: Doplnky a starostlivosť
           href: /accessories/
         - text: Zobraziť všetky
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produkty
       links:
-        - text: Súpravy spodného prádla
-          href: /lingerie-sets/
-        - text: Babydolly a nočné košele
-          href: /babydolls-slips/
-        - text: Teddy a body
-          href: /teddies-bodysuits/
-        - text: Hodvábne nočné prádlo
-          href: /silk-nightwear/
-        - text: Podväzkové pásy a pančuchy
-          href: /garters-hosiery/
-        - text: Body pančuchy
-          href: /bodystockings/
+        - text: Prádlá
+          href: /lingerie/
+        - text: Korzety
+          href: /corsets/
+        - text: Podprsenky
+          href: /bras/
+        - text: Plavky
+          href: /swim/
+        - text: Šaty
+          href: /dresses/
+        - text: Clubwear
+          href: /clubwear/
+        - text: Kostýmy
+          href: /costumes/
+        - text: Veľké veľkosti
+          href: /plus-size/
+        - text: Oblečenie
+          href: /clothing/
+        - text: Topánky
+          href: /shoes/
         - text: Doplnky a starostlivosť
           href: /accessories/
         - text: Zobraziť všetky

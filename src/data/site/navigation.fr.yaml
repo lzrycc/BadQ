@@ -3,18 +3,26 @@ header:
   links:
     - text: Produits
       links:
-        - text: Ensembles de lingerie
-          href: /lingerie-sets/
-        - text: Babydolls & nuisettes
-          href: /babydolls-slips/
-        - text: Bodies & combinaisons
-          href: /teddies-bodysuits/
-        - text: Nuisettes en soie
-          href: /silk-nightwear/
-        - text: Porte-jarretelles & bas
-          href: /garters-hosiery/
-        - text: Bodies-collants
-          href: /bodystockings/
+        - text: Lingerie
+          href: /lingerie/
+        - text: Corsets
+          href: /corsets/
+        - text: Soutiens-gorge
+          href: /bras/
+        - text: Maillots de bain
+          href: /swim/
+        - text: Robes
+          href: /dresses/
+        - text: Tenues de soirée
+          href: /clubwear/
+        - text: Costumes
+          href: /costumes/
+        - text: Grande Taille
+          href: /plus-size/
+        - text: Vêtements
+          href: /clothing/
+        - text: Chaussures
+          href: /shoes/
         - text: Accessoires & entretien
           href: /accessories/
         - text: Voir tout
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produits
       links:
-        - text: Ensembles de lingerie
-          href: /lingerie-sets/
-        - text: Babydolls & nuisettes
-          href: /babydolls-slips/
-        - text: Bodies & combinaisons
-          href: /teddies-bodysuits/
-        - text: Nuisettes en soie
-          href: /silk-nightwear/
-        - text: Porte-jarretelles & bas
-          href: /garters-hosiery/
-        - text: Bodies-collants
-          href: /bodystockings/
+        - text: Lingerie
+          href: /lingerie/
+        - text: Corsets
+          href: /corsets/
+        - text: Soutiens-gorge
+          href: /bras/
+        - text: Maillots de bain
+          href: /swim/
+        - text: Robes
+          href: /dresses/
+        - text: Tenues de soirée
+          href: /clubwear/
+        - text: Costumes
+          href: /costumes/
+        - text: Grande Taille
+          href: /plus-size/
+        - text: Vêtements
+          href: /clothing/
+        - text: Chaussures
+          href: /shoes/
         - text: Accessoires & entretien
           href: /accessories/
         - text: Voir tout

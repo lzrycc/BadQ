@@ -1,25 +1,75 @@
 visuals:
-  - id: classic-lace-garter-belt
-    image: https://assets.badq.com/images/badq/products/badq-classic-lace-garter-belt.webp
-  - id: garter-belt-stockings-pro-set
-    image: https://assets.badq.com/images/badq/products/badq-garter-belt-stockings-pro-set-front.webp
-  - id: black-luxury-underwear-set
-    image: https://assets.badq.com/images/badq/products/sup-series/jungle-mandala-exotic-lace-set-app-1-1200w.webp
-  - id: cheetah-surge-animal-print-set
-    image: https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp
-  - id: midnight-ruffle-strappy-set
-    image: https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp
   - id: medusa-glow-sheer-lace-set
-    image: https://assets.badq.com/images/badq/products/sup-series/medusa-glow-sheer-lace-set-1-1200w.webp
-  - id: sky-pulse-blue-lace-set
-    image: https://assets.badq.com/images/badq/products/sup-series/ocean-pulse-blue-lace-set-1-1200w.webp
-  - id: dark-turquoise-silk-nightdress
-    image: https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp
-  - id: ruffle-bloom-silk-chemise
-    image: https://assets.badq.com/images/badq/products/sup-series/dolphin-wave-silk-chemise-1-1200w.webp
-  - id: flowing-lotus-lace-bodysuit
-    image: https://assets.badq.com/images/badq/products/sup-series/flowing-lotus-lace-bodysuit-1-1200w.webp
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-medusa-glow-1-1200w.webp
   - id: jungle-mandala-exotic-lace-set
-    image: https://assets.badq.com/images/badq/products/sup-series/jungle-mandala-exotic-lace-set-1-1200w.webp
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-jungle-mandala-1-1200w.webp
+  - id: cheetah-surge-animal-print-set
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-cheetah-surge-1-1200w.webp
+  - id: midnight-ruffle-strappy-set
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-leviathan-wake-1-1200w.webp
+  - id: sky-pulse-blue-lace-set
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-ocean-pulse-1-1200w.webp
+  - id: black-luxury-underwear-set
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-dolphin-wave-1-1200w.webp
+  - id: flowing-lotus-lace-bodysuit
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-flowing-lotus-1-1200w.webp
+  - id: flex-adjustable-strappy-teddy
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-rheo-1-1200w.webp
+  - id: clean-lines-cutout-set
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-horizon-lines-1-1200w.webp
+  - id: mini-lace-bra-panty-set
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-mini-1-1200w.webp
   - id: soft-breeze-sheer-babydoll
-    image: https://assets.badq.com/images/badq/products/sup-series/tropical-breeze-sheer-babydoll-1-1200w.webp
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-tropical-breeze-1-1200w.webp
+  - id: ruffle-bloom-silk-chemise
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-dolphin-wave-app-1-1200w.webp
+  - id: giant-bow-babydoll-set
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-giant-1-1200w.webp
+  - id: open-fishnet-bodystocking
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-fishing-1-1200w.webp
+  - id: dark-turquoise-silk-nightdress
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-touring-1-1200w.webp
+  - id: classic-satin-nightshirt
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-lure-skiff-1-1200w.webp
+  - id: lure-mesh-slip-dress
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-fishing-app-1-1200w.webp
+  - id: classic-lace-garter-belt
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-ocean-voyager-1-1200w.webp
+  - id: garter-belt-stockings-pro-set
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-ocean-voyager-2-1200w.webp
+  - id: lingerie-care-kit
+    image: https://assets.badq.com/images/badq/factory/badq-production-department-1200w.webp
+  - id: midnight-cordelia-overbust-corset
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-leviathan-wake-app-4-1200w.webp
+  - id: velvet-waspie-waist-cincher
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-cheetah-surge-app-4-1200w.webp
+  - id: celestial-balconette-bra
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-mini-blue-1200w.webp
+  - id: everyday-cloud-bralette
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-mini-yellow-1200w.webp
+  - id: riviera-sheer-swim-set
+    image: https://assets.badq.com/images/badq/scenarios/surf/surf-series-1-768w.webp
+  - id: siren-string-bikini
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-mini-green-1200w.webp
+  - id: noir-sheer-midi-dress
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-dolphin-wave-app-5-1200w.webp
+  - id: blush-satin-wrap-dress
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-mini-pink-1200w.webp
+  - id: neon-chain-harness-mini-dress
+    image: https://assets.badq.com/images/badq/scenarios/all-around/all-around-paddling-1-768w.webp
+  - id: sparkle-mesh-bodysuit-dress
+    image: https://assets.badq.com/images/badq/scenarios/dock-platform/inflatable-dock-platform-1-1200w.webp
+  - id: french-maid-temptation-set
+    image: https://assets.badq.com/images/badq/scenarios/fishing/lure-skiff-fishing-sup-1-768w.webp
+  - id: wicked-schoolgirl-set
+    image: https://assets.badq.com/images/badq/scenarios/all-around/all-around-paddling-3-768w.webp
+  - id: curvy-queen-lace-set
+    image: https://assets.badq.com/images/badq/products/sup-series/sup-jungle-mandala-app-6-1200w.webp
+  - id: plus-size-satin-robe
+    image: https://assets.badq.com/images/badq/use-cases/badq-family-use-case-768w.webp
+  - id: sheer-kimono-robe
+    image: https://assets.badq.com/images/badq/hero/lakeside-badq-1200w.webp
+  - id: stiletto-lace-up-heels
+    image: https://assets.badq.com/images/badq/products/badq-life-vest-pro-front-768w.webp
+  - id: velvet-bow-mary-janes
+    image: https://assets.badq.com/images/badq/products/badq-life-vest-model-768w.webp

@@ -34,7 +34,7 @@ if (filePath) {
       initial = {
         frontmatter: {
           title: '',
-          category: 'sheer',
+          category: 'lingerie',
           inStock: true,
           ...parsed.frontmatter,
         },
@@ -205,7 +205,7 @@ if (filePath) {
         if (description) fm.description = description;
         const image = data.get('image')?.toString().trim();
         if (image) fm.image = image;
-        fm.category = data.get('category')?.toString() || 'sheer';
+        fm.category = data.get('category')?.toString() || 'lingerie';
         if (gallery.length) fm.gallery = gallery;
         if (specs.length) fm.specs = specs;
 

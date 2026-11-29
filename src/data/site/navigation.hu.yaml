@@ -3,18 +3,26 @@ header:
   links:
     - text: Termékek
       links:
-        - text: Fehérneműszettek
-          href: /lingerie-sets/
-        - text: Babydoll és hálóing
-          href: /babydolls-slips/
-        - text: Teddy és body
-          href: /teddies-bodysuits/
-        - text: Selyem hálóruha
-          href: /silk-nightwear/
-        - text: Harisnyakötő és harisnya
-          href: /garters-hosiery/
-        - text: Testharisnya
-          href: /bodystockings/
+        - text: Fehérneműk
+          href: /lingerie/
+        - text: Fűzők
+          href: /corsets/
+        - text: Melltartók
+          href: /bras/
+        - text: Fürdőruhák
+          href: /swim/
+        - text: Ruák
+          href: /dresses/
+        - text: Klubruhák
+          href: /clubwear/
+        - text: Jelmezek
+          href: /costumes/
+        - text: Nagy méretek
+          href: /plus-size/
+        - text: Ruházat
+          href: /clothing/
+        - text: Cipők
+          href: /shoes/
         - text: Kiegészítők és ápolás
           href: /accessories/
         - text: Összes megtekintése
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Termékek
       links:
-        - text: Fehérneműszettek
-          href: /lingerie-sets/
-        - text: Babydoll és hálóing
-          href: /babydolls-slips/
-        - text: Teddy és body
-          href: /teddies-bodysuits/
-        - text: Selyem hálóruha
-          href: /silk-nightwear/
-        - text: Harisnyakötő és harisnya
-          href: /garters-hosiery/
-        - text: Testharisnya
-          href: /bodystockings/
+        - text: Fehérneműk
+          href: /lingerie/
+        - text: Fűzők
+          href: /corsets/
+        - text: Melltartók
+          href: /bras/
+        - text: Fürdőruhák
+          href: /swim/
+        - text: Ruák
+          href: /dresses/
+        - text: Klubruhák
+          href: /clubwear/
+        - text: Jelmezek
+          href: /costumes/
+        - text: Nagy méretek
+          href: /plus-size/
+        - text: Ruházat
+          href: /clothing/
+        - text: Cipők
+          href: /shoes/
         - text: Kiegészítők és ápolás
           href: /accessories/
         - text: Összes megtekintése

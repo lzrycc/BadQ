@@ -17,40 +17,60 @@ const isDefault = locale === 'en';
 const file = siteFileForLocale('src/data/site/categories.yaml', locale);
 
 const defaultData: Record<string, { name: string; image: string; gradient: string }> = {
-  'lingerie-sets': {
-    name: 'Lingerie Sets',
-    image: 'https://assets.badq.com/images/badq/products/lingerie-series/medusa-glow-sheer-lace-set-1-1200w.webp',
+  lingerie: {
+    name: 'Lingerie',
+    image: 'https://assets.badq.com/images/badq/products/sup-series/sup-medusa-glow-1-1200w.webp',
     gradient: 'from-rose-400 to-red-500',
   },
-  'babydolls-slips': {
-    name: 'Babydolls & Slips',
-    image: 'https://assets.badq.com/images/badq/products/lingerie-series/tropical-breeze-sheer-babydoll-1-1200w.webp',
-    gradient: 'from-pink-400 to-rose-500',
-  },
-  'teddies-bodysuits': {
-    name: 'Teddies & Bodysuits',
-    image: 'https://assets.badq.com/images/badq/products/lingerie-series/flowing-lotus-lace-bodysuit-1-1200w.webp',
+  corsets: {
+    name: 'Corsets',
+    image: 'https://assets.badq.com/images/badq/products/sup-series/sup-leviathan-wake-app-4-1200w.webp',
     gradient: 'from-violet-400 to-purple-500',
   },
-  'silk-nightwear': {
-    name: 'Silk Nightwear',
-    image: 'https://assets.badq.com/images/badq/products/lingerie-series/dark-turquoise-silk-nightdress-1-1200w.webp',
+  bras: {
+    name: 'Bras',
+    image: 'https://assets.badq.com/images/badq/products/sup-series/sup-mini-blue-1200w.webp',
     gradient: 'from-sky-400 to-blue-500',
   },
-  'garters-hosiery': {
-    name: 'Garter Belts & Hosiery',
-    image: 'https://assets.badq.com/images/badq/products/badq-classic-lace-garter-belt.webp',
+  swim: {
+    name: 'Swimwear',
+    image: 'https://assets.badq.com/images/badq/scenarios/surf/surf-series-1-768w.webp',
+    gradient: 'from-cyan-400 to-teal-500',
+  },
+  dresses: {
+    name: 'Dresses',
+    image: 'https://assets.badq.com/images/badq/products/sup-series/sup-dolphin-wave-app-5-1200w.webp',
+    gradient: 'from-pink-400 to-rose-500',
+  },
+  clubwear: {
+    name: 'Clubwear',
+    image: 'https://assets.badq.com/images/badq/scenarios/all-around/all-around-paddling-1-768w.webp',
     gradient: 'from-fuchsia-400 to-pink-500',
   },
-  bodystockings: {
-    name: 'Bodystockings',
-    image: 'https://assets.badq.com/images/badq/products/lingerie-series/open-fishnet-bodystocking-1-1200w.webp',
+  costumes: {
+    name: 'Costumes',
+    image: 'https://assets.badq.com/images/badq/scenarios/fishing/lure-skiff-fishing-sup-1-768w.webp',
+    gradient: 'from-purple-400 to-indigo-500',
+  },
+  'plus-size': {
+    name: 'Plus Size',
+    image: 'https://assets.badq.com/images/badq/products/sup-series/sup-jungle-mandala-app-6-1200w.webp',
+    gradient: 'from-amber-400 to-orange-500',
+  },
+  clothing: {
+    name: 'Clothing',
+    image: 'https://assets.badq.com/images/badq/hero/lakeside-badq-1200w.webp',
+    gradient: 'from-emerald-400 to-green-500',
+  },
+  shoes: {
+    name: 'Shoes',
+    image: 'https://assets.badq.com/images/badq/products/badq-life-vest-pro-front-768w.webp',
     gradient: 'from-slate-500 to-gray-700',
   },
   accessories: {
     name: 'Accessories & Care',
-    image: 'https://assets.badq.com/images/badq/products/badq-electric-pump.webp',
-    gradient: 'from-amber-400 to-orange-500',
+    image: 'https://assets.badq.com/images/badq/products/sup-series/sup-ocean-voyager-1-1200w.webp',
+    gradient: 'from-orange-400 to-amber-600',
   },
 };
 
@@ -242,12 +262,16 @@ const keys = Object.keys(defaultData);
         publishBtn.disabled = true;
         const fd = new FormData(form);
         const keys = [
-          'lingerie-sets',
-          'babydolls-slips',
-          'teddies-bodysuits',
-          'silk-nightwear',
-          'garters-hosiery',
-          'bodystockings',
+          'lingerie',
+          'corsets',
+          'bras',
+          'swim',
+          'dresses',
+          'clubwear',
+          'costumes',
+          'plus-size',
+          'clothing',
+          'shoes',
           'accessories',
         ];
         const data = {};

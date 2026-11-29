@@ -1,0 +1,1464 @@
+{
+  "/android-chrome-192x192.png": {
+    "width": 192,
+    "height": 192,
+    "variants": [
+      192
+    ],
+    "raw": false
+  },
+  "/android-chrome-512x512.png": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      480
+    ],
+    "raw": false
+  },
+  "/apple-touch-icon.png": {
+    "width": 180,
+    "height": 180,
+    "variants": [
+      180
+    ],
+    "raw": false
+  },
+  "/favicon-16x16.png": {
+    "width": 16,
+    "height": 16,
+    "variants": [
+      16
+    ],
+    "raw": false
+  },
+  "/favicon-32x32.png": {
+    "width": 32,
+    "height": 32,
+    "variants": [
+      32
+    ],
+    "raw": false
+  },
+  "/images/Helen-contact-480x463.webp": {
+    "width": 480,
+    "height": 463,
+    "variants": [
+      480
+    ],
+    "raw": false
+  },
+  "/images/badq/brands/badq-logo.webp": {
+    "width": 707,
+    "height": 204,
+    "variants": [
+      480
+    ],
+    "raw": false
+  },
+  "/images/badq/categories/badq-accessories-category.webp": {
+    "width": 500,
+    "height": 500,
+    "variants": [
+      480
+    ],
+    "raw": false
+  },
+  "/images/badq/categories/badq-rescue-operations.webp": {
+    "width": 800,
+    "height": 406,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-design-discussion-2.webp": {
+    "width": 2720,
+    "height": 2048,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-design-discussion-original.webp": {
+    "width": 1024,
+    "height": 1024,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-design-discussion.webp": {
+    "width": 2048,
+    "height": 2048,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-factory-building.webp": {
+    "width": 1920,
+    "height": 900,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-factory-exterior.webp": {
+    "width": 4096,
+    "height": 1920,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-pressure-testing.webp": {
+    "width": 2000,
+    "height": 1090,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-production-department-2.webp": {
+    "width": 2048,
+    "height": 1434,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-production-department.webp": {
+    "width": 1600,
+    "height": 1068,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-pvc-material-testing.webp": {
+    "width": 4096,
+    "height": 4096,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-stock-boat-inventory.webp": {
+    "width": 300,
+    "height": 300,
+    "variants": [
+      300
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-sup-manufacturing-3.webp": {
+    "width": 1024,
+    "height": 717,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-sup-manufacturing.webp": {
+    "width": 4096,
+    "height": 2868,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-uv-resistance-testing.webp": {
+    "width": 4000,
+    "height": 2180,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/factory/badq-warehouse-storage.webp": {
+    "width": 300,
+    "height": 300,
+    "variants": [
+      300
+    ],
+    "raw": false
+  },
+  "/images/badq/hero/badq-hero-design-concept.webp": {
+    "width": 553,
+    "height": 302,
+    "variants": [
+      480
+    ],
+    "raw": false
+  },
+  "/images/badq/hero/factory-gate.webp": {
+    "width": 2048,
+    "height": 825,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/hero/lakeside-badq.webp": {
+    "width": 1568,
+    "height": 672,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/hero/production-dept.webp": {
+    "width": 800,
+    "height": 534,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/hero/tech-meeting-small.webp": {
+    "width": 1903,
+    "height": 711,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/news/badq-outdoor-events.webp": {
+    "width": 800,
+    "height": 800,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/products/badq-accessories-product.webp": {
+    "width": 20,
+    "height": 29,
+    "variants": [
+      20
+    ],
+    "raw": false
+  },
+  "/images/badq/products/badq-electric-pump.webp": {
+    "width": 800,
+    "height": 800,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/products/badq-inflatable-boat-factory.webp": {
+    "width": 2000,
+    "height": 1400,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/products/badq-life-vest-classic.webp": {
+    "width": 500,
+    "height": 500,
+    "variants": [
+      480
+    ],
+    "raw": false
+  },
+  "/images/badq/products/badq-life-vest-model.webp": {
+    "width": 1024,
+    "height": 1024,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/products/badq-life-vest-pro-front.webp": {
+    "width": 800,
+    "height": 800,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/products/badq-life-vest.webp": {
+    "width": 20,
+    "height": 23,
+    "variants": [
+      20
+    ],
+    "raw": false
+  },
+  "/images/badq/products/badq-product-showcase.webp": {
+    "width": 409,
+    "height": 362,
+    "variants": [
+      409
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-cheetah-surge-1.webp": {
+    "width": 1600,
+    "height": 2456,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-cheetah-surge-2.webp": {
+    "width": 1600,
+    "height": 2456,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-cheetah-surge-3.webp": {
+    "width": 1201,
+    "height": 1347,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-cheetah-surge-app-1.webp": {
+    "width": 1600,
+    "height": 1244,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-cheetah-surge-app-2.webp": {
+    "width": 1201,
+    "height": 934,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-cheetah-surge-app-3.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-cheetah-surge-app-4.webp": {
+    "width": 1600,
+    "height": 2799,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-cheetah-surge-app-5.webp": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-cheetah-surge-app-6.webp": {
+    "width": 1600,
+    "height": 2125,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-cheetah-surge-app-7.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-dolphin-wave-1.webp": {
+    "width": 1600,
+    "height": 2456,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-dolphin-wave-2.webp": {
+    "width": 1600,
+    "height": 2456,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-dolphin-wave-app-1.webp": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-dolphin-wave-app-2.webp": {
+    "width": 1201,
+    "height": 934,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-dolphin-wave-app-3.webp": {
+    "width": 1201,
+    "height": 934,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-dolphin-wave-app-4.webp": {
+    "width": 1201,
+    "height": 901,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-dolphin-wave-app-5.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-fishing-1.webp": {
+    "width": 1600,
+    "height": 2134,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-fishing-2.webp": {
+    "width": 1201,
+    "height": 1601,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-fishing-3.webp": {
+    "width": 1201,
+    "height": 1602,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-fishing-app-1.webp": {
+    "width": 1600,
+    "height": 2134,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-fishing-app-2.webp": {
+    "width": 1600,
+    "height": 2134,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-flowing-lotus-1.webp": {
+    "width": 1600,
+    "height": 1456,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-flowing-lotus-2.webp": {
+    "width": 1600,
+    "height": 1456,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-flowing-lotus-app-1.webp": {
+    "width": 1600,
+    "height": 1244,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-flowing-lotus-app-2.webp": {
+    "width": 1344,
+    "height": 768,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-flowing-lotus-app-3.webp": {
+    "width": 1201,
+    "height": 1544,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-flowing-lotus-app-4.webp": {
+    "width": 1201,
+    "height": 1092,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-giant-1.webp": {
+    "width": 1600,
+    "height": 1080,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-giant-app-1.webp": {
+    "width": 1201,
+    "height": 2674,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-giant-app-2.webp": {
+    "width": 1201,
+    "height": 2674,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-horizon-lines-1.webp": {
+    "width": 1201,
+    "height": 1469,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-horizon-lines-2.webp": {
+    "width": 1201,
+    "height": 1469,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-horizon-lines-3.webp": {
+    "width": 1201,
+    "height": 1469,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-jungle-mandala-1.webp": {
+    "width": 1201,
+    "height": 1816,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-jungle-mandala-app-1.webp": {
+    "width": 1600,
+    "height": 1244,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-jungle-mandala-app-2.webp": {
+    "width": 1600,
+    "height": 1244,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-jungle-mandala-app-3.webp": {
+    "width": 1600,
+    "height": 1244,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-jungle-mandala-app-4.webp": {
+    "width": 1201,
+    "height": 934,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-jungle-mandala-app-5.webp": {
+    "width": 1248,
+    "height": 832,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-jungle-mandala-app-6.webp": {
+    "width": 1248,
+    "height": 832,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-jungle-mandala-app-7.webp": {
+    "width": 1248,
+    "height": 832,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-leviathan-wake-1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-leviathan-wake-2.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-leviathan-wake-3.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-leviathan-wake-app-1.webp": {
+    "width": 1201,
+    "height": 1201,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-leviathan-wake-app-2.webp": {
+    "width": 1201,
+    "height": 1201,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-leviathan-wake-app-3.webp": {
+    "width": 1201,
+    "height": 901,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-leviathan-wake-app-4.webp": {
+    "width": 1201,
+    "height": 901,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-leviathan-wake-app-5.webp": {
+    "width": 1600,
+    "height": 873,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-leviathan-wake-app-6.webp": {
+    "width": 1600,
+    "height": 873,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-lure-skiff-1.webp": {
+    "width": 1201,
+    "height": 1601,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-lure-skiff-2.webp": {
+    "width": 1600,
+    "height": 2136,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-medusa-glow-1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-medusa-glow-2.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-medusa-glow-3.webp": {
+    "width": 1350,
+    "height": 2048,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-medusa-glow-app-1.webp": {
+    "width": 1600,
+    "height": 2844,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-medusa-glow-app-2.webp": {
+    "width": 1600,
+    "height": 1198,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-medusa-glow-app-3.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-medusa-glow-app-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-mini-1.webp": {
+    "width": 1600,
+    "height": 2136,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-mini-app-1.webp": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-mini-app-2.webp": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-mini-blue.webp": {
+    "width": 1600,
+    "height": 2136,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-mini-green.webp": {
+    "width": 1600,
+    "height": 2136,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-mini-light-blue.webp": {
+    "width": 1600,
+    "height": 2136,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-mini-pink.webp": {
+    "width": 1600,
+    "height": 2136,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-mini-yellow.webp": {
+    "width": 1201,
+    "height": 1603,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-ocean-pulse-1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-ocean-pulse-app-1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-ocean-pulse-app-2.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-ocean-pulse-app-3.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-ocean-pulse-app-4.webp": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-ocean-voyager-1.webp": {
+    "width": 1201,
+    "height": 811,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-ocean-voyager-2.webp": {
+    "width": 1340,
+    "height": 2048,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-rheo-1.webp": {
+    "width": 1201,
+    "height": 1593,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-rheo-2.webp": {
+    "width": 1201,
+    "height": 1593,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-rheo-3.webp": {
+    "width": 1201,
+    "height": 1593,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-rheo-4.webp": {
+    "width": 1201,
+    "height": 1593,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-rheo-5.webp": {
+    "width": 1201,
+    "height": 1593,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-rheo-6.webp": {
+    "width": 1201,
+    "height": 1593,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-touring-1.webp": {
+    "width": 1201,
+    "height": 1680,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-touring-2.webp": {
+    "width": 1201,
+    "height": 1706,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-touring-3.webp": {
+    "width": 1201,
+    "height": 1827,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-tropical-breeze-1.webp": {
+    "width": 1201,
+    "height": 850,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-tropical-breeze-2.webp": {
+    "width": 1600,
+    "height": 2456,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/products/sup-series/sup-tropical-breeze-3.webp": {
+    "width": 1600,
+    "height": 2456,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/randd/badq-pvc-material-lab.webp": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      480
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/all-around/all-around-paddling-1.webp": {
+    "width": 1024,
+    "height": 1536,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/all-around/all-around-paddling-2.webp": {
+    "width": 1024,
+    "height": 1536,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/all-around/all-around-paddling-3.webp": {
+    "width": 1024,
+    "height": 1536,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/dock-platform/inflatable-dock-platform-1.webp": {
+    "width": 1920,
+    "height": 1911,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/dock-platform/inflatable-dock-platform-2.webp": {
+    "width": 1024,
+    "height": 1024,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/fishing/lure-skiff-fishing-sup-1.webp": {
+    "width": 1024,
+    "height": 1371,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/giant/multi-person-giant-sup-1.webp": {
+    "width": 1376,
+    "height": 3064,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/surf/surf-series-1.webp": {
+    "width": 1024,
+    "height": 765,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/touring/touring-series-1.webp": {
+    "width": 1024,
+    "height": 765,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/whitewater/whitewater-series-1.webp": {
+    "width": 1024,
+    "height": 1371,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/yoga/yoga-series-1.webp": {
+    "width": 1073,
+    "height": 976,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/scenarios/yoga/yoga-series-2.webp": {
+    "width": 1920,
+    "height": 1288,
+    "variants": [
+      480,
+      768,
+      1200
+    ],
+    "raw": false
+  },
+  "/images/badq/team/badq-helen-contact-sales.webp": {
+    "width": 551,
+    "height": 531,
+    "variants": [
+      480
+    ],
+    "raw": false
+  },
+  "/images/badq/team/badq-paddle-girls-team.webp": {
+    "width": 1024,
+    "height": 467,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/team/badq-toby-liu-team.webp": {
+    "width": 200,
+    "height": 200,
+    "variants": [
+      200
+    ],
+    "raw": false
+  },
+  "/images/badq/tech/tech-air-deck.webp": {
+    "width": 4096,
+    "height": 2868,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/tech/tech-drop-stitch.webp": {
+    "width": 4096,
+    "height": 4096,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/tech/tech-hypalon-tubes.webp": {
+    "width": 4000,
+    "height": 2180,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/badq/tech/tech-pvc-material.webp": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      480
+    ],
+    "raw": false
+  },
+  "/images/badq/use-cases/badq-beginner-use-case.webp": {
+    "width": 800,
+    "height": 600,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/use-cases/badq-family-use-case.webp": {
+    "width": 790,
+    "height": 559,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/use-cases/badq-professional-use-case.webp": {
+    "width": 800,
+    "height": 560,
+    "variants": [
+      480,
+      768
+    ],
+    "raw": false
+  },
+  "/images/badq/why/badq-quality-test.webp": {
+    "width": 300,
+    "height": 298,
+    "variants": [
+      300
+    ],
+    "raw": false
+  },
+  "/images/default.webp": {
+    "width": 2002,
+    "height": 1210,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  },
+  "/images/design.webp": {
+    "width": 553,
+    "height": 302,
+    "variants": [
+      480
+    ],
+    "raw": false
+  },
+  "/images/team-all.webp": {
+    "width": 2048,
+    "height": 873,
+    "variants": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "raw": false
+  }
+}

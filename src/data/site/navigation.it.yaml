@@ -3,18 +3,26 @@ header:
   links:
     - text: Prodotti
       links:
-        - text: Set di lingerie
-          href: /lingerie-sets/
-        - text: Babydoll & sottovesti
-          href: /babydolls-slips/
-        - text: Teddy & body
-          href: /teddies-bodysuits/
-        - text: Biancheria da notte in seta
-          href: /silk-nightwear/
-        - text: Reggicalze & calze
-          href: /garters-hosiery/
-        - text: Body collant
-          href: /bodystockings/
+        - text: Biancheria Intima
+          href: /lingerie/
+        - text: Corsetti
+          href: /corsets/
+        - text: Reggiseni
+          href: /bras/
+        - text: Costumi da Bagno
+          href: /swim/
+        - text: Abiti
+          href: /dresses/
+        - text: Abiti da Discoteca
+          href: /clubwear/
+        - text: Costumi
+          href: /costumes/
+        - text: Taglie Forti
+          href: /plus-size/
+        - text: Abbigliamento
+          href: /clothing/
+        - text: Scarpe
+          href: /shoes/
         - text: Accessori & cura
           href: /accessories/
         - text: Vedi tutti
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Prodotti
       links:
-        - text: Set di lingerie
-          href: /lingerie-sets/
-        - text: Babydoll & sottovesti
-          href: /babydolls-slips/
-        - text: Teddy & body
-          href: /teddies-bodysuits/
-        - text: Biancheria da notte in seta
-          href: /silk-nightwear/
-        - text: Reggicalze & calze
-          href: /garters-hosiery/
-        - text: Body collant
-          href: /bodystockings/
+        - text: Biancheria Intima
+          href: /lingerie/
+        - text: Corsetti
+          href: /corsets/
+        - text: Reggiseni
+          href: /bras/
+        - text: Costumi da Bagno
+          href: /swim/
+        - text: Abiti
+          href: /dresses/
+        - text: Abiti da Discoteca
+          href: /clubwear/
+        - text: Costumi
+          href: /costumes/
+        - text: Taglie Forti
+          href: /plus-size/
+        - text: Abbigliamento
+          href: /clothing/
+        - text: Scarpe
+          href: /shoes/
         - text: Accessori & cura
           href: /accessories/
         - text: Vedi tutti

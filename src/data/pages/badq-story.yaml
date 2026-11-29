@@ -11,7 +11,7 @@ hero:
   title: BadQ — Crafting Confidence
   subtitle: 'From a small Qingdao workshop to a global lingerie manufacturer — our journey is built on a stubborn belief: lingerie should be crafted like it matters, because it does.'
   image:
-    src: https://assets.badq.com/images/badq/factory/badq-factory-building.webp
+    src: https://assets.badq.com/images/badq/factory/badq-factory-building-1200w.webp
     alt: BadQ factory and lingerie manufacturing facility in Qingdao
 stats:
   title: BadQ by the Numbers
@@ -59,7 +59,7 @@ content_founding:
     - The first collection was sewn by hand, refined through countless fittings, and improved based on honest feedback from real customers. That feedback loop — design, fit, listen, improve — remains at the core of our philosophy today.
     - By 2015, word had spread beyond Qingdao. International buyers began requesting samples. What started as a local workshop was becoming a global supplier.
   image:
-    src: https://assets.badq.com/images/badq/factory/badq-production-department.webp
+    src: https://assets.badq.com/images/badq/factory/badq-production-department-1200w.webp
     alt: BadQ early production workshop and manufacturing
 content_growth:
   tagline: Growth & Innovation

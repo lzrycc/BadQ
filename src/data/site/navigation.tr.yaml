@@ -3,18 +3,26 @@ header:
   links:
     - text: Ürünler
       links:
-        - text: İç giyim takımları
-          href: /lingerie-sets/
-        - text: Babydoll & Gecelik
-          href: /babydolls-slips/
-        - text: Teddy & Body
-          href: /teddies-bodysuits/
-        - text: İpek Gecelik
-          href: /silk-nightwear/
-        - text: Jartiyer & Çorap
-          href: /garters-hosiery/
-        - text: Bodystocking
-          href: /bodystockings/
+        - text: İç Giyim
+          href: /lingerie/
+        - text: Korseler
+          href: /corsets/
+        - text: Sütyenler
+          href: /bras/
+        - text: Mayo
+          href: /swim/
+        - text: Elbiseler
+          href: /dresses/
+        - text: Gece Kıyafetleri
+          href: /clubwear/
+        - text: Kostümler
+          href: /costumes/
+        - text: Büyük Beden
+          href: /plus-size/
+        - text: Giyim
+          href: /clothing/
+        - text: Ayakkabılar
+          href: /shoes/
         - text: Aksesuar & Bakım
           href: /accessories/
         - text: Tümünü Görüntüle
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Ürünler
       links:
-        - text: İç giyim takımları
-          href: /lingerie-sets/
-        - text: Babydoll & Gecelik
-          href: /babydolls-slips/
-        - text: Teddy & Body
-          href: /teddies-bodysuits/
-        - text: İpek Gecelik
-          href: /silk-nightwear/
-        - text: Jartiyer & Çorap
-          href: /garters-hosiery/
-        - text: Bodystocking
-          href: /bodystockings/
+        - text: İç Giyim
+          href: /lingerie/
+        - text: Korseler
+          href: /corsets/
+        - text: Sütyenler
+          href: /bras/
+        - text: Mayo
+          href: /swim/
+        - text: Elbiseler
+          href: /dresses/
+        - text: Gece Kıyafetleri
+          href: /clubwear/
+        - text: Kostümler
+          href: /costumes/
+        - text: Büyük Beden
+          href: /plus-size/
+        - text: Giyim
+          href: /clothing/
+        - text: Ayakkabılar
+          href: /shoes/
         - text: Aksesuar & Bakım
           href: /accessories/
         - text: Tümünü Görüntüle

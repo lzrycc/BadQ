@@ -3,18 +3,26 @@ header:
   links:
     - text: Produkter
       links:
-        - text: Lingerisett
-          href: /lingerie-sets/
-        - text: Babydolls & underklänningar
-          href: /babydolls-slips/
-        - text: Teddies & bodys
-          href: /teddies-bodysuits/
-        - text: Sidennattkläder
-          href: /silk-nightwear/
-        - text: Strumpebandshållare & strumpor
-          href: /garters-hosiery/
-        - text: Helkroppsstrumpor
-          href: /bodystockings/
+        - text: Underkläder
+          href: /lingerie/
+        - text: Korsetter
+          href: /corsets/
+        - text: Behåar
+          href: /bras/
+        - text: Badkläder
+          href: /swim/
+        - text: Klänningar
+          href: /dresses/
+        - text: Festkläder
+          href: /clubwear/
+        - text: Kostymer
+          href: /costumes/
+        - text: Plus Size
+          href: /plus-size/
+        - text: Kläder
+          href: /clothing/
+        - text: Skor
+          href: /shoes/
         - text: Tillbehör & skötsel
           href: /accessories/
         - text: Visa alla
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produkter
       links:
-        - text: Lingerisett
-          href: /lingerie-sets/
-        - text: Babydolls & underklänningar
-          href: /babydolls-slips/
-        - text: Teddies & bodys
-          href: /teddies-bodysuits/
-        - text: Sidennattkläder
-          href: /silk-nightwear/
-        - text: Strumpebandshållare & strumpor
-          href: /garters-hosiery/
-        - text: Helkroppsstrumpor
-          href: /bodystockings/
+        - text: Underkläder
+          href: /lingerie/
+        - text: Korsetter
+          href: /corsets/
+        - text: Behåar
+          href: /bras/
+        - text: Badkläder
+          href: /swim/
+        - text: Klänningar
+          href: /dresses/
+        - text: Festkläder
+          href: /clubwear/
+        - text: Kostymer
+          href: /costumes/
+        - text: Plus Size
+          href: /plus-size/
+        - text: Kläder
+          href: /clothing/
+        - text: Skor
+          href: /shoes/
         - text: Tillbehör & skötsel
           href: /accessories/
         - text: Visa alla

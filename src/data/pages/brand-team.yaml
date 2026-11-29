@@ -40,7 +40,7 @@ leadership:
       name: Toby Liu
       description: 15+ years in lingerie manufacturing. Previously led design at a major Chinese intimate apparel manufacturer. Holds multiple design awards in lingerie.
       icon: tabler:crown
-      image: https://assets.badq.com/images/badq/team/badq-toby-liu-team.webp
+      image: https://assets.badq.com/images/badq/team/badq-toby-liu-team-200w.webp
     - title: Chief Engineer
       name: Zhang Wei
       description: 20+ years in lace fabrication and garment construction. Former technical director at a European lingerie brand.
@@ -65,7 +65,7 @@ leadership:
       name: Helen Lee
       description: 15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.
       icon: tabler:briefcase
-      image: https://assets.badq.com/images/badq/team/badq-helen-contact-sales.webp
+      image: https://assets.badq.com/images/badq/team/badq-helen-contact-sales-480w.webp
 philosophy:
   tagline: Design Philosophy
   title: Fit-Led Design<br />— Every Detail Matters

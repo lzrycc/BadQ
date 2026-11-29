@@ -3,18 +3,26 @@ header:
   links:
     - text: Produk
       links:
-        - text: Set Lingeri
-          href: /lingerie-sets/
-        - text: Babydoll & Gaun Tidur
-          href: /babydolls-slips/
-        - text: Teddy & Bodysuit
-          href: /teddies-bodysuits/
-        - text: Pakaian Tidur Sutera
-          href: /silk-nightwear/
-        - text: Ikat Kaki & Stokin
-          href: /garters-hosiery/
-        - text: Bodystocking
-          href: /bodystockings/
+        - text: Pakaian Dalam
+          href: /lingerie/
+        - text: Korset
+          href: /corsets/
+        - text: Bra
+          href: /bras/
+        - text: Pakaian Renang
+          href: /swim/
+        - text: Gaun
+          href: /dresses/
+        - text: Pakaian Kelab
+          href: /clubwear/
+        - text: Kostum
+          href: /costumes/
+        - text: Saiz Besar
+          href: /plus-size/
+        - text: Pakaian
+          href: /clothing/
+        - text: Kasut
+          href: /shoes/
         - text: Aksesori & Penjagaan
           href: /accessories/
         - text: Lihat Semua
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produk
       links:
-        - text: Set Lingeri
-          href: /lingerie-sets/
-        - text: Babydoll & Gaun Tidur
-          href: /babydolls-slips/
-        - text: Teddy & Bodysuit
-          href: /teddies-bodysuits/
-        - text: Pakaian Tidur Sutera
-          href: /silk-nightwear/
-        - text: Ikat Kaki & Stokin
-          href: /garters-hosiery/
-        - text: Bodystocking
-          href: /bodystockings/
+        - text: Pakaian Dalam
+          href: /lingerie/
+        - text: Korset
+          href: /corsets/
+        - text: Bra
+          href: /bras/
+        - text: Pakaian Renang
+          href: /swim/
+        - text: Gaun
+          href: /dresses/
+        - text: Pakaian Kelab
+          href: /clubwear/
+        - text: Kostum
+          href: /costumes/
+        - text: Saiz Besar
+          href: /plus-size/
+        - text: Pakaian
+          href: /clothing/
+        - text: Kasut
+          href: /shoes/
         - text: Aksesori & Penjagaan
           href: /accessories/
         - text: Lihat Semua

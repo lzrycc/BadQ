@@ -3,18 +3,26 @@ header:
   links:
     - text: Produtos
       links:
-        - text: Conjuntos de lingerie
-          href: /lingerie-sets/
-        - text: Babydolls & camisolas
-          href: /babydolls-slips/
-        - text: Teddies & bodys
-          href: /teddies-bodysuits/
-        - text: Roupas de dormir de seda
-          href: /silk-nightwear/
-        - text: Ligas & meias
-          href: /garters-hosiery/
-        - text: Meias corporais
-          href: /bodystockings/
+        - text: Lingerie
+          href: /lingerie/
+        - text: Espartilhos
+          href: /corsets/
+        - text: Sutiãs
+          href: /bras/
+        - text: Roupa de Banho
+          href: /swim/
+        - text: Vestidos
+          href: /dresses/
+        - text: Roupa de Festa
+          href: /clubwear/
+        - text: Fantasias
+          href: /costumes/
+        - text: Tamanhos Grandes
+          href: /plus-size/
+        - text: Roupa
+          href: /clothing/
+        - text: Sapatos
+          href: /shoes/
         - text: Acessórios & cuidados
           href: /accessories/
         - text: Ver Todos
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produtos
       links:
-        - text: Conjuntos de lingerie
-          href: /lingerie-sets/
-        - text: Babydolls & camisolas
-          href: /babydolls-slips/
-        - text: Teddies & bodys
-          href: /teddies-bodysuits/
-        - text: Roupas de dormir de seda
-          href: /silk-nightwear/
-        - text: Ligas & meias
-          href: /garters-hosiery/
-        - text: Meias corporais
-          href: /bodystockings/
+        - text: Lingerie
+          href: /lingerie/
+        - text: Espartilhos
+          href: /corsets/
+        - text: Sutiãs
+          href: /bras/
+        - text: Roupa de Banho
+          href: /swim/
+        - text: Vestidos
+          href: /dresses/
+        - text: Roupa de Festa
+          href: /clubwear/
+        - text: Fantasias
+          href: /costumes/
+        - text: Tamanhos Grandes
+          href: /plus-size/
+        - text: Roupa
+          href: /clothing/
+        - text: Sapatos
+          href: /shoes/
         - text: Acessórios & cuidados
           href: /accessories/
         - text: Ver Todos

@@ -3,18 +3,26 @@ header:
   links:
     - text: מוצרים
       links:
-        - text: סטים של הלבשה תחתונה
-          href: /lingerie-sets/
-        - text: בייבידול וכתונות לילה
-          href: /babydolls-slips/
-        - text: טדי ובודי
-          href: /teddies-bodysuits/
-        - text: בגדי לילה ממשי
-          href: /silk-nightwear/
-        - text: חגורות גרטר וגרביים
-          href: /garters-hosiery/
-        - text: בודיסטוקינג
-          href: /bodystockings/
+        - text: הלבשה תחתונה
+          href: /lingerie/
+        - text: מחוכים
+          href: /corsets/
+        - text: חזיות
+          href: /bras/
+        - text: בגדי ים
+          href: /swim/
+        - text: שמלות
+          href: /dresses/
+        - text: בגדי מועדונים
+          href: /clubwear/
+        - text: תחפושות
+          href: /costumes/
+        - text: מידות גדולות
+          href: /plus-size/
+        - text: ביגוד
+          href: /clothing/
+        - text: נעליים
+          href: /shoes/
         - text: אביזרים וטיפול
           href: /accessories/
         - text: צפו בהכל
@@ -47,18 +55,26 @@ footer:
   links:
     - title: מוצרים
       links:
-        - text: סטים של הלבשה תחתונה
-          href: /lingerie-sets/
-        - text: בייבידול וכתונות לילה
-          href: /babydolls-slips/
-        - text: טדי ובודי
-          href: /teddies-bodysuits/
-        - text: בגדי לילה ממשי
-          href: /silk-nightwear/
-        - text: חגורות גרטר וגרביים
-          href: /garters-hosiery/
-        - text: בודיסטוקינג
-          href: /bodystockings/
+        - text: הלבשה תחתונה
+          href: /lingerie/
+        - text: מחוכים
+          href: /corsets/
+        - text: חזיות
+          href: /bras/
+        - text: בגדי ים
+          href: /swim/
+        - text: שמלות
+          href: /dresses/
+        - text: בגדי מועדונים
+          href: /clubwear/
+        - text: תחפושות
+          href: /costumes/
+        - text: מידות גדולות
+          href: /plus-size/
+        - text: ביגוד
+          href: /clothing/
+        - text: נעליים
+          href: /shoes/
         - text: אביזרים וטיפול
           href: /accessories/
         - text: צפו בהכל

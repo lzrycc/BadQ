@@ -3,18 +3,26 @@ header:
   links:
     - text: Produse
       links:
-        - text: Seturi de lenjerie
-          href: /lingerie-sets/
-        - text: Babydolls și cămăși de noapte
-          href: /babydolls-slips/
-        - text: Teddy și body-uri
-          href: /teddies-bodysuits/
-        - text: Lenjerie de noapte din mătase
-          href: /silk-nightwear/
-        - text: Jartiere și ciorapi
-          href: /garters-hosiery/
-        - text: Dresuri de corp
-          href: /bodystockings/
+        - text: Lenjerie
+          href: /lingerie/
+        - text: Corsete
+          href: /corsets/
+        - text: Sutiene
+          href: /bras/
+        - text: Costume de Baie
+          href: /swim/
+        - text: Rochii
+          href: /dresses/
+        - text: Ținute de Club
+          href: /clubwear/
+        - text: Costume
+          href: /costumes/
+        - text: Mărimi Mari
+          href: /plus-size/
+        - text: Haine
+          href: /clothing/
+        - text: Pantofi
+          href: /shoes/
         - text: Accesorii și îngrijire
           href: /accessories/
         - text: Vezi toate
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produse
       links:
-        - text: Seturi de lenjerie
-          href: /lingerie-sets/
-        - text: Babydolls și cămăși de noapte
-          href: /babydolls-slips/
-        - text: Teddy și body-uri
-          href: /teddies-bodysuits/
-        - text: Lenjerie de noapte din mătase
-          href: /silk-nightwear/
-        - text: Jartiere și ciorapi
-          href: /garters-hosiery/
-        - text: Dresuri de corp
-          href: /bodystockings/
+        - text: Lenjerie
+          href: /lingerie/
+        - text: Corsete
+          href: /corsets/
+        - text: Sutiene
+          href: /bras/
+        - text: Costume de Baie
+          href: /swim/
+        - text: Rochii
+          href: /dresses/
+        - text: Ținute de Club
+          href: /clubwear/
+        - text: Costume
+          href: /costumes/
+        - text: Mărimi Mari
+          href: /plus-size/
+        - text: Haine
+          href: /clothing/
+        - text: Pantofi
+          href: /shoes/
         - text: Accesorii și îngrijire
           href: /accessories/
         - text: Vezi toate

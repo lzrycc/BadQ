@@ -3,18 +3,26 @@ header:
   links:
     - text: Produkty
       links:
-        - text: Soupravy prádla
-          href: /lingerie-sets/
-        - text: Babydolly a noční košilky
-          href: /babydolls-slips/
-        - text: Teddy a body
-          href: /teddies-bodysuits/
-        - text: Hedvábné noční prádlo
-          href: /silk-nightwear/
-        - text: Podvazkové pásy a punčochy
-          href: /garters-hosiery/
-        - text: Body punčochy
-          href: /bodystockings/
+        - text: Prádlo
+          href: /lingerie/
+        - text: Korzety
+          href: /corsets/
+        - text: Podprsenky
+          href: /bras/
+        - text: Plavky
+          href: /swim/
+        - text: Šaty
+          href: /dresses/
+        - text: Clubwear
+          href: /clubwear/
+        - text: Kostýmy
+          href: /costumes/
+        - text: Velké velikosti
+          href: /plus-size/
+        - text: Oblečení
+          href: /clothing/
+        - text: Boty
+          href: /shoes/
         - text: Doplňky a péče
           href: /accessories/
         - text: Zobrazit vše
@@ -47,18 +55,26 @@ footer:
   links:
     - title: Produkty
       links:
-        - text: Soupravy prádla
-          href: /lingerie-sets/
-        - text: Babydolly a noční košilky
-          href: /babydolls-slips/
-        - text: Teddy a body
-          href: /teddies-bodysuits/
-        - text: Hedvábné noční prádlo
-          href: /silk-nightwear/
-        - text: Podvazkové pásy a punčochy
-          href: /garters-hosiery/
-        - text: Body punčochy
-          href: /bodystockings/
+        - text: Prádlo
+          href: /lingerie/
+        - text: Korzety
+          href: /corsets/
+        - text: Podprsenky
+          href: /bras/
+        - text: Plavky
+          href: /swim/
+        - text: Šaty
+          href: /dresses/
+        - text: Clubwear
+          href: /clubwear/
+        - text: Kostýmy
+          href: /costumes/
+        - text: Velké velikosti
+          href: /plus-size/
+        - text: Oblečení
+          href: /clothing/
+        - text: Boty
+          href: /shoes/
         - text: Doplňky a péče
           href: /accessories/
         - text: Zobrazit vše
