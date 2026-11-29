@@ -64,6 +64,15 @@ jobs:
         name: Optimize R2 assets
         run: npm run build:assets
       - if: steps.guard.outputs.enabled == 'true'
+        name: Ensure R2 buckets + Vectorize index exist
+        run: |
+          npx wrangler r2 bucket create badq-assets || true
+          npx wrangler r2 bucket create badq-data || true
+          npx wrangler vectorize index create ai-index --dimensions=768 --metric=cosine || true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - if: steps.guard.outputs.enabled == 'true'
         name: Upload assets to R2
         run: node scripts/fast-upload-r2.mjs
         env:
