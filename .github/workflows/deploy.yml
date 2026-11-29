@@ -194,3 +194,114 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - if: steps.guard.outputs.enabled == 'true'
+        name: Bind custom domains (badq.com + assets.badq.com)
+        run: |
+          set -euo pipefail
+          CF_API="https://api.cloudflare.com/client/v4"
+          AUTH=(-H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" -H "Content-Type: application/json")
+
+          # 1. Resolve zone id (prefer secret; fall back to API lookup by name)
+          ZONE_ID="${CLOUDFLARE_ZONE_ID:-}"
+          if [ -z "$ZONE_ID" ]; then
+            HTTP_CODE=$(curl -s -o /tmp/zones.json -w "%{http_code}" "${AUTH[@]}" "$CF_API/zones?name=badq.com")
+            if [ "$HTTP_CODE" != "200" ]; then
+              echo "ERROR: zones lookup returned HTTP $HTTP_CODE — token may lack Zone > Zone > Read permission."
+              cat /tmp/zones.json
+              exit 1
+            fi
+            ZONE_ID=$(jq -r '.result[0].id // empty' /tmp/zones.json)
+          fi
+          if [ -z "$ZONE_ID" ]; then
+            echo "ERROR: could not resolve zone id for badq.com"
+            exit 1
+          fi
+          echo "Zone badq.com id: $ZONE_ID"
+
+          # Remove only address records (A/AAAA/CNAME) at a name; keep MX/TXT/CAA/NS intact.
+          clear_addr_records() {
+            local name="$1" rec_id rec_type rec_content
+            curl -s "${AUTH[@]}" "$CF_API/zones/$ZONE_ID/dns_records?name=$name&per_page=100" -o /tmp/recs.json
+            jq -r '.result[]? | select(.type=="A" or .type=="AAAA" or .type=="CNAME") | "\(.id)\t\(.type)\t\(.content)"' /tmp/recs.json |
+            while IFS=$'\t' read -r rec_id rec_type rec_content; do
+              echo "Removing old $name record: $rec_type -> $rec_content"
+              curl -s -X DELETE "${AUTH[@]}" "$CF_API/zones/$ZONE_ID/dns_records/$rec_id" -o /dev/null
+            done
+          }
+
+          ensure_cname() {
+            local name="$1" target="$2" existing
+            existing=$(curl -s "${AUTH[@]}" "$CF_API/zones/$ZONE_ID/dns_records?type=CNAME&name=$name" | jq -r '.result[0].id // empty')
+            if [ -n "$existing" ]; then
+              echo "CNAME $name already exists (id $existing)"
+              return 0
+            fi
+            HTTP_CODE=$(curl -s -o /tmp/cname.json -w "%{http_code}" -X POST "${AUTH[@]}" "$CF_API/zones/$ZONE_ID/dns_records" \
+              -d "{\"type\":\"CNAME\",\"name\":\"$name\",\"content\":\"$target\",\"proxied\":true}")
+            if [ "$HTTP_CODE" != "200" ]; then
+              echo "ERROR: CNAME create for $name returned HTTP $HTTP_CODE"
+              cat /tmp/cname.json
+              exit 1
+            fi
+            echo "Created CNAME $name -> $target (proxied)"
+          }
+
+          # 2. Bind badq.com (apex) to the Pages project and cut DNS over to it
+          clear_addr_records badq.com
+          HTTP_CODE=$(curl -s -o /tmp/pd.json -w "%{http_code}" -X POST "${AUTH[@]}" \
+            "$CF_API/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/badq/domains" -d '{"name":"badq.com"}')
+          if [ "$HTTP_CODE" != "200" ]; then
+            if ! jq -e '.errors[]?.message | test("already|exist"; "i")' /tmp/pd.json >/dev/null 2>&1; then
+              echo "ERROR: Pages domain add returned HTTP $HTTP_CODE"
+              cat /tmp/pd.json
+              exit 1
+            fi
+            echo "Pages domain badq.com already attached"
+          else
+            echo "Pages domain badq.com attached"
+          fi
+          ensure_cname badq.com badq.pages.dev
+
+          # 3. Attach assets.badq.com to the badq-assets R2 bucket
+          clear_addr_records assets.badq.com
+          HTTP_CODE=$(curl -s -o /tmp/r2d.json -w "%{http_code}" -X POST "${AUTH[@]}" \
+            "$CF_API/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets/badq-assets/domains/custom" \
+            -d "{\"domain\":\"assets.badq.com\",\"enabled\":true,\"zoneId\":\"$ZONE_ID\"}")
+          if [ "$HTTP_CODE" != "200" ]; then
+            if ! jq -e '.errors[]?.message | test("already|exist|duplicate"; "i")' /tmp/r2d.json >/dev/null 2>&1; then
+              echo "ERROR: R2 custom domain attach returned HTTP $HTTP_CODE"
+              cat /tmp/r2d.json
+              exit 1
+            fi
+            echo "R2 custom domain assets.badq.com already attached"
+          else
+            echo "R2 custom domain assets.badq.com attached"
+          fi
+          # The attach call normally auto-creates the DNS record for in-account zones.
+          # Wait briefly, then fall back to a proxied CNAME to the account's R2 S3
+          # endpoint if it did not.
+          sleep 15
+          assets_rec=$(curl -s "${AUTH[@]}" "$CF_API/zones/$ZONE_ID/dns_records?name=assets.badq.com" | jq -r '.result[0].id // empty')
+          if [ -z "$assets_rec" ]; then
+            echo "assets.badq.com DNS record not auto-created; creating fallback CNAME"
+            ensure_cname assets.badq.com "${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          else
+            echo "assets.badq.com DNS record present (id $assets_rec)"
+          fi
+
+          # 4. Purge zone cache so stale old-site responses are dropped
+          curl -s -X POST "${AUTH[@]}" "$CF_API/zones/$ZONE_ID/purge_cache" -d '{"purge_everything":true}' -o /tmp/purge.json
+          jq -r 'if .success then "Zone cache purged" else "Purge failed (non-fatal)" end' /tmp/purge.json || true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+      - if: steps.guard.outputs.enabled == 'true'
+        name: Verify live endpoints (informational)
+        run: |
+          sleep 45
+          for url in "https://badq.com/" "https://assets.badq.com/images/default.webp" "https://badq.pages.dev/"; do
+            code=$(curl -s -o /dev/null -m 30 -w "%{http_code}" "$url" || echo "ERR")
+            echo "$url -> HTTP $code"
+          done
+          echo "Note: custom domain DNS/SSL can take several minutes to activate; non-200s here are not failures."

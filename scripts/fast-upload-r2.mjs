@@ -8,7 +8,10 @@ const ROOT = path.resolve(__dirname, '..');
 const PUBLIC_DIR = path.join(ROOT, process.env.R2_ASSET_DIR || 'public');
 const BUCKET = 'badq-assets';
 const API_TOKEN = process.env.CLOUDFLARE_API_TOKEN;
-const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '2ac0f11c5362bbba3a7b34693dd56ba4';
+const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID;
+if (!API_TOKEN || !ACCOUNT_ID) {
+  throw new Error('CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID env vars are required');
+}
 const ASSET_BASE = process.env.ASSETS_BASE_URL || 'https://assets.badq.com';
 // Required only for the post-deploy edge-cache purge of data/*. If unset, the
 // purge step is skipped (deploy still succeeds, but stale data may be cached).
