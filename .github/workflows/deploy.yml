@@ -309,7 +309,7 @@ jobs:
         name: Verify live endpoints (informational)
         run: |
           sleep 45
-          for url in "https://badq.com/" "https://assets.badq.com/images/default.webp" "https://badq.pages.dev/"; do
+          for url in "https://badq.com/" "https://assets.badq.com/images/default-480w.webp" "https://badq.pages.dev/"; do
             code=$(curl -s -o /dev/null -m 30 -w "%{http_code}" "$url" || echo "ERR")
             echo "$url -> HTTP $code"
           done
