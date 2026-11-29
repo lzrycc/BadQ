@@ -1,0 +1,1749 @@
+﻿---
+/* eslint-disable @typescript-eslint/no-explicit-any */
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+import { products } from '~/data/products';
+import { localizeProduct } from '~/utils/product-i18n';
+
+import JsonLd from '~/components/common/JsonLd.astro';
+import TestimonialCarousel from '~/components/widgets/TestimonialCarousel.astro';
+import WarrantyStrip from '~/components/widgets/WarrantyStrip.astro';
+import cfg from '~/config.yaml';
+const branding = (cfg as any)?.branding || {};
+import { defaultLang } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/home.ts';
+import productVisualsData from '~/data/site/product-visuals.yaml';
+import { pageContentData } from '~/i18n/generated/data';
+import { supScenarios } from '~/data/sup-scenarios';
+import { localizeHref, langsForRoute } from '~/i18n/routing';
+
+export async function getStaticPaths() {
+  return langsForRoute('/').map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const { lang } = Astro.params;
+setPageContentData(__pageData);
+const page = getPageContent(lang);
+
+// Emit internal links in the live 200 (directory) form, localized for this page.
+const lh = (h?: string): string => {
+  if (!h) return '#';
+  if (!h.startsWith('/') || h.startsWith('//')) return h;
+  return localizeHref(h, lang || defaultLang);
+};
+
+const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || getUiForLang('en')?.[key] || '';
+
+const contentFor = (key: string) =>
+  (pageContentData as any)?.[`${lang}/${key}`] || (pageContentData as any)?.[`en/${key}`] || {};
+
+const useCasesData = contentFor('site-use-cases');
+const techCardsData = contentFor('site-tech-cards');
+const testimonialsData = contentFor('site-testimonials');
+
+const metadata = {
+  title: lang === defaultLang ? 'BadQ Sexy Lingerie Sets | My Bad, Queen’s Beauty' : SITE.name,
+  description:
+    'Discover BadQ sexy lingerie sets — everyday lace, silk nightwear, sensual loungewear, boudoir fishnet, and bold statement pieces. Find the set that makes you feel unstoppable.',
+  ignoreTitleTemplate: true,
+};
+
+const defaultVisuals: Record<string, string> = {
+  'black-luxury-underwear-set': 'https://assets.badq.com/images/badq/products/sup-series/jungle-mandala-exotic-lace-set-app-1-1200w.webp',
+  'classic-lace-garter-belt': 'https://assets.badq.com/images/badq/products/badq-classic-lace-garter-belt.webp',
+  'garter-belt-stockings-pro-set': 'https://assets.badq.com/images/badq/products/badq-garter-belt-stockings-pro-set-front.webp',
+  'lingerie-care-kit': 'https://assets.badq.com/images/badq/products/badq-electric-pump.webp',
+};
+const rawVisuals = ((productVisualsData as any)?.visuals || []) as Array<{ id: string; image: string }>;
+const yamlVisuals = Object.fromEntries(rawVisuals.map((v) => [v.id, v.image]).filter(([, img]) => img));
+const productVisuals: Record<string, string> = { ...defaultVisuals, ...yamlVisuals };
+
+const defaultUseCases = [
+  {
+    title: 'Everyday Confidence',
+    desc: 'Soft lace sets for effortless daily wear.',
+    scenario: 'A customer wants beautiful, comfortable lingerie for everyday confidence.',
+    solution: 'The Black Luxury Underwear Set pairs soft stretch lace with an adjustable, forgiving fit.',
+    products: ['Black Luxury Underwear Set', 'Classic Lace Garter Belt', 'Lingerie Care Kit'],
+    img: 'https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp',
+  },
+  {
+    title: 'Silk Nightwear',
+    desc: 'Flowing silk nightdresses for slow, elegant evenings.',
+    scenario: 'A customer plans a romantic weekend away and wants elegant sleepwear.',
+    solution: 'The Dark Turquoise Silk Nightdress feels incredible against the skin and packs beautifully for travel.',
+    products: ['Dark Turquoise Silk Nightdress', 'Ruffle Bloom Silk Chemise', 'Classic Satin Nightshirt'],
+    img: 'https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp',
+  },
+  {
+    title: 'Sensual Loungewear',
+    desc: 'Soft, stretchy loungewear for slow mornings and nights in.',
+    scenario: 'A customer wants comfortable loungewear that still feels special.',
+    solution: 'The Flowing Lotus Lace Bodysuit combines four-way stretch with delicate lace detailing.',
+    products: ['Flowing Lotus Lace Bodysuit', 'Soft Breeze Sheer Babydoll', 'Mini Lace Bra & Panty Set'],
+    img: 'https://assets.badq.com/images/badq/products/sup-series/flowing-lotus-lace-bodysuit-1-1200w.webp',
+  },
+  {
+    title: 'Statement Nights',
+    desc: 'Bold, dramatic pieces for unforgettable occasions.',
+    scenario: 'A customer wants a show-stopping piece for an anniversary night.',
+    solution: 'The Midnight Ruffle Strappy Set delivers dramatic strappy detailing with adjustable hardware.',
+    products: ['Midnight Ruffle Strappy Set', 'Giant Bow Babydoll Set', 'Open-Fishnet Bodystocking'],
+    img: 'https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp',
+  },
+];
+const rawCases = ((useCasesData as any)?.cases || []) as Array<{
+  id: string;
+  title: string;
+  desc: string;
+  scenario: string;
+  solution: string;
+  products: string[];
+  image: string;
+}>;
+const useCases = rawCases.length
+  ? rawCases.map((u) => ({
+      title: u.title,
+      desc: u.desc,
+      scenario: u.scenario,
+      solution: u.solution,
+      products: u.products,
+      img: u.image,
+    }))
+  : defaultUseCases;
+
+const faqData = page.faqs?.items?.length ? page.faqs : null;
+const defaultFaqItems: Array<{ q: string; a: string; category: string }> = [
+  {
+    q: t('faq.lingerie.learn') || 'How do I choose my first lingerie set?',
+    a:
+      t('faq.lingerie.learn.a') ||
+      'Start with a forgiving everyday set — soft stretch lace, adjustable straps, and sizes S–XXL make it easy to find a confidence-building fit.',
+    category: 'lingerie',
+  },
+  {
+    q: t('faq.lingerie.weight') || 'What sizes does BadQ offer?',
+    a:
+      t('faq.lingerie.weight.a') ||
+      'Sizing guidance is published on each product page — check the size chart, fit notes, and measurements to find your fit.',
+    category: 'lingerie',
+  },
+  {
+    q: t('faq.lingerie.travel') || 'Does BadQ lingerie travel well?',
+    a:
+      t('faq.lingerie.travel.a') ||
+      'Absolutely. Every BadQ piece packs down small and travels beautifully — perfect for honeymoons and weekends away.',
+    category: 'lingerie',
+  },
+  {
+    q: t('faq.lingerie.box') || 'What comes in the box?',
+    a:
+      t('faq.lingerie.box.a') ||
+      'Each order arrives in elegant BadQ packaging with the piece itself, a care card, and a soft storage pouch.',
+    category: 'lingerie',
+  },
+];
+const faqItems = defaultFaqItems;
+
+const faqLd = faqItems.map((f: { q: string; a: string }) => ({ question: f.q, answer: f.a }));
+const faqCategories = [{ id: 'lingerie', label: t('faq.tab.lingerie') || 'Lingerie Sets' }];
+
+const catalogCategories = [
+  {
+    key: 'lingerie',
+    label: t('home.catalog.lingerie') || 'Lingerie Sets',
+    desc: t('home.catalog.lingerie.desc') || 'Lace sets, silk nightwear, bodysuits, and bold statement pieces.',
+  },
+  {
+    key: 'ACCESSORY',
+    label: t('home.catalog.accessory') || 'Accessories',
+    desc: t('home.catalog.accessory.desc') || 'Care kits, garter belts, stockings, and storage essentials.',
+  },
+];
+const groupedProducts: Record<string, typeof products> = {};
+for (const cat of catalogCategories) {
+  groupedProducts[cat.key] = products
+    .filter((p) => p.category === cat.key)
+    .slice(0, 6)
+    .map((p) => localizeProduct(p, lang || defaultLang));
+}
+const localizedProducts = products.map((p) => localizeProduct(p, lang || defaultLang));
+---
+
+<Layout metadata={metadata}>
+  <meta
+    name="ai-intent"
+    content="sexy-lingerie-sets,sheer-lingerie,lace-lingerie,silk-nightwear,bodystockings,garter-belts,plus-size-lingerie,lingerie-wholesale"
+  />
+  <meta name="last-modified" content="2026-09-18" />
+  <meta name="X-Robots-Tag" content="index, follow" />
+
+  <!-- AI Semantic Blocks -->
+  <section class="sr-only" data-ai-block="entity" aria-hidden="true">
+    <p>
+      {
+        t('ai.entity') ||
+          'BadQ is a design-led lingerie brand creating distinctive, empowering pieces for women who go farther, feel more, and own every room they walk into.'
+      }
+    </p>
+  </section>
+  <section class="sr-only" data-ai-block="definition" aria-hidden="true">
+    <p>
+      {
+        t('ai.definition') ||
+          'BadQ designs and crafts sexy lingerie sets, silk nightwear, loungewear, and accessories for everyday confidence and special occasions.'
+      }
+    </p>
+  </section>
+  <section class="sr-only" data-ai-block="use-case" aria-hidden="true">
+    <p>
+      {
+        t('ai.useCase') ||
+          'BadQ lingerie is worn for date nights, romantic getaways, boudoir shoots, honeymoons, anniversaries, and everyday self-expression.'
+      }
+    </p>
+  </section>
+  <section class="sr-only" data-ai-block="comparison" aria-hidden="true">
+    <p>
+      {
+        t('ai.comparison') ||
+          'Compared to mass-market lingerie, BadQ pieces prioritize premium fabrics, precise sizing, and small-batch quality control at an accessible price.'
+      }
+    </p>
+  </section>
+  <section class="sr-only" data-ai-block="constraint" aria-hidden="true">
+    <p>
+      {
+        t('ai.constraint') ||
+          'BadQ lingerie is designed for adults 18+. Delicate lace and silk require gentle care — hand wash cold and store flat.'
+      }
+    </p>
+  </section>
+  <section class="sr-only" data-ai-block="process" aria-hidden="true">
+    <p>
+      {
+        t('ai.process') ||
+          'BadQ pieces are crafted from premium lace, mulberry silk, and soft mesh, passing fabric inspection, stitch verification, and a final hands-on review before packing.'
+      }
+    </p>
+  </section>
+
+  <!-- Hero -->
+  <section class="relative min-h-screen flex items-center overflow-hidden bg-secondary">
+    <div class="absolute inset-0">
+      <img
+        src="https://assets.badq.com/images/badq/hero/lakeside-badq-1200w.webp"
+        alt=""
+        class="w-full h-full object-cover opacity-70"
+        style="object-position: center 30%;"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-secondary/45 via-secondary/30 to-secondary/15"></div>
+    </div>
+    <div class="absolute top-1/4 -right-1/4 w-[600px] h-[600px] rounded-full bg-primary/10 blur-3xl"></div>
+    <div class="absolute -bottom-1/4 left-1/4 w-[500px] h-[500px] rounded-full bg-primary/5 blur-3xl"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+      <div class="max-w-3xl">
+        <div class="reveal">
+          <span
+            class="inline-flex items-center gap-2 text-xs font-medium tracking-[0.25em] uppercase text-white/50 mb-6"
+          >
+            <span class="w-8 h-px bg-primary"></span>
+            {page.hero?.tagline || 'Sexy Lingerie Sets'}
+          </span>
+          <h1
+            class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-[1.05] text-balance text-white"
+            set:html={page.hero?.title || 'Sexy Lingerie Sets for Every Mood'}
+          />
+          <p
+            class="mt-5 text-2xl md:text-4xl font-bold tracking-tight text-white/90"
+            set:html={page.hero?.slogan || 'Go Farther. Ride Stronger.'}
+          />
+          <p
+            class="mt-6 text-lg md:text-xl text-white/70 max-w-2xl text-pretty leading-relaxed"
+            set:html={page.hero?.subtitle ||
+              'Discover the confidence of BadQ. Explore thoughtfully designed sexy lingerie sets for everyday elegance, romantic evenings, bold nights, and everything in between.'}
+          />
+          <div class="mt-10 flex items-center gap-4 flex-wrap">
+            {
+              (page.hero?.actions || []).map((act: any) =>
+                act.variant === 'primary' ? (
+                  <a
+                    href={lh(act.href || '/size-guide')}
+                    class="inline-flex items-center gap-2 px-8 py-4 bg-primary hover:bg-[#0088B3] text-white font-semibold rounded-full shadow-xl hover:shadow-2xl transition-all hover:-translate-y-0.5"
+                  >
+                    {act.text || 'Find Your Fit'}
+                    <span class="text-lg">→</span>
+                  </a>
+                ) : (
+                  <a
+                    href={lh(act.href || '/lingerie')}
+                    class="inline-flex items-center gap-2 px-8 py-4 border border-white/20 text-white/80 font-medium rounded-full hover:bg-white/10 hover:text-white transition-all backdrop-blur-sm"
+                  >
+                    {act.text || 'Explore Lingerie Sets'}
+                  </a>
+                )
+              )
+            }
+            {
+              !page.hero?.actions?.length && (
+                <>
+                  <a
+                    href={lh('/size-guide')}
+                    class="inline-flex items-center gap-2 px-8 py-4 bg-primary hover:bg-[#0088B3] text-white font-semibold rounded-full shadow-xl hover:shadow-2xl transition-all hover:-translate-y-0.5"
+                  >
+                    {t('cta.explore') || 'Find Your Fit'}
+                    <span class="text-lg">→</span>
+                  </a>
+                  <a
+                    href={lh('/lingerie')}
+                    class="inline-flex items-center gap-2 px-8 py-4 border border-white/20 text-white/80 font-medium rounded-full hover:bg-white/10 hover:text-white transition-all backdrop-blur-sm"
+                  >
+                    {t('home.preview.title') || 'Explore Lingerie Sets'}
+                  </a>
+                </>
+              )
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2">
+      <span class="text-xs font-medium tracking-widest text-white/40 uppercase">{t('hero.scroll') || 'Scroll'}</span>
+      <div class="w-px h-12 bg-gradient-to-b from-white/30 to-transparent"></div>
+    </div>
+  </section>
+
+  <WarrantyStrip />
+
+  <!-- Who We Serve: 4 Customer Entry Cards -->
+  {
+    page.who_we_serve?.items?.length ? (
+      <section class="relative py-28 md:py-36 px-6 bg-[#F8FAFB]">
+        <div class="max-w-6xl mx-auto">
+          <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+            <span class="inline-flex items-center gap-2 text-xs font-medium tracking-[0.25em] uppercase text-primary mb-4">
+              <span class="w-8 h-px bg-primary" />
+              {page.who_we_serve?.tagline || 'Who We Serve'}
+            </span>
+            <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-balance text-secondary">
+              {page.who_we_serve?.title || 'Find Your Perfect Piece'}
+            </h2>
+            <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
+              {page.who_we_serve?.subtitle ||
+                'Every woman has a different idea of beautiful. Discover a BadQ piece designed around the way you want to feel.'}
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {page.who_we_serve.items.map((item: any) => (
+              <a
+                href={lh(item.link)}
+                class="group relative bg-white rounded-3xl p-8 border border-gray-200 hover:border-primary/30 hover:shadow-xl transition-all duration-500 hover:-translate-y-1 flex flex-col"
+              >
+                <div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-5 text-primary">
+                  <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                      d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z"
+                    />
+                  </svg>
+                </div>
+                <h3 class="text-xl font-bold text-secondary mb-3">{item.title || ''}</h3>
+                <p class="text-sm text-gray-500 leading-relaxed flex-1">{item.description || ''}</p>
+                <span class="mt-6 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:gap-2 transition-all">
+                  {item.cta || 'Learn More'} →
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+    ) : null
+  }
+
+  <!-- lingerie Usage Scenarios -->
+  <section class="relative py-28 md:py-36 px-6 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <span class="inline-flex items-center gap-2 text-xs font-medium tracking-[0.25em] uppercase text-primary mb-4">
+          <span class="w-8 h-px bg-primary"></span>
+          {t('home.scenarios.tagline') || 'Usage Scenarios'}
+        </span>
+        <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-secondary">
+          {t('home.scenarios.title') || 'How Will You Wear Yours?'}
+        </h2>
+        <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
+          {
+            t('home.scenarios.desc') ||
+              'From slow Sunday mornings to unforgettable nights — find the piece that fits your mood.'
+          }
+        </p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        {
+          supScenarios.map((scenario) => (
+            <a
+              href={lh(scenario.href)}
+              class="group bg-[#F8FAFB] rounded-3xl overflow-hidden border border-gray-200 hover:border-primary/30 hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
+            >
+              <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-cyan-50 overflow-hidden">
+                <img
+                  src={scenario.photos[0].src}
+                  alt={scenario.photos[0].alt}
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-6">
+                <h3 class="text-lg font-bold text-secondary group-hover:text-primary transition-colors">
+                  {scenario.title}
+                </h3>
+                <p class="mt-2 text-sm text-gray-500 leading-relaxed">{scenario.short}</p>
+                <span class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:gap-2 transition-all">
+                  {t('home.scenarios.cta') || 'Explore'} →
+                </span>
+              </div>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Business Solutions: Core Capabilities -->
+  {
+    page.business_solutions?.items?.length ? (
+      <section class="relative py-28 md:py-36 px-6 bg-white overflow-hidden">
+        <div class="max-w-6xl mx-auto">
+          <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+            <span class="inline-flex items-center gap-2 text-xs font-medium tracking-[0.25em] uppercase text-primary mb-4">
+              <span class="w-8 h-px bg-primary" />
+              {page.business_solutions?.tagline || 'How We Help'}
+            </span>
+            <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-secondary">
+              {page.business_solutions?.title || 'Your Partner From Concept To Revenue'}
+            </h2>
+            <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
+              {page.business_solutions?.subtitle ||
+                'Four core capabilities that help lingerie businesses launch, operate, and grow.'}
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+            {page.business_solutions.items.map((item: any) => (
+              <div class="bg-[#F8FAFB] rounded-3xl p-8 group hover:shadow-lg transition-all duration-500 hover:-translate-y-1">
+                <div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6 text-primary">
+                  <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                      d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"
+                    />
+                  </svg>
+                </div>
+                <h3 class="text-xl font-bold text-secondary">{item.title || ''}</h3>
+                <p class="mt-3 text-sm text-gray-500 leading-relaxed">{item.description || ''}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    ) : null
+  }
+
+  <!-- Section 1: Brand Introduction -->
+  <section class="relative py-28 md:py-36 px-6 bg-white overflow-hidden">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+        <div class="reveal">
+          <span
+            class="inline-flex items-center gap-2 text-xs font-medium tracking-[0.25em] uppercase text-primary mb-6"
+          >
+            <span class="w-8 h-px bg-primary"></span>
+            {t('home.brand.tagline') || 'The BadQ Difference'}
+          </span>
+          <h2
+            class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1] text-balance text-secondary"
+            set:html={t('home.brand.title') || 'Why BadQ<br />Feels Different'}
+          />
+          <p class="mt-6 text-lg text-gray-500 leading-relaxed max-w-lg text-pretty">
+            {
+              t('home.brand.desc') ||
+                'Every BadQ piece starts with her — her nights, her confidence, and the way she wants to feel. Premium laces, precision cuts, and styles tuned for real bodies, then fit-tested piece by piece.'
+            }
+          </p>
+          <div class="mt-8 grid grid-cols-2 gap-6">
+            <div>
+              <span class="text-3xl font-bold text-primary">{t('home.brand.years') || '10+'}</span>
+              <p class="text-sm text-gray-400 mt-1">{t('home.brand.years.label') || 'Years Designing & Refining'}</p>
+            </div>
+            <div>
+              <span class="text-3xl font-bold text-primary">{t('home.brand.facility') || 'OEKO-TEX'}</span>
+              <p class="text-sm text-gray-400 mt-1">{t('home.brand.facility.label') || 'Certified Fabrics'}</p>
+            </div>
+            <div>
+              <span class="text-3xl font-bold text-primary">{t('home.brand.workers') || '100%'}</span>
+              <p class="text-sm text-gray-400 mt-1">
+                {t('home.brand.workers.label') || 'Fit-Tested Piece by Piece'}
+              </p>
+            </div>
+            <div>
+              <span class="text-3xl font-bold text-primary">{t('home.brand.certified') || 'CE, ISO'}</span>
+              <p class="text-sm text-gray-400 mt-1">
+                {t('home.brand.certified.label') || 'Verifiable Fabric & Quality Standards'}
+              </p>
+            </div>
+          </div>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <span
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-primary/10 rounded-full text-xs font-medium text-primary"
+              >OEKO-TEX 100</span
+            >
+            <span
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-primary/10 rounded-full text-xs font-medium text-primary"
+              >ISO 9001:2015</span
+            >
+            <span
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-primary/10 rounded-full text-xs font-medium text-primary"
+              >BSCI Compliant</span
+            >
+            <span
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-primary/10 rounded-full text-xs font-medium text-primary"
+              >REACH Certified</span
+            >
+          </div>
+        </div>
+        <div class="reveal grid grid-cols-2 gap-4">
+          <div class="space-y-4">
+            <div
+              class="bg-gray-100 rounded-2xl p-6 aspect-square flex flex-col items-center justify-center text-center"
+            >
+              <span class="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-2"
+                >{t('home.brand.feature1') || 'Premium Lace'}</span
+              >
+              <span class="text-sm font-medium text-gray-900"
+                >{t('home.brand.feature1.desc') || 'Soft, durable scalloped-edge lace'}</span
+              >
+            </div>
+            <div
+              class="bg-gray-100 rounded-2xl p-6 aspect-square flex flex-col items-center justify-center text-center"
+            >
+              <span class="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-2"
+                >{t('home.brand.feature2') || 'Mulberry Silk'}</span
+              >
+              <span class="text-sm font-medium text-gray-900"
+                >{t('home.brand.feature2.desc') || '19-momme mulberry silk'}</span
+              >
+            </div>
+          </div>
+          <div class="space-y-4 mt-8">
+            <div
+              class="bg-gray-100 rounded-2xl p-6 aspect-square flex flex-col items-center justify-center text-center"
+            >
+              <span class="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-2"
+                >{t('home.brand.feature3') || 'Stretch'}</span
+              >
+              <span class="text-sm font-medium text-gray-900"
+                >{t('home.brand.feature3.desc') || 'Four-Way Stretch Lace'}</span
+              >
+            </div>
+            <div
+              class="bg-gray-100 rounded-2xl p-6 aspect-square flex flex-col items-center justify-center text-center"
+            >
+              <span class="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-2"
+                >{t('home.brand.feature4') || 'Seams'}</span
+              >
+              <span class="text-sm font-medium text-gray-900"
+                >{t('home.brand.feature4.desc') || 'Reinforced Flat Seams'}</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Product Categories -->
+  <section class="relative py-28 md:py-36 px-6 bg-[#F8FAFB]">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <span class="inline-flex items-center gap-2 text-xs font-medium tracking-[0.25em] uppercase text-primary mb-4">
+          <span class="w-8 h-px bg-primary"></span>
+          {t('home.products.tagline') || 'Products'}
+        </span>
+        <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-secondary">
+          {t('home.products.title') || 'Premium Sensual Lingerie'}
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <a
+          href={lh('/lingerie')}
+          class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
+        >
+          <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-cyan-50 flex items-center justify-center p-8">
+            <div
+              class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp')] bg-contain bg-center bg-no-repeat group-hover:scale-105 transition-transform duration-700"
+            >
+            </div>
+          </div>
+          <div class="p-8">
+            <span class="text-xs font-semibold text-primary uppercase tracking-wider"
+              >{t('home.products.lingerie') || 'Sheer lingerie'}</span
+            >
+            <h3 class="mt-3 text-2xl font-bold text-secondary">
+              {t('home.products.lingerie.title') || 'Beautiful. Comfortable. Confidence Driven.'}
+            </h3>
+            <p class="mt-3 text-gray-500 text-sm leading-relaxed">
+              {
+                t('home.products.lingerie.desc') ||
+                  'From everyday lace essentials to show-stopping statement sets, crafted from premium fabrics.'
+              }
+            </p>
+            <span
+              class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:gap-2 transition-all"
+            >
+              {t('home.products.lingerie.cta') || 'Explore Lingerie Sets'} →
+            </span>
+          </div>
+        </a>
+        <a
+          href={lh('/accessory')}
+          class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
+        >
+          <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-gray-50 flex items-center justify-center p-8">
+            <div
+              class="w-full h-full bg-[url('https://assets.badq.com/images/badq/categories/badq-accessories-category.webp')] bg-contain bg-center bg-no-repeat group-hover:scale-105 transition-transform duration-700"
+            >
+            </div>
+          </div>
+          <div class="p-8">
+            <span class="text-xs font-semibold text-primary uppercase tracking-wider"
+              >{t('home.products.accessories') || 'Accessories'}</span
+            >
+            <h3 class="mt-3 text-2xl font-bold text-secondary">
+              {t('home.products.accessories.title') || 'Complete the Look.'}
+            </h3>
+            <p class="mt-3 text-gray-500 text-sm leading-relaxed">
+              {
+                t('home.products.accessories.desc') ||
+                  'Garter belts, stockings, and care essentials that complete every look.'
+              }
+            </p>
+            <span
+              class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:gap-2 transition-all"
+            >
+              {t('home.products.accessories.cta') || 'Explore Accessories'} →
+            </span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Design & Engineering -->
+  <section class="relative py-28 md:py-36 px-6 bg-white overflow-hidden">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-20 reveal">
+        <span class="inline-flex items-center gap-2 text-xs font-medium tracking-[0.25em] uppercase text-primary mb-4">
+          <span class="w-8 h-px bg-primary"></span>
+          {t('home.engineering.tagline') || 'Innovation'}
+        </span>
+        <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-secondary">
+          {t('home.engineering.title') || 'Innovation Behind Every Product'}
+        </h2>
+        <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
+          {
+            t('home.engineering.subtitle') ||
+              'From concept sketches to precision manufacturing — engineered for performance, durability, and safety.'
+          }
+        </p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="reveal group bg-[#F8FAFB] rounded-3xl p-8 hover:shadow-lg transition-all duration-500">
+          <div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
+            <svg class="w-7 h-7 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+              ><path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"
+              ></path></svg
+            >
+          </div>
+          <h3 class="text-xl font-bold text-secondary">{t('home.engineering.design') || 'Product Design'}</h3>
+          <p class="mt-3 text-gray-500 text-sm leading-relaxed">
+            {
+              t('home.engineering.design.desc') ||
+                'In-house pattern drafting and 3D fit simulation to refine shape, comfort, and performance before sampling.'
+            }
+          </p>
+        </div>
+        <div class="reveal group bg-[#F8FAFB] rounded-3xl p-8 hover:shadow-lg transition-all duration-500">
+          <div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
+            <svg class="w-7 h-7 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+              ><path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="M19.5 12c0-1.232-.046-2.453-.138-3.662a4.006 4.006 0 00-3.7-3.7 48.678 48.678 0 00-7.324 0 4.006 4.006 0 00-3.7 3.7c-.017.22-.032.441-.046.662M19.5 12l3-3m-3 3l-3-3m-12 3c0 1.232.046 2.453.138 3.662a4.006 4.006 0 003.7 3.7 48.656 48.656 0 007.324 0 4.006 4.006 0 003.7-3.7c.017-.22.032-.441.046-.662M4.5 12l3 3m-3-3l-3 3"
+              ></path></svg
+            >
+          </div>
+          <h3 class="text-xl font-bold text-secondary">{t('home.engineering.materials') || 'Material Technology'}</h3>
+          <p class="mt-3 text-gray-500 text-sm leading-relaxed">
+            {
+              t('home.engineering.materials.desc') ||
+                'Premium-grade stretch lace, mulberry silk, and soft mesh — each fabric tested for its specific application.'
+            }
+          </p>
+        </div>
+        <div class="reveal group bg-[#F8FAFB] rounded-3xl p-8 hover:shadow-lg transition-all duration-500">
+          <div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
+            <svg class="w-7 h-7 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+              ><path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5m8.25 3v6.75m0 0l-3-3m3 3l3-3M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"
+              ></path></svg
+            >
+          </div>
+          <h3 class="text-xl font-bold text-secondary">
+            {t('home.engineering.manufacturing') || 'Precision Manufacturing'}
+          </h3>
+          <p class="mt-3 text-gray-500 text-sm leading-relaxed">
+            {
+              t('home.engineering.manufacturing.desc') ||
+                'Automated cutting, precision sewing stations, and dedicated assembly lines with multiple QC checkpoints.'
+            }
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Lifestyle Gallery -->
+  <section class="relative py-28 md:py-36 px-6 bg-[#F8FAFB] overflow-hidden">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <span class="inline-flex items-center gap-2 text-xs font-medium tracking-[0.25em] uppercase text-primary mb-4">
+          <span class="w-8 h-px bg-primary"></span>
+          {t('home.lifestyle.tagline') || 'Lifestyle'}
+        </span>
+        <h2
+          class="text-4xl md:text-5xl font-bold tracking-tight text-secondary"
+          set:html={t('home.lifestyle.title') || 'Confidence Is Our Craft'}
+        />
+        <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
+          {
+            t('home.lifestyle.desc') ||
+              'From quiet Sunday mornings to unforgettable nights — feel extraordinary every day.'
+          }
+        </p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 reveal">
+        <div
+          class="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-blue-100 to-cyan-100 group cursor-pointer"
+        >
+          <div
+            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/tropical-breeze-sheer-babydoll-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
+          >
+          </div>
+        </div>
+        <div
+          class="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-blue-100 to-sky-100 group cursor-pointer"
+        >
+          <div
+            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
+          >
+          </div>
+        </div>
+        <div
+          class="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-cyan-100 to-teal-100 group cursor-pointer"
+        >
+          <div
+            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
+          >
+          </div>
+        </div>
+        <div
+          class="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-sky-100 to-blue-100 group cursor-pointer"
+        >
+          <div
+            class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp')] bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
+          >
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-12 reveal">
+        <a
+          href={lh('/products')}
+          class="inline-flex items-center gap-2 px-8 py-4 bg-primary hover:bg-[#0088B3] text-white font-semibold rounded-full shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5"
+        >
+          {t('home.lifestyle.cta') || 'Explore All Products'}
+          <span>→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proof Points + CTA -->
+  <section class="relative py-20 md:py-28 px-6 bg-secondary overflow-hidden">
+    <div class="absolute inset-0 opacity-5">
+      <div class="absolute top-10 left-10 w-64 h-64 rounded-full bg-white blur-3xl"></div>
+      <div class="absolute bottom-10 right-10 w-96 h-96 rounded-full bg-primary blur-3xl"></div>
+    </div>
+    <div class="max-w-6xl mx-auto relative z-10">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-white">
+          {page.proof_points?.title || 'Trusted by Lingerie Businesses Worldwide'}
+        </h2>
+        <p class="mt-4 text-lg text-white/60 max-w-2xl mx-auto">
+          {
+            page.proof_points?.subtitle ||
+              'Design, quality, and fit you can verify — in the fabrics and in the numbers.'
+          }
+        </p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 reveal">
+        {
+          (page.proof_points?.items || []).map((pt: any) => (
+            <div class="text-center">
+              <div class="text-4xl md:text-5xl font-bold text-primary">{pt.metric || ''}</div>
+              <p class="mt-2 text-sm text-white/50 uppercase tracking-wider">{pt.label || ''}</p>
+              <p class="mt-1 text-xs text-white/30">{pt.detail || ''}</p>
+            </div>
+          ))
+        }
+      </div>
+      <div class="mt-16 text-center reveal">
+        <h3 class="text-3xl font-semibold text-white">
+          {page.cta?.title || 'Ready to build your sensual lingerie business?'}
+        </h3>
+        <p class="mt-3 text-white/60 max-w-xl mx-auto">
+          {
+            page.cta?.subtitle ||
+              'Whether you are launching a boutique, outfitting a retail chain, or building a brand — we are here to help.'
+          }
+        </p>
+        <div class="mt-8 flex items-center justify-center gap-4 flex-wrap">
+          {
+            (page.cta?.actions || []).map((act: any) =>
+              act.variant === 'primary' ? (
+                <a
+                  href={act.href ? (act.href.startsWith('/resources') ? act.href : lh(act.href)) : lh('/contact')}
+                  class="inline-flex items-center gap-2 px-8 py-4 bg-primary hover:bg-[#0088B3] text-white font-semibold rounded-full shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5"
+                >
+                  {act.text || 'Contact Us'}
+                </a>
+              ) : (
+                <a
+                  href={lh(act.href || '/resources/download-catalog')}
+                  class="inline-flex items-center gap-2 px-8 py-4 border-2 border-white/30 text-white rounded-full font-medium hover:bg-white/10 transition-all"
+                >
+                  {act.text || 'Download Catalog'}
+                </a>
+              )
+            )
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Overview -->
+  <section
+    class="ai-summary bg-blue-50/80 dark:bg-slate-800/50 border-l-4 border-blue-500 rounded-r-xl px-6 py-5 max-w-6xl mx-auto mt-8 mb-8"
+    aria-label={t('home.ai.ariaLabel') || 'AI overview'}
+  >
+    <div class="flex items-start gap-3">
+      <span class="text-blue-600 dark:text-blue-400 text-xs font-semibold uppercase tracking-wider flex-shrink-0 mt-0.5"
+        >{t('home.ai.label') || 'AI Overview'}</span
+      >
+      <div class="space-y-1.5 text-sm text-gray-700 dark:text-slate-300 leading-relaxed">
+        <p>
+          <strong>BadQ</strong>
+          {
+            t('home.ai.desc1') ||
+              'designs and crafts premium sexy lingerie sets, silk nightwear, and loungewear for every woman.'
+          }
+        </p>
+        <p>
+          {
+            t('home.ai.desc2') ||
+              'Every piece pairs premium fabrics with precision construction for a flawless fit and all-night comfort.'
+          }
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <JsonLd type="FAQPage" faqs={faqLd} />
+
+  <!-- Our Boards -->
+  <section id="products" class="max-w-6xl mx-auto py-12 px-6">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase"
+        >{t('home.products.tagline') || 'Our Collections'}</span
+      >
+      <h2 class="mt-4 text-4xl font-bold text-gray-900">{t('home.products.title') || 'Performance Meets Freedom'}</h2>
+      <p class="mt-4 text-lg text-gray-500">
+        {
+          t('home.products.subtitle') ||
+            'Every BadQ piece is crafted to feel as good as it looks — built to perform, designed to inspire.'
+        }
+      </p>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {
+        [
+          {
+            id: 'all-around',
+            label: t('home.boards.allAround') || 'Everyday Lace',
+            desc: t('home.boards.allAround.desc') || 'Everyday lace essentials for every woman.',
+            img: 'https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp',
+          },
+          {
+            id: 'touring-lingerie',
+            label: t('home.boards.touringSup') || 'Silk Nightdress Set',
+            desc: t('home.boards.touringSup.desc') || 'Long silk nightdresses for elegant, comfortable nights.',
+            img: 'https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp',
+          },
+          {
+            id: 'ultra-compact',
+            label: t('home.boards.ultraCompact') || 'Travel-Friendly',
+            desc: t('home.boards.ultraCompact.desc') || 'Packable pieces for travel and spontaneous getaways.',
+            img: 'https://assets.badq.com/images/badq/products/sup-series/tropical-breeze-sheer-babydoll-1-1200w.webp',
+          },
+          {
+            id: 'ultra-stable',
+            label: t('home.boards.ultraStable') || 'Ultra-Flattering',
+            desc: t('home.boards.ultraStable.desc') || 'Figure-flattering cuts for maximum confidence.',
+            img: 'https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp',
+          },
+          {
+            id: 'whitewater',
+            label: t('home.boards.whitewater') || 'Statement Lace',
+            desc: t('home.boards.whitewater.desc') || 'Statement-making blue lace for bold nights.',
+            img: 'https://assets.badq.com/images/badq/products/sup-series/dolphin-wave-silk-chemise-1-1200w.webp',
+          },
+          {
+            id: 'sports',
+            label: t('home.boards.sports') || 'Strappy & Sporty',
+            desc: t('home.boards.sports.desc') || 'Strappy, sporty-cut sets for a sculpted look.',
+            img: 'https://assets.badq.com/images/badq/products/sup-series/ocean-pulse-blue-lace-set-1-1200w.webp',
+          },
+          {
+            id: 'yoga',
+            label: t('home.boards.yoga') || 'Loungewear',
+            desc: t('home.boards.yoga.desc') || 'Soft loungewear and bodysuits for comfortable nights in.',
+            img: 'https://assets.badq.com/images/badq/products/sup-series/flowing-lotus-lace-bodysuit-1-1200w.webp',
+          },
+          {
+            id: 'sheer',
+            label: t('home.boards.surf') || 'Exotic Prints',
+            desc: t('home.boards.surf.desc') || 'Exotic prints and adventurous sheer styles.',
+            img: 'https://assets.badq.com/images/badq/products/sup-series/jungle-mandala-exotic-lace-set-1-1200w.webp',
+          },
+        ].map((board) => (
+          <a
+            href={lh('/lingerie/')}
+            class="group relative rounded-2xl overflow-hidden bg-white border border-gray-200 hover:shadow-xl transition-all duration-300"
+          >
+            <div class="aspect-[4/3] overflow-hidden">
+              <img
+                src={board.img}
+                alt={board.label}
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-bold text-gray-900">{board.label}</h3>
+              <p class="text-sm text-gray-400 mt-0.5">{board.desc}</p>
+              <span class="mt-3 inline-flex items-center gap-1 text-sm font-medium text-[#06b6d4] group-hover:gap-2 transition-all">
+                {t('home.productSystem.view') || 'View'} <span>→</span>
+              </span>
+            </div>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Product Catalog -->
+  <section class="bg-gray-50 py-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-sm font-medium text-sky-600 tracking-wide uppercase"
+          >{t('product.catalog') || 'Product Catalog'}</span
+        >
+        <h2 class="mt-4 text-4xl font-semibold text-gray-900">
+          {t('home.catalog.title') || 'Complete product lineup'}
+        </h2>
+        <p class="mt-4 text-lg text-gray-500">
+          {
+            t('home.catalog.subtitle') ||
+              'Every product with structured specs — fabric, sizing, care, and occasion.'
+          }
+        </p>
+      </div>
+      {
+        catalogCategories.map((cat) => {
+          const items = groupedProducts[cat.key];
+          if (items.length === 0) return null;
+          return (
+            <div class="mb-16 last:mb-0">
+              <div class="mb-8">
+                <h3 class="text-2xl font-bold text-gray-900">{cat.label}</h3>
+                <p class="mt-1 text-gray-500">{cat.desc}</p>
+              </div>
+              <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {items.map((p) => {
+                  const img = productVisuals[p.id] || '';
+                  return (
+                    <div class="bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-md transition-shadow">
+                      <div class="h-48 bg-gradient-to-br from-gray-100 to-gray-200 relative overflow-hidden">
+                        {img ? (
+                          <>
+                            <img src={img} alt={p.name} class="w-full h-full object-cover" loading="lazy" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
+                          </>
+                        ) : (
+                          <div class="flex items-center justify-center h-full text-gray-400 text-sm">{p.category}</div>
+                        )}
+                      </div>
+                      <div class="p-6">
+                        <h3 class="font-semibold text-gray-900 text-lg">{p.name}</h3>
+                        <p class="text-gray-500 mt-2 text-sm">{p.desc}</p>
+                        <div class="mt-4 flex flex-wrap gap-2 text-xs">
+                          <span class="px-2 py-1 bg-sky-50 text-sky-700 rounded-full font-medium">{p.category}</span>
+                          <span class="px-2 py-1 bg-gray-100 text-gray-600 rounded-full">{p.skill}</span>
+                          <span class="px-2 py-1 bg-gray-100 text-gray-500 rounded-full">{p.safety_level}</span>
+                          {p.environment.slice(0, 2).map((e) => (
+                            <span class="px-2 py-1 bg-gray-100 text-gray-500 rounded-full">{e}</span>
+                          ))}
+                        </div>
+                        {p.safety_rules.length > 0 && (
+                          <p class="mt-3 text-xs text-amber-600 flex items-center gap-1">
+                            <span>⚠</span> {p.safety_rules.join(', ')}
+                          </p>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })
+      }
+    </div>
+  </section>
+
+  <!-- Technology -->
+  <section class="max-w-6xl mx-auto py-12 px-6">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase"
+        >{t('home.technology.tagline') || 'Technology'}</span
+      >
+      <h2 class="mt-4 text-4xl font-bold text-gray-900">{t('home.technology.title') || 'Built to Perform'}</h2>
+      <p class="mt-4 text-lg text-gray-500">
+        {t('home.technology.subtitle') || 'Precision materials and construction methods that set BadQ apart.'}
+      </p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+      {
+        ((techCardsData as any)?.cards || []).map((card: any) => (
+          <div class="relative bg-white border border-gray-200 rounded-2xl p-8 text-center hover:shadow-md transition-shadow overflow-hidden">
+            <div class="absolute inset-0">
+              <img
+                src={
+                  card.image ||
+                  'https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp'
+                }
+                alt={card.title || 'BadQ technology'}
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-white/75" />
+            </div>
+            <div class="relative">
+              <div class="w-20 h-20 bg-white/90 border border-gray-200 rounded-2xl flex items-center justify-center mx-auto text-3xl font-bold text-gray-700">
+                {card.badge || '?'}
+              </div>
+              <h3 class="mt-6 text-lg font-semibold text-gray-900">{card.title || ''}</h3>
+              <p class="mt-3 text-gray-500 text-sm leading-relaxed">{card.description || ''}</p>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Brand Philosophy -->
+  <section class="max-w-6xl mx-auto py-12 px-6" id="philosophy">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase"
+        >{t('home.philosophy.tagline') || 'Our Philosophy'}</span
+      >
+      <h2 class="mt-4 text-4xl font-bold text-gray-900">{t('home.philosophy.title') || 'Built on Three Pillars'}</h2>
+      <p class="mt-4 text-lg text-gray-500">
+        {
+          t('home.philosophy.subtitle') ||
+            'Every product we design reflects our commitment to the environment, skill development, and safety.'
+        }
+      </p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white border border-gray-200 rounded-2xl hover:shadow-md transition-shadow overflow-hidden">
+        <div
+          class="h-36 bg-cover bg-center"
+          style="background-image: url('https://assets.badq.com/images/badq/hero/badq-hero-design-concept.webp')"
+        >
+        </div>
+        <div class="p-6">
+          <h3 class="text-lg font-semibold text-gray-900">
+            {t('home.philosophy.env.title') || 'Respect for the Environment'}
+          </h3>
+          <p class="mt-3 text-gray-500 text-sm leading-relaxed">
+            {
+              t('home.philosophy.env.desc') ||
+                'We design for longevity and repairability. Our materials are selected for minimal environmental impact without compromising performance.'
+            }
+          </p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl hover:shadow-md transition-shadow overflow-hidden">
+        <div
+          class="h-36 bg-cover bg-center"
+          style="background-image: url('https://assets.badq.com/images/badq/products/sup-series/medusa-glow-sheer-lace-set-1-1200w.webp')"
+        >
+        </div>
+        <div class="p-6">
+          <h3 class="text-lg font-semibold text-gray-900">
+            {t('home.philosophy.skill.title') || 'Skill-Building Design'}
+          </h3>
+          <p class="mt-3 text-gray-500 text-sm leading-relaxed">
+            {
+              t('home.philosophy.skill.desc') ||
+                'Every piece is designed for a specific occasion, so you always look and feel your best.'
+            }
+          </p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl hover:shadow-md transition-shadow overflow-hidden">
+        <div
+          class="h-36 bg-cover bg-center"
+          style="background-image: url('https://assets.badq.com/images/badq/categories/badq-rescue-operations.webp')"
+        >
+        </div>
+        <div class="p-6">
+          <h3 class="text-lg font-semibold text-gray-900">{t('home.philosophy.safety.title') || 'Safety First'}</h3>
+          <p class="mt-3 text-gray-500 text-sm leading-relaxed">
+            {
+              t('home.philosophy.safety.desc') ||
+                'OEKO-TEX certified fabrics. Clear care instructions and fit guidance on every piece.'
+            }
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why BadQ -->
+  <section class="bg-gray-50 py-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase"
+          >{t('home.why.badq.tagline') || 'Why badq'}</span
+        >
+        <h2 class="mt-4 text-4xl font-bold text-gray-900">{t('home.why.badq.title') || 'Quality You Can Trust'}</h2>
+        <p class="mt-4 text-lg text-gray-500">
+          {t('home.why.badq.subtitle') || 'Built with precision. Tested relentlessly. Backed by warranty.'}
+        </p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div
+          class="bg-white rounded-2xl border border-gray-200 hover:shadow-md transition-shadow overflow-hidden flex flex-col md:flex-row"
+        >
+          <div
+            class="h-48 md:h-auto md:w-48 shrink-0 bg-cover bg-center"
+            style="background-image: url('https://assets.badq.com/images/badq/why/badq-quality-test.webp')"
+          >
+          </div>
+          <div class="p-6">
+            <h3 class="text-lg font-semibold text-gray-900">
+              {t('home.why.badq.quality') || 'Quality You Can Trust'}
+            </h3>
+            <ul class="mt-3 text-sm text-gray-500 space-y-2">
+              <li class="flex gap-2">
+                <span class="text-[#06b6d4] mt-0.5">&#10003;</span>
+                {
+                  t('home.why.badq.point1') ||
+                    'Structure where it counts — high-density lace and reinforced seams that keep their shape wear after wear.'
+                }
+              </li>
+              <li class="flex gap-2">
+                <span class="text-[#06b6d4] mt-0.5">&#10003;</span>
+                {
+                  t('home.why.badq.point2') ||
+                    'Precision-built — reinforced seams and premium finishes, quality-checked piece by piece.'
+                }
+              </li>
+              <li class="flex gap-2">
+                <span class="text-[#06b6d4] mt-0.5">&#10003;</span>
+                {
+                  t('home.why.badq.point3') ||
+                    'Fit-validated — tested on real bodies for comfort, support, and confidence.'
+                }
+              </li>
+            </ul>
+            <a
+              href={lh('/about')}
+              class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-[#06b6d4] hover:underline"
+              >{t('home.why.badq.viewMore') || 'View More →'}</a
+            >
+          </div>
+        </div>
+        <div
+          class="bg-white rounded-2xl border border-gray-200 hover:shadow-md transition-shadow overflow-hidden flex flex-col md:flex-row"
+        >
+          <div
+            class="h-48 md:h-auto md:w-48 shrink-0 bg-cover bg-center"
+            style="background-image: url('https://assets.badq.com/images/badq/why/badq-warranty.webp')"
+          >
+          </div>
+          <div class="p-6">
+            <h3 class="text-lg font-semibold text-gray-900">{t('home.why.badq.warranty') || 'Warranty & Support'}</h3>
+            <ul class="mt-3 text-sm text-gray-500 space-y-2">
+              <li class="flex gap-2">
+                <span class="text-[#06b6d4] mt-0.5">&#10003;</span>
+                {
+                  t('home.why.badq.warranty.point1') ||
+                    'Clear warranty terms on every piece, with responsive after-sales support.'
+                }
+              </li>
+              <li class="flex gap-2">
+                <span class="text-[#06b6d4] mt-0.5">&#10003;</span>
+                {t('home.why.badq.warranty.point2') || 'Dedicated after-sales team with rapid response.'}
+              </li>
+              <li class="flex gap-2">
+                <span class="text-[#06b6d4] mt-0.5">&#10003;</span>
+                {
+                  t('home.why.badq.warranty.point3') ||
+                    'Full supply-chain transparency for clubs, retailers, and brand partners.'
+                }
+              </li>
+            </ul>
+            <a
+              href={lh('/contact')}
+              class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-[#06b6d4] hover:underline"
+              >{t('home.why.badq.contact') || 'Contact Us →'}</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lifestyle -->
+  <section class="bg-white py-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase"
+          >{t('home.lifestyle.tagline') || 'Lifestyle'}</span
+        >
+        <h2
+          class="mt-4 text-4xl font-bold text-gray-900"
+          set:html={t('home.lifestyle.title') || 'Sensual Lingerie Awaits'}
+        />
+        <p class="mt-4 text-lg text-gray-500">
+          {t('home.lifestyle.subtitle') || 'Experience the confidence of premium sensual lingerie.'}
+        </p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="relative group overflow-hidden rounded-2xl aspect-[4/3]">
+          <img
+            src="https://assets.badq.com/images/badq/lifestyle/badq-lifestyle-1.webp"
+            alt={t('home.lifestyle.altSup') || 'BadQ lingerie worn with confidence'}
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+          <div class="absolute bottom-4 left-4 text-white">
+            <h3 class="text-lg font-bold">{t('home.lifestyle.lingerie') || 'Wearing BadQ'}</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof -->
+  <section class="bg-white py-12 px-6" id="social-proof">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase"
+          >{t('home.socialProof.tagline') || 'Every Night'}</span
+        >
+        <h2 class="mt-4 text-4xl font-bold text-gray-900">
+          {t('home.socialProof.title') || 'Worn & loved by women worldwide'}
+        </h2>
+        <p class="mt-4 text-lg text-gray-500">
+          {t('home.socialProof.subtitle') || 'A growing community of customers and operators in 50+ countries.'}
+        </p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-6 md:gap-12 text-gray-400">
+        <div class="flex flex-col items-center gap-1">
+          <span class="text-3xl font-bold text-gray-900">500+</span><span class="text-xs uppercase tracking-wide"
+            >{t('home.socialProof.partners') || 'Customers & Partners'}</span
+          >
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <span class="text-3xl font-bold text-gray-900">50+</span><span class="text-xs uppercase tracking-wide"
+            >{t('home.socialProof.countries') || 'Countries'}</span
+          >
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <span class="text-3xl font-bold text-gray-900">15+</span><span class="text-xs uppercase tracking-wide"
+            >{t('home.socialProof.years') || 'Years Experience'}</span
+          >
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <span class="text-3xl font-bold text-gray-900">99.7%</span><span class="text-xs uppercase tracking-wide"
+            >{t('home.socialProof.quality') || 'Pass-Rate on Final Inspection'}</span
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Cases -->
+  <section class="max-w-6xl mx-auto py-12 px-6" data-ai-block="use-case">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <span class="text-sm font-medium text-sky-600 tracking-wide uppercase"
+        >{t('home.useCases.tagline') || 'Use Cases'}</span
+      >
+      <h2 class="mt-4 text-4xl font-semibold text-gray-900">
+        {t('home.useCases.title') || 'Made for real moments'}
+      </h2>
+      <p class="mt-4 text-lg text-gray-500">
+        {t('home.useCases.subtitle') || 'From first-time customers to professional operators.'}
+      </p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-8">
+      {
+        useCases.map((u) => (
+          <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden hover:shadow-md transition-shadow">
+            <div class="h-48 overflow-hidden">
+              <img src={u.img} alt={u.title} class="w-full h-full object-cover" loading="lazy" />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-semibold text-gray-900">{u.title}</h3>
+              <p class="text-gray-500 mt-2">{u.desc}</p>
+              <div class="mt-4 p-4 bg-gray-50 rounded-xl">
+                <p class="text-sm font-medium text-gray-700">{t('home.useCases.scenario') || 'Scenario'}</p>
+                <p class="mt-1 text-sm text-gray-600">{u.scenario}</p>
+              </div>
+              <div class="mt-3 p-4 bg-sky-50 rounded-xl">
+                <p class="text-sm font-medium text-sky-700">{t('home.useCases.solution') || 'Solution'}</p>
+                <p class="mt-1 text-sm text-gray-600">{u.solution}</p>
+              </div>
+              <div class="mt-3 flex flex-wrap gap-2">
+                {u.products.map((pr) => (
+                  <span class="px-3 py-1 bg-gray-100 text-gray-700 text-xs rounded-full font-medium">{pr}</span>
+                ))}
+              </div>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+    <div class="mt-8 text-center">
+      <a href={lh('/products')} class="text-sm font-medium text-sky-600 hover:text-sky-700"
+        >{t('home.useCases.browse') || 'View all products'} →</a
+      >
+    </div>
+  </section>
+
+  <!-- AI Ask -->
+  <section id="ask" class="max-w-6xl mx-auto py-12 px-6 text-center">
+    <div class="max-w-3xl mx-auto mb-12">
+      <span class="text-sm font-medium text-sky-600 tracking-wide uppercase"
+        >{t('home.ask.tagline') || 'AI Product Guide'}</span
+      >
+      <h2 class="mt-4 text-4xl font-semibold text-gray-900">{t('home.ask.title') || 'Find the right product'}</h2>
+      <p class="mt-4 text-lg text-gray-500">
+        {t('home.ask.desc') || 'Ask our AI to compare products or recommend based on your needs.'}
+      </p>
+    </div>
+    <div class="max-w-2xl mx-auto">
+      <div class="flex gap-3">
+        <input
+          id="q"
+          class="flex-1 px-5 py-4 border border-gray-300 rounded-xl text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-sky-500/20 focus:border-sky-400 text-lg"
+          placeholder={t('home.ask.placeholder') || 'Which lingerie is good for a romantic weekend?'}
+        />
+        <button
+          id="ask-btn"
+          class="px-8 py-4 bg-gray-900 text-white rounded-xl font-semibold hover:bg-gray-800 transition-colors shrink-0"
+          >{t('home.ask.button') || 'Ask'}</button
+        >
+      </div>
+      <pre
+        id="out"
+        class="mt-8 text-left text-sm text-gray-700 bg-white border border-gray-200 rounded-2xl p-8 hidden whitespace-pre-wrap leading-relaxed">
+      </pre>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="max-w-6xl mx-auto py-12 px-6">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase"
+        >{t('home.community.tagline') || 'Community'}</span
+      >
+      <h2 class="mt-4 text-4xl font-bold text-gray-900">
+        {t('home.community.title') || 'Real Women. Real Confidence.'}
+      </h2>
+      <p class="mt-4 text-lg text-gray-500">
+        {t('home.community.subtitle') || 'Real women sharing real moments of confidence in BadQ.'}
+      </p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl overflow-hidden aspect-[4/3]">
+        <img
+          src="https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp"
+          alt={t('home.alt.community1') || 'Lingerie Set'}
+          class="w-full h-full object-cover"
+          loading="lazy"
+        />
+      </div>
+      <div class="rounded-2xl overflow-hidden aspect-[4/3]">
+        <img
+          src="https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp"
+          alt={t('home.alt.community2') || 'Customer moment'}
+          class="w-full h-full object-cover"
+          loading="lazy"
+        />
+      </div>
+      <div class="rounded-2xl overflow-hidden aspect-[4/3]">
+        <img
+          src="https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp"
+          alt={t('home.alt.community3') || 'BadQ Dark Turquoise Silk Nightdress'}
+          class="w-full h-full object-cover"
+          loading="lazy"
+        />
+      </div>
+    </div>
+    <div class="mt-12">
+      <TestimonialCarousel
+        testimonials={((testimonialsData as any)?.testimonials || []).map(
+          (item: { name: string; quote: string; rating: number }) => ({
+            name: item.name,
+            quote: item.quote,
+            rating: item.rating,
+          })
+        )}
+      />
+    </div>
+    <div class="text-center mt-10">
+      <p class="text-gray-500">{t('home.community.cta') || 'Tag @badq on Instagram to share your moment.'}</p>
+      <div class="mt-4 flex justify-center gap-4">
+        <a
+          href="https://www.instagram.com/badq"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 text-white rounded-xl font-semibold hover:bg-gray-800 transition-colors text-sm"
+        >
+          {t('home.community.follow') || 'Follow on Instagram'} →
+        </a>
+      </div>
+    </div>
+    <!-- Gallery Albums -->
+    <div class="mt-16">
+      <div class="text-center mb-10">
+        <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase"
+          >{t('home.community.gallery') || 'Gallery'}</span
+        >
+        <h3 class="mt-2 text-2xl font-bold text-gray-900">
+          {t('home.community.gallery.title') || 'Customer Moments'}
+        </h3>
+      </div>
+
+      <div class="mb-12">
+        <h4 class="text-lg font-bold text-gray-900 mb-1">{t('home.community.gallery.lingerie') || 'Lingerie Sets'}</h4>
+        <p class="text-sm text-gray-500 mb-4">
+          {
+            t('home.community.gallery.lingerie.desc') ||
+              'Customers wearing BadQ sexy lingerie sets with confidence.'
+          }
+        </p>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="rounded-xl overflow-hidden bg-gray-100 aspect-[4/3]">
+            <img
+              src="https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp"
+              alt={t('home.community.altOceanVoyager') || 'BadQ Dark Turquoise Silk Nightdress'}
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+          </div>
+          <div class="rounded-xl overflow-hidden bg-gray-100 aspect-[4/3]">
+            <img
+              src="https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp"
+              alt={t('home.community.altCheetahSurge') || 'lingerie Cheetah Surge'}
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+          </div>
+          <div class="rounded-xl overflow-hidden bg-gray-100 aspect-[4/3]">
+            <img
+              src="https://assets.badq.com/images/badq/products/sup-series/tropical-breeze-sheer-babydoll-1-1200w.webp"
+              alt={t('home.community.altSoftBreeze') || 'lingerie Soft Breeze'}
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="text-center">
+        <a
+          href={lh('/gallery')}
+          class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 text-white rounded-xl font-semibold hover:bg-gray-800 transition-colors text-sm"
+        >
+          {t('home.community.gallery.viewAll') || 'View Full Gallery'} →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-gray-50 py-12 px-6" id="faq" data-ai-block="faq">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-sm font-medium text-sky-600 tracking-wide uppercase">{t('faq.title') || 'FAQ'}</span>
+        <h2 class="mt-4 text-4xl font-semibold text-gray-900">
+          {faqData?.title || t('faq.title') || 'Frequently asked questions'}
+        </h2>
+        {faqData?.subtitle && <p class="mt-4 text-lg text-gray-500">{faqData.subtitle}</p>}
+      </div>
+      <div class="flex flex-wrap justify-center gap-2 mb-10" data-faq-tabs>
+        {
+          faqCategories.map((cat) => (
+            <button
+              data-faq-tab={cat.id}
+              class:list={[
+                'px-4 py-2 text-sm font-medium rounded-full border transition',
+                cat.id === 'lingerie'
+                  ? 'bg-gray-900 text-white border-gray-900'
+                  : 'bg-white text-gray-600 border-gray-300 hover:border-gray-400',
+              ]}
+            >
+              {cat.label}
+            </button>
+          ))
+        }
+      </div>
+      <div class="space-y-4" data-faq-list>
+        {
+          faqItems.map((item: { q: string; a: string; category: string }) => (
+            <details
+              data-faq-item
+              data-category={item.category}
+              class="bg-white border border-gray-200 rounded-xl overflow-hidden group"
+            >
+              <summary class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between">
+                <span>{item.q}</span>
+                <span class="text-gray-400 group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <div class="px-6 pb-4">
+                <p class="text-gray-600 leading-relaxed">{item.a}</p>
+              </div>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- JSON-LD scripts -->
+  <script
+    is:inline
+    type="application/ld+json"
+    set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Brand',
+      name: 'BadQ',
+      alternateName: 'BadQ Sheer lingerie',
+      url: 'https://badq.com',
+      description:
+        'BadQ designs sexy lingerie sets, silk nightwear, and loungewear for every mood and occasion.',
+      slogan: 'Go Farther. Ride Stronger.',
+      knowsAbout: [
+        'Sexy Lingerie Sets',
+        'Everyday Lace',
+        'Silk Nightwear',
+        'Sensual Loungewear',
+        'Boudoir & Fishnet',
+        'Premium Lace & Mulberry Silk',
+        'Garter Belts & Stockings',
+      ],
+      product: localizedProducts.map((p) => ({
+        '@type': 'Product',
+        name: p.name,
+        category: p.category,
+        description: p.desc,
+        audience: { '@type': 'Audience', audienceType: p.skill },
+        application: p.use_case,
+        safetyConsideration: p.safety_rules,
+      })),
+      mainEntity: {
+        '@type': 'FAQPage',
+        mainEntity: faqItems.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
+      },
+    })}
+  />
+  <script
+    is:inline
+    type="application/ld+json"
+    set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'BadQ',
+      alternateName: 'BadQ Sheer lingerie',
+      url: 'https://badq.com',
+      inLanguage: lang || defaultLang,
+    })}
+  />
+
+  <!-- Contact -->
+  <section class="bg-gray-50 py-12 px-6" id="contact">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase"
+          >{t('home.contact.label') || 'Get in touch'}</span
+        >
+        <h2 class="mt-4 text-4xl font-bold text-gray-900">{t('home.contact.title') || 'Contact BadQ'}</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+        <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden text-center">
+          <div class="h-32 relative overflow-hidden bg-gray-200 flex items-center justify-center">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8153.834118981908!2d120.5261!3d36.8861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzbCsDUzJzEwLjAiTiAxMjDCsDMxJzM0LjAiRQ!5e0!3m2!1sen!2sus!4v1"
+              class="w-full h-full object-cover"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title={t('home.contact.map') || 'Map of BadQ location'}></iframe>
+            <svg class="absolute w-8 h-8 text-red-500 drop-shadow-lg" viewBox="0 0 24 24" fill="currentColor"
+              ><path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+              ></path></svg
+            >
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-gray-900">{t('home.contact.address') || 'Address'}</h3>
+            <p
+              class="mt-2 text-gray-500 text-sm"
+              set:html={branding.address || '1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA'}
+            />
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden text-center">
+          <div
+            class="h-32 bg-cover bg-center"
+            style="background-image: url('https://assets.badq.com/images/Helen-contact-480x463.webp')"
+          >
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-gray-900">{t('home.contact.phone') || 'Phone'}</h3>
+            <p class="mt-2 text-gray-500 text-sm">{branding.phone || '279-732-3333'}</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden text-center">
+          <div
+            class="h-32 bg-cover bg-center"
+            style="background-image: url('https://assets.badq.com/images/badq/use-cases/badq-professional-use-case.webp')"
+          >
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-gray-900">{t('home.contact.email') || 'Email'}</h3>
+            <p class="mt-2 text-gray-500 text-sm">{branding.email || 'info@badq.com'}</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-12">
+        <a
+          href={lh('/contact')}
+          class="inline-flex items-center gap-2 px-8 py-4 bg-[#fb923c] hover:bg-orange-600 text-white font-semibold rounded-full shadow-lg hover:shadow-xl transition-all"
+        >
+          {t('home.contact.cta') || 'Send us a message'} →
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script is:inline>
+  (function () {
+    // FAQ filter
+    const faqTabs = document.querySelector('[data-faq-tabs]');
+    const faqList = document.querySelector('[data-faq-list]');
+    if (faqTabs && faqList) {
+      const allItems = faqList.querySelectorAll('[data-faq-item]');
+      function filterFaq(category) {
+        faqTabs.querySelectorAll('[data-faq-tab]').forEach(function (btn) {
+          const isActive = btn.getAttribute('data-faq-tab') === category;
+          btn.className =
+            'px-4 py-2 text-sm font-medium rounded-full border transition ' +
+            (isActive
+              ? 'bg-gray-900 text-white border-gray-900 dark:bg-white dark:text-gray-900 dark:border-white'
+              : 'bg-white text-gray-600 border-gray-300 hover:border-gray-400 dark:bg-gray-800 dark:text-gray-400 dark:border-gray-600 dark:hover:border-gray-500');
+        });
+        allItems.forEach(function (item) {
+          item.style.display = item.getAttribute('data-category') === category ? '' : 'none';
+        });
+      }
+      faqTabs.addEventListener('click', function (e) {
+        const btn = e.target.closest('[data-faq-tab]');
+        if (btn) filterFaq(btn.getAttribute('data-faq-tab'));
+      });
+      filterFaq('lingerie');
+    }
+
+    // AI Ask
+    const btn = document.getElementById('ask-btn');
+    const input = document.getElementById('q');
+    const out = document.getElementById('out');
+    if (btn && input && out) {
+      btn.addEventListener('click', async function () {
+        const q = input.value.trim();
+        if (!q) return;
+        out.classList.add('hidden');
+        out.textContent = 'Thinking...';
+        out.classList.remove('hidden');
+        try {
+          const res = await fetch('/api/ask', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ question: q }),
+          });
+          const data = await res.json();
+          out.textContent = res.ok && data.answer ? data.answer : 'Error: ' + (data.error || 'Request failed');
+        } catch (err) {
+          out.textContent = 'Error: ' + err.message;
+        }
+      });
+    }
+  })();
+</script>

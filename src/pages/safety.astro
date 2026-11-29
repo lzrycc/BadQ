@@ -1,0 +1,311 @@
+﻿---
+/* eslint-disable @typescript-eslint/no-explicit-any */
+
+import Layout from '~/layouts/PageLayout.astro';
+import { products } from '../data/products';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/safety.ts';
+import JsonLd from '~/components/common/JsonLd.astro';
+
+const lang = Astro.locals.lang;
+
+setPageContentData(__pageData);
+const page = getPageContent(lang, 'safety') || {};
+const hero = page.hero || {};
+const certifications = page.certifications || [];
+const related = page.related || {};
+
+const metadata = {
+  title: `Safety — BadQ`,
+  description:
+    'BadQ safety standards: OEKO-TEX Standard 100 fabrics, EU REACH compliance, stretch and recovery testing, and lingerie product safety guidelines.',
+};
+
+const safetyProducts = products.filter((p) => p.id === 'classic-lace-garter-belt' || p.id === 'garter-belt-stockings-pro-set');
+
+const safetyStandards = [
+  {
+    title: 'ISO 9001 Quality System',
+    body: 'All BadQ products are produced under an ISO 9001 certified quality management system, with documented process controls and full batch traceability. Every garment is independently tested for fabric safety and skin compatibility.',
+  },
+  {
+    title: 'OEKO-TEX Standard 100',
+    body: 'Every fabric, lace trim, and dye used in BadQ lingerie is OEKO-TEX Standard 100 certified — independently tested to be free from harmful substances and safe for prolonged, direct skin contact.',
+  },
+  {
+    title: 'EU REACH Compliance',
+    body: 'All materials and dyes comply with EU REACH chemical safety regulations. The Classic Lace Garter Belt and Garter Belt Stockings Pro Set use hypoallergenic dyes and skin-safe elastics, verified by batch testing and 24-wash durability cycles.',
+  },
+  {
+    title: 'CPSIA Compliance (US)',
+    body: 'All lingerie sets are designed and tested to US CPSIA requirements, covering fabric purity, seam strength, and colorfastness — ensuring safe, comfortable wear from everyday essentials to special occasions.',
+  },
+];
+---
+
+<JsonLd
+  type="BreadcrumbList"
+  data={{
+    itemListElement: [
+      { position: 1, name: 'Home', item: 'https://badq.com/' },
+      { position: 2, name: 'Safety', item: 'https://badq.com/safety/' },
+    ],
+  }}
+/>
+<JsonLd
+  type="FAQPage"
+  data={{
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'What safety certifications does BadQ hold?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'BadQ fabrics are OEKO-TEX Standard 100 certified, with EU REACH and US CPSIA compliance for dyes and materials. Our quality management system is ISO 9001 certified and our factory is BSCI socially compliant.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Are BadQ garter belt sets suitable for sensitive skin?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. The Classic Lace Garter Belt and Garter Belt Stockings Pro Set use OEKO-TEX certified lace and hypoallergenic dyes that are safe for prolonged skin contact. Adjustable straps and soft-touch elastics keep them comfortable for extended wear.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How does BadQ test lingerie safety?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Every lingerie set undergoes 1.5x rated stretch and recovery tests and 24-wash durability cycles, with seam strength and colorfastness (ISO 105) verified by batch sampling every 50 units. AQL 2.5 inspection standard applies to all outgoing products.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'What care guidelines should I follow?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Hand wash your lingerie in cool water with mild detergent, avoid bleach and tumble drying, store lace garments flat or hanging, and check straps and hardware regularly for wear to keep every piece at its best.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Do BadQ products meet international quality standards?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. All lingerie sets are produced under ISO 9001 quality management with OEKO-TEX Standard 100 certified fabrics. Materials comply with EU REACH and US CPSIA regulations for dependable, skin-safe wear.',
+        },
+      },
+    ],
+  }}
+/>
+
+<Layout metadata={metadata}>
+  <meta name="ai-intent" content="lingerie-safety,skin-safe-fabrics,oeeko-tex-standard-100,reach-compliance" />
+
+  <section class="max-w-4xl mx-auto py-24 px-6" data-ai-block="definition">
+    <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase">{hero.tagline || 'Safety'}</span>
+    <h1 class="mt-4 text-4xl font-bold text-gray-900">{hero.title || 'Safety Standards & Certification'}</h1>
+    <p class="mt-4 text-lg text-gray-500">
+      {
+        hero.subtitle ||
+          'Every BadQ garment undergoes rigorous testing and meets international safety and quality standards for everyday wear and special occasions.'
+      }
+    </p>
+  </section>
+
+  <!-- Safety Standards -->
+  <section class="max-w-5xl mx-auto pb-16 px-6">
+    <div class="grid md:grid-cols-2 gap-6">
+      {
+        (certifications.length > 0 ? certifications : safetyStandards).map((cert: any) => (
+          <div class="bg-white border border-gray-200 rounded-2xl p-6 hover:shadow-md transition-shadow">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center shrink-0">
+                <svg
+                  class="w-5 h-5 text-green-600"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                  />
+                </svg>
+              </div>
+              <h2 class="text-lg font-bold text-gray-900">{cert.title}</h2>
+            </div>
+            <p class="text-sm text-gray-600 leading-relaxed">{cert.body || cert.description}</p>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Safety Products -->
+  {
+    safetyProducts.length > 0 && (
+      <section class="max-w-5xl mx-auto pb-16 px-6">
+        <div class="text-center mb-10">
+          <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase">Safety Products</span>
+          <h2 class="mt-2 text-3xl font-bold text-gray-900">Our Garter Belt & Stockings Range</h2>
+          <p class="mt-3 text-gray-500">
+            From everyday essentials to bridal and boudoir moments — certified fabric safety for every occasion.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6">
+          {safetyProducts.map((s) => (
+            <div class="bg-white border-2 border-green-100 rounded-2xl p-6 hover:border-green-300 transition-colors">
+              <h3 class="font-bold text-gray-900 text-lg">{s.name}</h3>
+              <p class="mt-2 text-sm text-gray-600 leading-relaxed">{s.desc}</p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                {s.safety_rules.map((r) => (
+                  <span class="px-3 py-1 bg-green-50 text-green-700 rounded-full text-xs font-medium">{r}</span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <!-- Testing Process -->
+  <section class="max-w-5xl mx-auto pb-16 px-6">
+    <div class="bg-gray-50 rounded-2xl border border-gray-200 p-8 md:p-12">
+      <div class="text-center mb-10">
+        <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase">Our Testing Process</span>
+        <h2 class="mt-2 text-3xl font-bold text-gray-900">How We Test for Safety</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 text-center">
+        <div>
+          <div class="text-3xl font-bold text-[#06b6d4]">1.5x</div>
+          <p class="mt-2 text-sm text-gray-600">
+            Rated stretch and recovery test — every fabric and elastic is stretched to 1.5x its rated extension for
+            30-minute shape-retention validation
+          </p>
+        </div>
+        <div>
+          <div class="text-3xl font-bold text-[#06b6d4]">24</div>
+          <p class="mt-2 text-sm text-gray-600">
+            wash durability cycle — lingerie sets are washed 24 times to verify colorfastness and shape retention
+          </p>
+        </div>
+        <div>
+          <div class="text-3xl font-bold text-[#06b6d4]">100%</div>
+          <p class="mt-2 text-sm text-gray-600">
+            Every lingerie set undergoes stretch and shape-retention testing and a full quality check before shipping;
+            seam strength is verified by batch sampling every 50 units
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="max-w-4xl mx-auto pb-16 px-6">
+    <div class="text-center mb-10">
+      <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase">FAQs</span>
+      <h2 class="mt-2 text-3xl font-bold text-gray-900">Safety Questions Answered</h2>
+      <p class="mt-3 text-gray-500">Common questions about our safety standards and certifications.</p>
+    </div>
+    <div class="space-y-4">
+      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden group">
+        <summary
+          class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
+        >
+          <span>What safety certifications does BadQ hold?</span>
+          <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
+        </summary>
+        <div class="px-6 pb-4">
+          <p class="text-gray-600 leading-relaxed">
+            BadQ fabrics are OEKO-TEX Standard 100 certified, with EU REACH and US CPSIA compliance for dyes and
+            materials. Our quality management system is ISO 9001 certified and our factory is BSCI socially compliant.
+          </p>
+        </div>
+      </details>
+      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden group">
+        <summary
+          class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
+        >
+          <span>Are BadQ garter belt sets suitable for sensitive skin?</span>
+          <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
+        </summary>
+        <div class="px-6 pb-4">
+          <p class="text-gray-600 leading-relaxed">
+            Yes. The Classic Lace Garter Belt and Garter Belt Stockings Pro Set use OEKO-TEX certified lace and
+            hypoallergenic dyes that are safe for prolonged skin contact. Adjustable straps and soft-touch elastics keep
+            them comfortable for extended wear.
+          </p>
+        </div>
+      </details>
+      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden group">
+        <summary
+          class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
+        >
+          <span>How does BadQ test lingerie safety?</span>
+          <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
+        </summary>
+        <div class="px-6 pb-4">
+          <p class="text-gray-600 leading-relaxed">
+            Every lingerie set undergoes 1.5x rated stretch and recovery tests and 24-wash durability cycles, with seam
+            strength and colorfastness (ISO 105) verified by batch sampling every 50 units. AQL 2.5 inspection standard
+            applies to all outgoing products.
+          </p>
+        </div>
+      </details>
+      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden group">
+        <summary
+          class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
+        >
+          <span>What care guidelines should I follow?</span>
+          <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
+        </summary>
+        <div class="px-6 pb-4">
+          <p class="text-gray-600 leading-relaxed">
+            Hand wash your lingerie in cool water with mild detergent, avoid bleach and tumble drying, store lace
+            garments flat or hanging, and check straps and hardware regularly for wear to keep every piece at its best.
+          </p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Related Links -->
+  <section class="max-w-4xl mx-auto pb-20 px-6">
+    <div class="p-6 bg-white rounded-2xl border border-gray-200">
+      <h2 class="font-semibold text-gray-900">{related.title || 'Related Resources'}</h2>
+      <div class="mt-3 flex flex-wrap gap-3 text-sm">
+        {
+          (related.links && related.links.length > 0
+            ? related.links
+            : [
+                { text: 'Safety Tips Guide', url: '/academy/' },
+                { text: 'FAQ', url: '/faq' },
+                { text: 'Technology', url: '/technology' },
+                { text: 'All Products', url: '/products' },
+              ]
+          ).map((link: any) => (
+            <a
+              href={link.url}
+              class="px-3 py-1.5 bg-white rounded-lg border border-gray-200 text-gray-700 hover:border-sky-300 hover:text-sky-600 transition-colors"
+            >
+              {link.text} →
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="sr-only" data-ai-block="constraint" aria-hidden="true">
+    <p>
+      BadQ lingerie is designed for everyday comfort, romantic occasions, and special moments. Premium lace and silk
+      fabrics require gentle care — follow the garment care labels for washing and storage to keep every piece at its
+      best.
+    </p>
+  </section>
+</Layout>

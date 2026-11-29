@@ -1,0 +1,54 @@
+meta:
+  title: Quality & Testing — Manufacturing Control | {SITE}
+  description: 'BadQ quality system: independent testing lab, ISO 9001 processes, and every piece inspected before shipment. Quality control for lingerie manufacturing.'
+  keywords:
+    - lingerie quality control
+    - sexy lingerie testing
+    - lingerie quality assurance
+    - lingerie factory quality
+hero:
+  tagline: Quality Assurance
+  title: Performance & Quality Testing
+  subtitle: Every BadQ piece undergoes rigorous quality control testing at our R&D Center before it ships. Our comprehensive lingerie testing provides tangible proof of product excellence for OEM and wholesale buyers.
+stats:
+  - value: 100%
+    label: Pieces inspected
+  - value: '8'
+    label: Testing protocols
+  - value: ISO 9001
+    label: Quality certified
+  - value: 1-Year
+    label: Quality guarantee
+tests:
+  - title: Fabric Strength Testing
+    description: Fabric samples are subjected to tensile and tear testing beyond normal wear requirements. This verifies the strength and integrity of the material and seams, ensuring every piece withstands intended use without failure.
+    image: https://assets.badq.com/images/badq/factory/badq-pressure-testing.webp
+  - title: Seam Strength Testing
+    description: Seams are subjected to controlled stress testing to verify stitch density, seam strength, and elastic attachment. This assesses resistance to tearing and seam separation, demonstrating durability and longevity.
+    image: https://assets.badq.com/images/badq/factory/badq-production-department.webp
+  - title: Colorfastness Testing
+    description: Fabric samples undergo wash, rub, and light fastness testing simulating years of wear and laundering, then are re-tested for color retention. This verifies fabrics resist fading, bleeding, and discoloration, keeping every piece beautiful wash after wash.
+    image: https://assets.badq.com/images/badq/factory/badq-uv-resistance-testing.webp
+  - title: Pilling & Abrasion Testing
+    description: Material samples are rubbed against abrasive surfaces for a specified number of cycles under controlled pressure. This measures the fabric's ability to withstand wear and pilling, ensuring long-term beauty and comfort.
+    image: https://assets.badq.com/images/badq/factory/badq-pvc-material-testing.webp
+  - title: Stretch Recovery Testing
+    description: Elastic fabrics and components are subjected to repeated cyclic loading to verify stretch recovery and shape retention. This prevents sagging and loss of fit, ensuring every piece keeps its shape wear after wear.
+    image: https://assets.badq.com/images/badq/factory/badq-factory-exterior.webp
+  - title: Support & Structure Testing
+    description: Structured pieces are tested to verify boning, underwire, and panel construction deliver the intended support and silhouette. Every style's fit and support are verified before release.
+    image: https://assets.badq.com/images/badq/factory/badq-stock-boat-inventory.webp
+  - title: Hardware Durability Testing
+    description: Clasps, hooks, sliders, and adjustable components are tested through repeated open-close cycles to verify they function smoothly and hold securely. Every hardware component passes function testing before approval.
+    image: https://assets.badq.com/images/badq/factory/badq-lingerie-manufacturing.webp
+  - title: Fit & Wear Testing
+    description: Every style is wear-tested on live models across the full size range to verify fit, comfort, and appearance on real bodies. Every style passes mandatory fit testing before production approval.
+    image: https://assets.badq.com/images/badq/factory/badq-production-department-2.webp
+testing_section:
+  tagline: Testing Procedures
+  title: Rigorous Testing at Every Stage
+commitment:
+  title: Our Commitment
+  body: Through these rigorous testing procedures, {SITE} provides customers with the assurance that our sexy lingerie is not only beautiful but also built to last — ensuring countless confident moments in every piece. Our quality lab operates independently from production and reports directly to management.
+  cta: Request testing documentation
+  cta_link: /contact/

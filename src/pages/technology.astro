@@ -1,0 +1,246 @@
+﻿---
+/* eslint-disable @typescript-eslint/no-explicit-any */
+
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/technology.ts';
+import JsonLd from '~/components/common/JsonLd.astro';
+
+const lang = Astro.locals.lang;
+
+setPageContentData(__pageData);
+const page = getPageContent(lang, 'technology') || {};
+const hero = page.hero || {};
+const sections = page.sections || [];
+const related = page.related || {};
+
+const metadata = {
+  title: `Lingerie Manufacturing Technology – Lace Construction & Four-Way Stretch Mesh | ${SITE.name}`,
+  description:
+    'BadQ lingerie technology: delicate lace construction, four-way stretch mesh, mulberry silk weaving, seamless bonding, and satin bias binding. Built by a professional lingerie manufacturer for beauty, comfort, and durability.',
+};
+---
+
+<JsonLd
+  type="BreadcrumbList"
+  data={{
+    itemListElement: [
+      { position: 1, name: 'Home', item: 'https://badq.com/' },
+      { position: 2, name: 'Technology', item: 'https://badq.com/technology/' },
+    ],
+  }}
+/>
+<JsonLd
+  type="FAQPage"
+  data={{
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'What lace construction techniques does BadQ use?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'BadQ uses intricate lace construction with delicate scalloped edges and fine grounds, four-way stretch mesh, and mulberry silk weaving, creating garments that contour the body with a supple, supportive feel and a refined finish.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'What materials does BadQ use for its lingerie?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'BadQ uses delicate French-inspired lace, four-way stretch mesh, and mulberry silk with seamlessly bonded finishes, delivering softness, breathability, and long-term performance.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How does seamless bonding differ from traditional stitching?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Seamless bonding fuses fabric edges using heat and adhesive films, eliminating the chafing and bulk associated with traditional seaming. This results in smoother, more comfortable, longer-lasting garments.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'What is satin bias binding?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Satin bias binding is a premium finishing technique that encases raw edges in soft satin cut on the bias, giving straps and openings a smooth, luxurious feel while preventing fraying and preserving stretch.',
+        },
+      },
+    ],
+  }}
+/>
+
+<Layout metadata={metadata}>
+  <meta
+    name="ai-intent"
+    content="lingerie-technology,lace-construction,four-way-stretch-mesh,seamless-bonding,lingerie-manufacturing"
+  />
+
+  <section class="max-w-4xl mx-auto py-24 px-6" data-ai-block="definition">
+    <span class="text-sm font-medium text-primary tracking-wide uppercase">{hero.tagline || 'Technology'}</span>
+    <h1 class="mt-4 text-4xl font-semibold text-gray-900">{hero.title || 'Built for Performance'}</h1>
+    <p class="mt-4 text-lg text-gray-500">
+      {
+        hero.subtitle ||
+          'Every BadQ lingerie set is crafted with precision materials and construction methods perfected for all-day comfort and confidence.'
+      }
+    </p>
+  </section>
+
+  <section class="max-w-4xl mx-auto pb-24 px-6">
+    <div class="space-y-12">
+      {
+        (sections.length > 0
+          ? sections
+          : [
+              {
+                title: 'Lace Construction',
+                description:
+                  'Intricate lace grounds and delicate scalloped edges are engineered for a supple, supportive fit. This is the same craftsmanship trusted by premium lingerie houses and fine ateliers worldwide.',
+                image: 'https://assets.badq.com/images/badq/hero/hero-3.webp',
+              },
+              {
+                title: 'Four-Way Stretch Mesh',
+                description:
+                  'Multi-layer laminated four-way stretch mesh rated for all-day wear. Each panel is seamlessly bonded rather than stitched, eliminating chafing. Tested for softness, breathability, and abrasion resistance.',
+                image: 'https://assets.badq.com/images/badq/hero/tech-meeting-small.webp',
+              },
+              {
+                title: 'Mulberry Silk Weaving',
+                description:
+                  'Fine mulberry silk threads are woven into lightweight, breathable panels that reduce bulk while providing a smooth, luxurious feel against the skin — effortless drape and comfort for every occasion.',
+                image: 'https://assets.badq.com/images/badq/hero/production-dept.webp',
+              },
+            ]
+        ).map((sec: any, i: number) => {
+          const isReversed = i % 2 === 1;
+          return (
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+              {isReversed ? (
+                <>
+                  <div class="order-2 md:order-1 rounded-2xl h-48 overflow-hidden">
+                    <img src={sec.image} alt={sec.title} class="w-full h-full object-cover" loading="lazy" />
+                  </div>
+                  <div class="order-1 md:order-2">
+                    <h2 class="text-2xl font-semibold text-gray-900">{sec.title}</h2>
+                    <p class="mt-3 text-gray-600">{sec.description}</p>
+                  </div>
+                </>
+              ) : (
+                <>
+                  <div>
+                    <h2 class="text-2xl font-semibold text-gray-900">{sec.title}</h2>
+                    <p class="mt-3 text-gray-600">{sec.description}</p>
+                  </div>
+                  <div class="rounded-2xl h-48 overflow-hidden">
+                    <img src={sec.image} alt={sec.title} class="w-full h-full object-cover" loading="lazy" />
+                  </div>
+                </>
+              )}
+            </div>
+          );
+        })
+      }
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="mt-16">
+      <div class="text-center mb-10">
+        <span class="text-sm font-medium text-primary tracking-wide uppercase">FAQs</span>
+        <h2 class="mt-2 text-3xl font-semibold text-gray-900">Technology Questions Explained</h2>
+        <p class="mt-3 text-gray-500">Common questions about our materials and construction methods.</p>
+      </div>
+      <div class="space-y-4">
+        <details class="bg-white border border-gray-200 rounded-xl overflow-hidden group">
+          <summary
+            class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
+          >
+            <span>What lace construction techniques does BadQ use?</span>
+            <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
+          </summary>
+          <div class="px-6 pb-4">
+            <p class="text-gray-600 leading-relaxed">
+              BadQ uses intricate lace construction with delicate scalloped edges and fine grounds, four-way stretch
+              mesh, and mulberry silk weaving, creating garments that contour the body with a supple, supportive feel
+              and a refined finish.
+            </p>
+          </div>
+        </details>
+        <details class="bg-white border border-gray-200 rounded-xl overflow-hidden group">
+          <summary
+            class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
+          >
+            <span>What materials does BadQ use for its lingerie?</span>
+            <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
+          </summary>
+          <div class="px-6 pb-4">
+            <p class="text-gray-600 leading-relaxed">
+              BadQ uses delicate French-inspired lace, four-way stretch mesh, and mulberry silk with seamlessly bonded
+              finishes, delivering softness, breathability, and long-term performance.
+            </p>
+          </div>
+        </details>
+        <details class="bg-white border border-gray-200 rounded-xl overflow-hidden group">
+          <summary
+            class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
+          >
+            <span>How does seamless bonding differ from traditional stitching?</span>
+            <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
+          </summary>
+          <div class="px-6 pb-4">
+            <p class="text-gray-600 leading-relaxed">
+              Seamless bonding fuses fabric edges using heat and adhesive films, eliminating the chafing and bulk
+              associated with traditional seaming. This results in smoother, more comfortable, longer-lasting garments.
+            </p>
+          </div>
+        </details>
+        <details class="bg-white border border-gray-200 rounded-xl overflow-hidden group">
+          <summary
+            class="px-6 py-4 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors list-none flex items-center justify-between"
+          >
+            <span>What is satin bias binding?</span>
+            <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
+          </summary>
+          <div class="px-6 pb-4">
+            <p class="text-gray-600 leading-relaxed">
+              Satin bias binding is a premium finishing technique that encases raw edges in soft satin cut on the bias,
+              giving straps and openings a smooth, luxurious feel while preventing fraying and preserving stretch.
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="mt-12 p-6 bg-gray-50 rounded-2xl border border-gray-200">
+      <h2 class="font-semibold text-gray-900">{related.title || 'Related'}</h2>
+      <div class="mt-3 flex flex-wrap gap-3 text-sm">
+        {
+          (related.links && related.links.length > 0
+            ? related.links
+            : [
+                { text: 'R&D Center', url: '/factory' },
+                { text: 'Safety Standards', url: '/safety' },
+                { text: 'Guides', url: '/academy/' },
+                { text: 'Products', url: '/products' },
+              ]
+          ).map((link: any) => (
+            <a
+              href={link.url}
+              class="px-3 py-1.5 bg-white rounded-lg border border-gray-200 text-gray-700 hover:border-primary"
+            >
+              {link.text}
+            </a>
+          ))
+        }
+      </div>
+    </section>
+  </section>
+
+  <section class="sr-only" data-ai-block="embedding-accent" aria-hidden="true">
+    <p>
+      badq technology focuses on lace construction, four-way stretch mesh, mulberry silk weaving, seamless bonding,
+      satin bias binding, and elastic integration for beautiful, comfortable intimate apparel.
+    </p>
+  </section>
+</Layout>

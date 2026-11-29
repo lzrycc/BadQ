@@ -1,0 +1,53 @@
+meta:
+  title: OEM & Private Label Manufacturing | {SITE}
+  description: 'From concept to container: customize every detail of your lingerie line. Full OEM/ODM service for private label lingerie brands.'
+  keywords:
+    - oem lingerie manufacturing
+    - private label lingerie set
+    - oem sexy lingerie
+    - custom lingerie factory
+hero:
+  tagline: OEM/ODM Manufacturing
+  title: OEM & Private Label Manufacturing
+  subtitle: From concept to container — customize every detail of your lingerie line
+intro: BadQ offers comprehensive OEM and ODM services for brands, distributors, and retailers worldwide. With 10+ years of export experience and a 12,000 m² ISO 9001 & BSCI certified factory, we handle everything from product design and pattern development to full-scale production, packaging, and logistics.
+highlight:
+  - value: 10+
+    label: Years OEM experience
+    detail: Since 2012
+  - value: 50+
+    label: Export countries
+    detail: Global reach
+  - value: 200+
+    label: Custom projects delivered
+    detail: Across all product lines
+  - value: 12–16
+    label: Standard lead time (weeks)
+    detail: 50–100 units, from PO to FOB
+services:
+  - title: Product Design & Development
+    description: Our in-house design team works with your concept or spec to develop sketches, patterns, and prototypes. We offer fit refinement, styling, and fabric selection guidance.
+  - title: Custom Branding & Graphics
+    description: Full-color digital printing, screen printing, embroidery, and label options. We develop brand-specific prints, woven labels, and retail-ready packaging.
+  - title: Fabric & Specification Customization
+    description: Choose from stretch lace, mesh, silk, satin, and hybrid constructions. Custom colors, fabric weights, and sizing options.
+  - title: Packaging & Logistics
+    description: Custom retail packaging, private-label boxes, poly-bagging, and carton loading. FOB Qingdao, CIF, or DDP shipping terms available.
+moq_table:
+  - product: Sexy Lingerie Sets
+    standard_moq: 50 units (samples 5–10)
+    custom_moq: 200+ units
+    lead_time: 12–16 weeks
+  - product: Sleepwear & Babydolls
+    standard_moq: 100–200 units
+    custom_moq: 1,000+ units
+    lead_time: 20–30 days
+why_us:
+  - title: Vertical Integration
+    description: We own our factory, patterns, and supply chain — no middlemen, no subcontractors. This gives us control over quality, cost, and delivery.
+  - title: Dual Certification
+    description: ISO 9001 quality management and BSCI social compliance certification. Factory audit reports available upon request.
+  - title: OEKO-TEX Fabrics
+    description: All standard styles use OEKO-TEX Standard 100 certified fabrics. Custom styles can be developed with certified fabrics through our established process.
+  - title: Low MOQ
+    description: Start with samples from 5–10 units; standard production runs from 50 units. We help emerging brands launch without overcommitting inventory.

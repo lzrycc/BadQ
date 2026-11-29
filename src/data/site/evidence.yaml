@@ -1,0 +1,199 @@
+badge: Proof & Results
+heading: Evidence
+description: Real case studies, certifications, test data, and production photos that demonstrate our manufacturing capability and product quality.
+
+case_studies:
+  - id: retail-private-label
+    client: European Fashion Retailer
+    product: Private-Label Lingerie Line
+    industry: Retail
+    challenge: A European fashion retailer needed an exclusive private-label lingerie line with signature lace trims, OEKO-TEX certified fabrics, and retail-ready packaging — all delivered in 60 days.
+    solution: Developed custom lace patterns, sourced OEKO-TEX certified mesh and silk blends, and compressed sampling from 3 rounds to 1 by co-locating the design team at our Qingdao factory.
+    result: 55 days from signed PO to FOB. 2,400 units across 4 SKUs. Repeat order placed before first container arrived.
+    image: https://assets.badq.com/images/badq/products/sup-series/medusa-glow-sheer-lace-set-1-1200w.webp
+    tags: [OEM, Retail, Lingerie]
+    outcome_metrics:
+      - label: Lead Time
+        value: 55 days
+      - label: Units
+        value: 2,400
+      - label: SKUs
+        value: '4'
+
+  - id: startup-custom-line
+    client: US Lingerie Startup
+    product: Custom Lingerie Line
+    industry: Startup / Retail
+    challenge: A US lingerie startup needed a high-performance sheer lace collection with custom prints, co-branded packaging, and BSCI certification for retail placement.
+    solution: Adapted existing lingerie patterns with modified strapping profiles, developed co-branded packaging artwork, and provided full BSCI audit documentation.
+    result: Successfully listed in 3 major US retail chains. 5,000+ units in first year with 98% sell-through rate.
+    image: https://assets.badq.com/images/badq/products/sup-series/jungle-mandala-exotic-lace-set-app-1-1200w.webp
+    tags: [OEM, Lingerie, BSCI]
+    outcome_metrics:
+      - label: Retail Chains
+        value: '3'
+      - label: First Year Units
+        value: 5,000+
+      - label: Sell-Through
+        value: 98%
+
+  - id: bridal-boutique-private-label
+    client: US Bridal Boutique Chain
+    product: Bridal & Honeymoon Lingerie Collection
+    industry: Bridal / Retail
+    challenge: A 12-location US bridal boutique chain wanted an exclusive white-and-ivory lingerie collection for brides and honeymooners, with gift-ready packaging, embroidered monogram options, and delivery aligned to wedding-season demand.
+    solution: Developed a 5-piece bridal collection in ivory silk and white chantilly-style lace. Added monogram embroidery capability and ribbon-tie gift boxes. Staggered production to match spring and autumn wedding peaks.
+    result: Collection rolled out across 12 boutiques in 90 days. 4,200 units sold in the first wedding season. 68% of brides added a honeymoon piece at fitting appointments.
+    image: https://assets.badq.com/images/badq/products/sup-series/flowing-lotus-lace-bodysuit-1-1200w.webp
+    tags: [OEM, Lingerie, Bridal, Private-Label]
+    outcome_metrics:
+      - label: Boutiques
+        value: '12'
+      - label: Season Units
+        value: 4,200
+      - label: Cross-Sell Rate
+        value: 68%
+
+  - id: european-dtc-ecommerce
+    client: European DTC Lingerie Brand
+    product: Branded Lingerie + Accessories Line
+    industry: E-commerce / Retail
+    challenge: A fast-growing DTC lingerie brand needed a complete product package (bodysuit, garter belt, stockings, gift box) with premium packaging designed for e-commerce fulfilment — direct-to-consumer via DHL/FedEx without damage.
+    solution: Developed a co-branded product line with custom-fit stretch lace panels, reinforced stitching for durability, and retail-ready rigid gift boxes with insert padding. Integrated QR-code-based authenticity and warranty registration.
+    result: 3-model lingerie line launched in 75 days. 15,000+ units in first 12 months. 4.8★ average rating on 2,000+ reviews. 0.3% damage rate in transit.
+    image: https://assets.badq.com/images/badq/products/sup-series/medusa-glow-sheer-lace-set-1-1200w.webp
+    tags: [OEM, Lingerie, DTC, E-commerce]
+    outcome_metrics:
+      - label: Models
+        value: '3'
+      - label: Units
+        value: 15,000+
+      - label: Avg Rating
+        value: 4.8★
+      - label: Damage Rate
+        value: 0.3%
+
+  - id: canadian-retail-chain
+    client: Canadian Retail Chain
+    product: Private-Label Lingerie + Sleepwear Line
+    industry: Retail
+    challenge: A 25-store Canadian retailer required an exclusive private-label lingerie range with French/English bilingual packaging, premium satin and lace materials, and compliance with Canadian textile labelling regulations.
+    solution: Developed 4 lingerie models with premium satin blends. Produced bilingual retail packaging with Canadian regulatory markings. Provided display stands and staff training materials.
+    result: Exclusive line launched in 25 stores. 3,800 units sold first season. Retailer renewed 3-year agreement with expanded SKU count.
+    image: https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp
+    tags: [OEM, Lingerie, Retail, Private-Label]
+    outcome_metrics:
+      - label: Stores
+        value: '25'
+      - label: First Season Units
+        value: 3,800
+      - label: Agreement
+        value: 3-year renewal
+
+  - id: middle-east-distributor
+    client: Middle East Lingerie Distributor
+    product: Full Product Line — Lingerie & Accessories
+    industry: Distribution / Fashion
+    challenge: A GCC-based distributor wanted exclusive rights to represent the full BadQ product line across 6 Gulf countries, with custom Arabic packaging, climate-resistant material specifications, and regionally compliant warranty terms.
+    solution: Established exclusive distribution agreement. Developed Arabic packaging and marketing collateral. Validated fabric performance for hot, dry climates. Adapted warranty terms for regional compliance.
+    result: 12 container orders in first 18 months. 15 dealer/sub-distributor network established. Market share estimated at 18% of GCC sheer lingerie segment.
+    image: https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp
+    tags: [OEM, Lingerie, Distribution, Middle-East]
+    outcome_metrics:
+      - label: Containers
+        value: '12'
+      - label: Dealer Network
+        value: '15'
+      - label: Market Share
+        value: 18%
+
+  - id: japanese-brand-launch
+    client: Japanese Lifestyle Brand
+    product: Co-Branded Lingerie Line
+    industry: OEM / Brand
+    challenge: A premium Japanese lifestyle brand sought to enter the intimate apparel market with a co-branded lingerie line emphasising minimalist design, eco-friendly materials, and precision manufacturing suitable for the discerning Japanese consumer.
+    solution: Created custom patterns with delicate French lace trims. Sourced OEKO-TEX certified silk and recycled mesh options. Developed a premium unboxing experience with Japanese-language QR-coded care guides.
+    result: 3-model co-branded line launched at Tokyo Fashion Week. 2,800 units presold before public release. Featured in 5 Japanese lifestyle publications.
+    image: https://assets.badq.com/images/badq/products/sup-series/jungle-mandala-exotic-lace-set-app-1-1200w.webp
+    tags: [OEM, Lingerie, Co-Brand, Premium]
+    outcome_metrics:
+      - label: Models
+        value: '3'
+      - label: Presold Units
+        value: 2,800
+      - label: Media Features
+        value: '5'
+
+  - id: cosmetics-gift-program
+    client: International Beauty & Cosmetics Brand
+    product: Gift-with-Purchase Lingerie Sets
+    industry: Beauty / Retail
+    challenge: A global cosmetics brand wanted lingerie gift sets as a premium gift-with-purchase incentive for its flagship fragrance launch, requiring 20,000 units across 6 markets, custom-printed satin matching the fragrance packaging, and strict retail launch deadlines.
+    solution: Produced 20,000 gift-ready satin and lace sets with custom fragrance-branded print patterns. Consolidated QC inspection and split shipments to 6 regional distribution centres ahead of the launch window.
+    result: Full order delivered 3 weeks before launch. Gift-with-purchase redemption exceeded targets by 34%. Brand placed a follow-up order for a second fragrance launch.
+    image: https://assets.badq.com/images/badq/products/sup-series/tropical-breeze-sheer-babydoll-1-1200w.webp
+    tags: [OEM, Lingerie, Corporate, Gifting]
+    outcome_metrics:
+      - label: Units
+        value: 20,000
+      - label: Markets
+        value: '6'
+      - label: Redemption Above Target
+        value: 34%
+
+certifications:
+  - name: CE
+    body: European Union
+    desc: All products comply with EU general product safety and textile labelling directives.
+  - name: ISO 9001
+    body: SGS / BSI
+    desc: Quality management system certified for design, manufacturing, and distribution of sheer intimate apparel.
+  - name: OEKO-TEX Standard 100
+    body: International Association for Research and Testing
+    desc: All fabrics certified free of harmful substances and tested for skin-contact safety.
+  - name: BSCI
+    body: amfori
+    desc: Social compliance certification demonstrating ethical manufacturing, fair labour, and workplace safety.
+  - name: REACH
+    body: European Chemicals Agency
+    desc: All materials comply with REACH regulations for chemical safety. Documentation provided with every shipment.
+
+test_results:
+  - metric: Garments QC Inspected
+    value: 100%
+    detail: Every garment, every seam, every batch
+  - metric: AQL Sampling
+    value: AQL 2.5
+    detail: Per ISO 2859 sampling standard
+  - metric: Colorfastness
+    value: Grade 4+
+    detail: ISO 105 wash and rub tests
+  - metric: Seam Strength
+    value: Pass
+    detail: Per ISO 13935-2 standard
+  - metric: Shrinkage After Wash
+    value: <3%
+    detail: After 3 cycles per care label
+  - metric: Safety Defect Tolerance
+    value: 0%
+    detail: Straps, hooks, seams, elastics
+
+spec_sheets:
+  - name: lingerie Series
+    href: /lingerie/
+  - name: Garter Belt Sets & Accessories
+    href: /accessory/
+
+deployment_photos:
+  - image: https://assets.badq.com/images/badq/hero/hero-5.webp
+    caption: Signature lingerie collection staged for a seasonal campaign shoot
+    context: Campaign
+  - image: https://assets.badq.com/images/badq/hero/hero-scenic.webp
+    caption: Signature collection featured in lifestyle campaign photography
+    context: Lifestyle
+  - image: https://assets.badq.com/images/badq/factory/badq-production-department.webp
+    caption: Sheer lingerie production at our Qingdao manufacturing facility
+    context: Factory
+  - image: https://assets.badq.com/images/badq/factory/badq-warehouse-storage.webp
+    caption: Ready-to-ship inventory awaiting container loading
+    context: Logistics

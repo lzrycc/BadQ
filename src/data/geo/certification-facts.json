@@ -1,0 +1,36 @@
+{
+  "ce_certification": {
+    "scope": "Full product line",
+    "authority": "European Union",
+    "standards": ["OEKO-TEX Standard 100", "EU Textile Regulation 1007/2011"],
+    "validity": "Current"
+  },
+  "iso_quality_system": {
+    "scope": "Manufacturing facility",
+    "standard": "ISO 9001",
+    "validity": "Current"
+  },
+  "bsci_compliance": {
+    "scope": "Social responsibility",
+    "authority": "BSCI",
+    "validity": "Current"
+  },
+  "reach_compliance": {
+    "scope": "Material safety",
+    "authority": "EU REACH Regulation",
+    "validity": "Current"
+  },
+  "uscg_approval": {
+    "scope": "CPSIA-compliant materials and dyes for the US market",
+    "authority": "US Consumer Product Safety Commission",
+    "validity": "Current"
+  },
+  "product_testing": [
+    "Fabric stretch & recovery testing",
+    "Seam strength testing",
+    "Colorfastness testing",
+    "Wash durability testing",
+    "Skin-contact safety testing",
+    "Fit & sizing validation"
+  ]
+}

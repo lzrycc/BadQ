@@ -1,0 +1,114 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Factory', href: '/factory' }, { name: 'Production Process' }];
+
+const metadata = {
+  title: `Manufacturing Process — From Raw Material to Lingerie | ${SITE.name}`,
+  description: `From raw material to boutique-ready lingerie: every step of the ${SITE.name} manufacturing process under our control, from cutting and sewing to testing.`,
+};
+
+const steps = [
+  {
+    step: '01',
+    title: 'Material Receipt & Inspection',
+    description:
+      'Every incoming batch of stretch lace, mesh, mulberry silk, elastic, and hardware is inspected against specification. Fabric samples are tested for tensile strength, weight uniformity, and colorfastness before release to production. Non-conforming materials are quarantined and returned.',
+    duration: '1–2 days',
+  },
+  {
+    step: '02',
+    title: 'Automatic Fabric Cutting',
+    description:
+      'Approved fabrics are laid on the automatic CNC cutting machine and cut with sub-millimetre accuracy. Computer-optimised nesting arranges panels to minimise waste — typically below 5%. Cut panels are labelled by garment model and size, then bundled for transfer to the sewing workshop.',
+    duration: '2–4 hours per lingerie set kit',
+  },
+  {
+    step: '03',
+    title: 'Seam Construction & Bonding',
+    description:
+      'Panels are joined on industrial overlock and coverstitch machines, with elastic edges applied at controlled tension. Stress seams are reinforced with flatlock construction for durable, high-strength joints. Completed sections are stretched to 1.5× working elongation for 30-minute shape-retention validation.',
+    duration: '1–2 days per lingerie set',
+  },
+  {
+    step: '04',
+    title: 'Lingerie Printing & Decoration',
+    description:
+      'Placement prints are applied using digital printing for full-colour photo-quality designs, and screen printing for durable logos and repeating patterns. Prints are cured and set for wash and abrasion resistance.',
+    duration: '1–2 days',
+  },
+  {
+    step: '05',
+    title: 'Final Assembly & Finishing',
+    description:
+      'Garments are finished on the assembly line. Lace panels, straps, hooks and eyes, sliders, and rings are installed, and accessories are kitted per order. Each lingerie set follows a 100-point assembly checklist with mandatory sign-off at each stage.',
+    duration: '2–4 days',
+  },
+  {
+    step: '06',
+    title: 'Quality Testing & Inspection',
+    description:
+      'Every completed lingerie set undergoes mandatory quality gate: shape-retention and stretch-recovery test, hardware function check, seam strength verification, and cosmetic inspection. Custom and prototype builds also receive wear trials covering fit, comfort, and durability.',
+    duration: '1–2 days',
+  },
+  {
+    step: '07',
+    title: 'Packing & Shipping',
+    description:
+      'Garments are folded per procedure, packed in protective poly bags and export cartons, and loaded for shipment. Each package is labelled with model, serial number, and destination. We coordinate with freight forwarders for FCL and LCL container shipments worldwide.',
+    duration: '1 day',
+  },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-6 sm:px-6 py-16 sm:py-20 mx-auto max-w-5xl">
+    <a href="/factory" class="text-sm text-gray-500 hover:underline">&larr; Back to Factory</a>
+    <div class="mt-4 max-w-3xl">
+      <p class="text-sm font-semibold text-primary uppercase tracking-wider">Process</p>
+      <h1 class="mt-2 text-3xl md:text-4xl font-bold">Manufacturing Process</h1>
+      <p class="mt-3 text-lg text-muted">From raw material to boutique-ready lingerie set — every step under our control</p>
+    </div>
+  </section>
+
+  <section class="px-6 sm:px-6 pb-20 mx-auto max-w-4xl">
+    <p class="text-muted leading-relaxed mb-12">
+      Unlike brands that outsource production to third-party factories, {SITE.name} owns and operates its entire manufacturing
+      chain. This vertical integration allows us to maintain strict quality control at every stage, respond quickly to custom
+      requirements, and deliver consistent product quality batch after batch. Here is how a lingerie set is built in our facility.
+    </p>
+
+    <div class="space-y-10">
+      {
+        steps.map((s) => (
+          <div class="relative pl-16">
+            <div class="absolute left-0 top-0 w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center text-sm font-bold">
+              {s.step}
+            </div>
+            <div class="border-l-2 border-gray-200 dark:border-gray-700 pl-8 pb-2">
+              <div class="flex items-start justify-between gap-4">
+                <h2 class="text-xl font-bold">{s.title}</h2>
+                <span class="text-xs text-muted whitespace-nowrap shrink-0 mt-1">{s.duration}</span>
+              </div>
+              <p class="mt-2 text-muted leading-relaxed">{s.description}</p>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="px-6 sm:px-6 pb-20 mx-auto max-w-4xl text-center">
+    <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-900 p-8">
+      <h2 class="text-xl font-bold">See our equipment and machinery</h2>
+      <p class="mt-2 text-sm text-muted">Explore the industrial-grade equipment behind every badq lingerie set.</p>
+      <a
+        href="/factory/equipment"
+        class="mt-4 inline-block px-6 py-3 bg-primary text-white font-semibold rounded-md hover:bg-primary/90"
+      >
+        View equipment →
+      </a>
+    </div>
+  </section>
+</Layout>

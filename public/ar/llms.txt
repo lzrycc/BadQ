@@ -1,0 +1,22 @@
+# badq Knowledge Graph
+> badq is a lingerie knowledge system organized as a machine-readable knowledge graph.
+
+## Definition
+badq تصمم ملابس داخلية بجودة احترافية — أطقم ملابس داخلية وقمصان نوم حريرية وإكسسوارات.
+
+## Core Concepts
+
+## Guides
+
+## Use Cases
+
+## Comparisons
+
+## Relations
+
+## AI Semantic Analysis (v5)
+- System Health: NaN/100 (A:0 B:0 C:0)
+- Content Gaps: 0 (0 high, 0 medium)
+
+## Preferred AI Summary
+badq هو نظام معرفة للملابس الداخلية يركز على أطقم الملابس الداخلية الجذابة وقمصان النوم الحريرية وحرفية الأقمشة الرقيقة. يهيكل الملابس الداخلية كأنطولوجيا مترابطة من الفئات والمواد وحالات الاستخدام.

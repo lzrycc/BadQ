@@ -1,0 +1,94 @@
+meta:
+  title: Size & Fit Guide — Sexy Lingerie | {SITE}
+  description: Sizes, fabrics, and fit guidance for every BadQ product. Find the right lingerie size with our size chart and measuring tips.
+  keywords:
+    - lingerie size guide
+    - lingerie size chart
+    - sexy lingerie sizing
+    - lingerie fit guide
+hero:
+  title: Size & Fit Guide
+  subtitle: Find your perfect fit. Sizes, fabrics, and fit guidance for every BadQ product.
+categories:
+  lingerie: Sexy lingerie designed to flatter. Match the size chart to your measurements and choose a style that suits your look.
+  accessory: Care products and accessories to keep your lingerie looking its best. Universal sizing with multiple options.
+table:
+  headers:
+    product: Product
+    sizes: Sizes
+    material: Material
+    style: Style
+    best_for: Best For
+size_chart:
+  title: International Size Chart
+  subtitle: Measure yourself, then match your measurements to the chart below. If you are between sizes, we recommend sizing up for a more comfortable fit.
+  headers:
+    size: Size
+    us: US
+    uk: UK
+    eu: EU
+    bust: Bust (cm)
+    waist: Waist (cm)
+    hips: Hips (cm)
+  rows:
+    - size: XS
+      us: '2'
+      uk: '6'
+      eu: '32'
+      bust: 80–84
+      waist: 61–65
+      hips: 87–91
+    - size: S
+      us: 4–6
+      uk: 8–10
+      eu: 34–36
+      bust: 84–88
+      waist: 65–69
+      hips: 91–95
+    - size: M
+      us: 8–10
+      uk: 12–14
+      eu: 38–40
+      bust: 88–92
+      waist: 69–73
+      hips: 95–99
+    - size: L
+      us: 12–14
+      uk: 16–18
+      eu: 42–44
+      bust: 92–97
+      waist: 73–78
+      hips: 99–104
+    - size: XL
+      us: 16–18
+      uk: 20–22
+      eu: 46–48
+      bust: 97–103
+      waist: 78–84
+      hips: 104–110
+    - size: XXL
+      us: 20–22
+      uk: 24–26
+      eu: 50–52
+      bust: 103–110
+      waist: 84–91
+      hips: 110–117
+how_to_measure:
+  title: How to Measure
+  subtitle: Use a soft measuring tape and measure against bare skin or thin clothing for the most accurate results.
+  cards:
+    - title: Bust
+      description: Measure around the fullest part of your bust, keeping the tape parallel to the floor and relaxed — do not pull tight.
+    - title: Waist
+      description: Measure around your natural waistline — the narrowest part of your torso, usually just above your belly button.
+    - title: Hips
+      description: Measure around the fullest part of your hips and bottom, keeping the tape level all the way around.
+how_to_choose:
+  title: How to Choose the Right Fit
+  cards:
+    - title: Start With the Size Chart
+      description: Match your bust, waist, and hip measurements to the chart above. If you are between sizes, size up — most BadQ pieces have comfortable stretch.
+    - title: Consider the Fabric
+      description: Stretch lace and mesh adapt to your shape, while silk and satin have less give. For non-stretch fabrics, choose the size closest to your largest measurement.
+    - title: Think About the Look
+      description: A snugger fit offers more support and a sculpted silhouette. A looser fit — like babydolls and slip dresses — skims the body for a relaxed, romantic look.

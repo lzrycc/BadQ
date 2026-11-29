@@ -1,0 +1,42 @@
+meta:
+  title: Technology — Fabrics & Lingerie Craftsmanship | {SITE}
+  description: 'BadQ technologies: stretch lace construction, mulberry silk, power mesh support, and bonded seams. Craftsmanship from a professional lingerie manufacturer.'
+  keywords:
+    - lingerie technology
+    - stretch lace construction
+    - lingerie fabrics
+    - sexy lingerie materials
+hero:
+  tagline: Technology
+  title: Built for Beauty & Comfort
+  subtitle: Every BadQ piece is crafted with premium fabrics and precision construction — materials and methods selected for fit, feel, and lasting beauty.
+sections:
+  - title: Stretch Lace
+    description: Galloon lace with four-way stretch moves with the body while holding its shape. Scalloped edges lie flat against the skin — beautiful, comfortable, and durable wear after wear.
+    imageAlt: Stretch Lace
+  - title: Mulberry Silk
+    description: Premium mulberry silk with a smooth, temperature-regulating weave. Naturally breathable, gentle on skin and hair, with a lustrous finish that never goes out of style.
+    imageAlt: Mulberry Silk
+  - title: Power Mesh
+    description: Four-way stretch power mesh provides light support and a smooth silhouette. Breathable, flexible, and comfortable enough for all-day or all-night wear.
+    imageAlt: Power Mesh
+  - title: Bonded & Flat Seams
+    description: Flat, bonded, and covered seam construction eliminates rough edges and visible lines. Every seam is placed for comfort against skin and a flawless look under clothes.
+    imageAlt: Seam Construction
+related:
+  title: Related
+  links:
+    - text: R&D Center
+      url: /factory/
+    - text: Quality Testing
+      url: /quality
+    - text: Fabric Safety
+      url: /safety
+    - text: Warranty
+      url: /warranty
+    - text: Shop All
+      url: /products/
+    - text: Guides
+      url: /academy/
+    - text: Products
+      url: /products

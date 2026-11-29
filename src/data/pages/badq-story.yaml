@@ -1,0 +1,165 @@
+meta:
+  title: Our Story — Lingerie Manufacturer | {SITE}
+  description: 'From a small Qingdao workshop to a global lingerie manufacturer: the BadQ story of crafting confidence with a 12,000 m² certified factory.'
+  keywords:
+    - badq history
+    - badq brand
+    - sexy lingerie manufacturer
+    - lingerie manufacturer
+hero:
+  tagline: Our Story
+  title: BadQ — Crafting Confidence
+  subtitle: 'From a small Qingdao workshop to a global lingerie manufacturer — our journey is built on a stubborn belief: lingerie should be crafted like it matters, because it does.'
+  image:
+    src: https://assets.badq.com/images/badq/factory/badq-factory-building.webp
+    alt: BadQ factory and lingerie manufacturing facility in Qingdao
+stats:
+  title: BadQ by the Numbers
+  stats:
+    - title: Founded
+      amount: 2012
+    - title: Facility
+      amount: 12,000 m²
+    - title: Countries Served
+      amount: 50+
+    - title: Annual Capacity
+      amount: 15,000+ units
+    - title: Employees
+      amount: 200+
+    - title: R&D Engineers
+      amount: 14+
+timeline:
+  - year: '2012'
+    title: Lingerie Manufacturing Foundation
+    body: BadQ began as a specialized lingerie workshop in Qingdao, China, committed to craftsmanship and quality garment manufacturing. The early focus was building reliable, beautiful pieces through practical experience and manufacturing discipline.
+  - year: '2015'
+    title: First Export & Certification
+    body: Initial export orders reached Japan and Korea. OEKO-TEX fabric certification was achieved for core product lines, marking BadQ's entry into international markets. The company began serving boutiques and retailers beyond China.
+  - year: '2018'
+    title: Factory Expansion
+    body: Relocated to a 12,000 m² production facility. Added precision cutting lines and lace production capacity, enabling larger-scale manufacturing and improved quality control systems.
+  - year: '2020'
+    title: R&D Center Established
+    body: Opened a dedicated R&D center with a fabric testing lab, fit studio, and CAD design studio. Product development expanded to focus on comfort, improved durability, and flattering design.
+  - year: '2022'
+    title: Certification & Global Growth
+    body: Achieved ISO 9001 certification. Expanded to 14 R&D engineers and 200+ workers. Products reached customers across Europe, Americas, and Asia-Pacific through distributor and co-brand partnerships.
+  - year: '2024'
+    title: Innovation & Design Studio
+    body: Launched full-service design and innovation studio for custom co-brand projects, from concept to production. Strengthened private-label partnerships with boutiques, bridal brands, and retailers worldwide.
+  - year: '2026'
+    title: Building The Future Of Lingerie
+    body: Today, BadQ continues to develop lingerie collections and accessories — helping people around the world feel confident and beautiful. 50+ countries served, 15,000+ units annual capacity.
+content_founding:
+  tagline: The Beginning
+  title: Born in a Qingdao Workshop
+  subtitle: 'BadQ started in a small workshop in Qingdao with one sample dress and a vision: to craft lingerie that made every woman feel confident.'
+  paragraphs:
+    - In 2012, our founders saw a gap in the market — most lingerie was either affordable but poorly made, or beautiful but prohibitively expensive. They believed there was room for a manufacturer that delivered both quality and value.
+    - The first collection was sewn by hand, refined through countless fittings, and improved based on honest feedback from real customers. That feedback loop — design, fit, listen, improve — remains at the core of our philosophy today.
+    - By 2015, word had spread beyond Qingdao. International buyers began requesting samples. What started as a local workshop was becoming a global supplier.
+  image:
+    src: https://assets.badq.com/images/badq/factory/badq-production-department.webp
+    alt: BadQ early production workshop and manufacturing
+content_growth:
+  tagline: Growth & Innovation
+  title: From Workshop to 12,000 m² Facility
+  subtitle: Continuous investment in people, equipment, and process has transformed BadQ into a modern lingerie manufacturing facility.
+  paragraphs:
+    - As demand grew, so did our facility. We expanded from a small workshop to a 12,000 m² factory with dedicated production lines for lingerie and accessories.
+    - We invested in precision cutting machines, professional stitching equipment, fabric testing instruments, and comprehensive QC stations — allowing us to control every aspect of production quality.
+    - Today, our team of 200+ includes designers, pattern makers, quality control specialists, and skilled craftspeople — many of whom have been with BadQ since the early days.
+philosophy:
+  tagline: Brand Philosophy
+  title: Crafting Confidence
+  body: Confidence is not only about how you look. It is how you feel in your own skin, the moments you create, and the way the right piece can transform an ordinary evening into something special. Craftsmanship makes that confidence possible.
+  pillars:
+    - title: Quality First
+      body: Our customers trust us with their most personal moments. BadQ pieces are crafted around comfort, fit, durability, and consistent quality.
+    - title: Human-Centered Design
+      body: Every design decision begins with understanding how pieces are actually worn, how fabrics feel against skin, and what makes a woman feel beautiful.
+    - title: Beauty for Everyone
+      body: Beautiful lingerie should not be a luxury reserved for a few. BadQ creates quality pieces at prices that make sense for every customer — in sizes XS to XXL.
+    - title: Continuous Innovation
+      body: Innovation is not only creating new styles. It is improving every detail — fabrics, fit, construction, and the customer experience.
+engineeringDna:
+  tagline: Craftsmanship DNA
+  title: How BadQ Creates Products
+  areas:
+    - title: Fabric Selection
+      body: BadQ focuses on selecting the right fabrics for every piece. Key considerations include stretch, recovery, softness, breathability, and long-term durability.
+      items:
+        - Stretch & Recovery
+        - Softness
+        - Breathability
+        - Long-Term Durability
+    - title: Fit Engineering
+      body: Beautiful lingerie requires a precise balance between support, comfort, and silhouette. BadQ engineering focuses on optimizing these factors through pattern development and grading across the full size range.
+      items:
+        - Support
+        - Comfort
+        - Silhouette
+        - Size Grading
+    - title: Manufacturing Precision
+      body: 'Every piece goes through controlled processes: fabric inspection, precision cutting, stitching and finishing, assembly, quality inspection, and final verification.'
+      items:
+        - Fabric Inspection
+        - Precision Cutting
+        - Stitching & Finishing
+        - Assembly & QC
+    - title: Wearer-Centered Design
+      body: Pieces are developed around real occasions — everyday wear, romantic moments, bridal nights, and special celebrations — ensuring each design meets the specific needs of the moment.
+      items:
+        - Everyday Wear
+        - Romantic Moments
+        - Bridal
+        - Gifting
+trustSignals:
+  tagline: Trust Signals
+  title: Why BadQ Is A Reliable Partner
+  manufacturing:
+    title: Manufacturing Capability
+    body: 12,000 m² production facility with 200+ skilled workers and 14+ designers and engineers. ISO 9001 certified quality management system. Annual output of 15,000+ lingerie units serving 50+ countries.
+    stats:
+      - label: Facility Size
+        value: 12,000 m²
+      - label: Workforce
+        value: 200+
+      - label: R&D Engineers
+        value: 14+
+      - label: Annual Capacity
+        value: 15,000+
+  quality:
+    title: Quality Commitment
+    body: From fabric inspection to final fitting, BadQ maintains systematic quality processes to deliver dependable, beautiful products. Every piece undergoes stitching inspection, hardware checks, and final quality verification before shipping.
+    items:
+      - OEKO-TEX Standard 100 — Fabrics tested for harmful substances
+      - ISO 9001:2015 — Quality management system certified
+      - BSCI Certified — Ethical manufacturing verified
+      - REACH Compliant — EU material compliance
+  global:
+    title: Global Presence
+    body: BadQ serves customers across multiple global markets, supporting distributors, retail brands, and boutiques in 50+ countries across Europe, Asia-Pacific, Americas, Middle East, and Africa.
+comparison:
+  tagline: Brand Positioning
+  title: BadQ in the Market
+  position: Quality-focused lingerie brand combining manufacturing expertise with co-branded collections, private-label solutions, and deep design experience.
+  strengths:
+    - Lingerie design and manufacturing expertise
+    - Full co-brand and private-label capability
+    - Custom product development and design
+    - 12,000 m² ISO 9001 certified production facility
+  bestFor:
+    - Customers seeking beautiful, dependable lingerie
+    - Boutiques and retailers requiring consistent quality
+    - Brand partners seeking co-branded collections
+    - Bridal and gifting businesses
+cta:
+  title: Ready to partner with a manufacturer<br />that cares about quality?
+  subtitle: Contact our team to discuss your co-brand or private-label project — no minimum order pressure, just honest advice.
+  actions:
+    - variant: primary
+      text: Start a conversation
+      href: /contact/
+    - text: Explore our products
+      href: /products/

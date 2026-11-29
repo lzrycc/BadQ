@@ -1,0 +1,220 @@
+﻿---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+import { defaultLang } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import ExperienceLayer from '~/components/content/ExperienceLayer.astro';
+import RelatedPages from '~/components/content/RelatedPages.astro';
+import { withTrailingSlash, langsForRoute } from '~/i18n/routing';
+
+export async function getStaticPaths() {
+  return langsForRoute('/engineering-perfection').map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
+
+const metadata = {
+  title: `${t('engineeringPerfection.title') || 'Engineering Perfection — Lingerie Manufacturing Excellence'} | ${SITE.name}`,
+  description:
+    t('engineeringPerfection.desc') ||
+    `${SITE.name}'s engineering philosophy: precision manufacturing, premium material selection, rigorous quality control, and segment-specific design for everyday, bridal, boudoir, and special-occasion lingerie.`,
+};
+
+const crumbs = [
+  { name: t('nav.home'), href: `/${lang}/` },
+  { name: t('engineeringPerfection.nav') || 'Engineering Perfection' },
+];
+
+const pillars = [
+  {
+    title: t('engineeringPerfection.p1') || 'Superior Material Sourcing',
+    content:
+      t('engineeringPerfection.p1desc') ||
+      'We invest considerable resources in identifying, testing, and procuring the finest laces, meshes, silks, elastics, and components available globally. We do not compromise on material specifications for cost savings. Our sourcing protocol includes batch testing for tensile strength, tear resistance, colorfastness, and skin safety.',
+  },
+  {
+    title: t('engineeringPerfection.p2') || 'Precision Engineering & Design',
+    content:
+      t('engineeringPerfection.p2desc') ||
+      'Our design team comprises experienced lingerie designers who leverage advanced pattern engineering and real-world fit testing to create garments that are beautifully sculpted, exceptionally comfortable, and durable. Every panel, seam, and strap placement is meticulously planned and analyzed.',
+  },
+  {
+    title: t('engineeringPerfection.p3') || 'Craftsmanship & Manufacturing Excellence',
+    content:
+      t('engineeringPerfection.p3desc') ||
+      'BadQ employs highly skilled technicians who are masters of their craft. Our production facility is equipped with state-of-the-art fabric cutting machines and precision bonding equipment. We foster a culture of meticulousness, where attention to detail is paramount at every stage of assembly.',
+  },
+  {
+    title: t('engineeringPerfection.p4') || 'Rigorous Quality Control & Testing',
+    content:
+      t('engineeringPerfection.p4desc') ||
+      'Quality is built in from the very beginning. We implement a multi-layered QC system with stringent checks at each critical step, culminating in comprehensive final testing including stretch and recovery tests, seam strength verification, colorfastness checks, dimensional verification, and fit validation.',
+  },
+];
+
+const segments = [
+  {
+    name: t('engineeringPerfection.s1') || 'Date Night Lingerie',
+    desc:
+      t('engineeringPerfection.s1desc') ||
+      'Delicate lace with strappy detailing, dramatic cuts, and rich colors for maximum confidence and allure.',
+  },
+  {
+    name: t('engineeringPerfection.s2') || 'Boudoir Sets',
+    desc:
+      t('engineeringPerfection.s2desc') ||
+      'Exceptional comfort and refined elegance. Features include scalloped lace trims, adjustable strapping, soft linings, and muted tones for a timeless, intimate look.',
+  },
+  {
+    name: t('engineeringPerfection.s3') || 'Silk Nightdress Sets',
+    desc:
+      t('engineeringPerfection.s3desc') ||
+      'Fluid silk silhouettes and soft lace trims for effortless elegance, with adjustable straps and thoughtful detailing for romantic weekends.',
+  },
+  {
+    name: t('engineeringPerfection.s4') || 'Everyday Comfort Lingerie',
+    desc:
+      t('engineeringPerfection.s4desc') ||
+      'Versatile design for daily wear with high priority on fit, softness, comfort, and easy care, washing, and storage.',
+  },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-6 sm:px-6 py-16 sm:py-20 lg:py-24 mx-auto max-w-5xl text-center">
+    <p class="text-sm font-semibold text-primary uppercase tracking-wider">
+      {t('engineeringPerfection.badge') || 'Manufacturing Philosophy'}
+    </p>
+    <h1 class="mt-3 text-4xl md:text-5xl font-bold">
+      {t('engineeringPerfection.heading') || 'Engineering Perfection'}
+    </h1>
+    <p class="mt-3 text-lg text-muted max-w-3xl mx-auto">
+      {
+        t('engineeringPerfection.subtitle') ||
+          'BadQ was founded on a simple yet profound principle: to produce perfect products. This is not a marketing slogan — it is the bedrock of our operational philosophy, driving every material selection, design decision, and quality control protocol.'
+      }
+    </p>
+  </section>
+
+  <section class="px-6 sm:px-6 py-16 mx-auto max-w-4xl space-y-12">
+    {
+      pillars.map((p, i) => (
+        <div class={`grid md:grid-cols-2 gap-8 items-center ${i % 2 === 1 ? 'md:order-2' : ''}`}>
+          <div class={i % 2 === 1 ? 'md:order-2' : ''}>
+            <h2 class="text-xl font-bold">{p.title}</h2>
+            <p class="mt-3 text-muted leading-relaxed">{p.content}</p>
+          </div>
+          <div
+            class={`bg-gray-50 dark:bg-gray-900 rounded-xl p-8 border border-gray-200 dark:border-gray-800 ${i % 2 === 1 ? 'md:order-1' : ''}`}
+          >
+            <span class="text-4xl font-bold text-primary">0{i + 1}</span>
+          </div>
+        </div>
+      ))
+    }
+  </section>
+
+  <section class="px-6 sm:px-6 py-16 mx-auto max-w-6xl bg-gray-50 dark:bg-gray-900">
+    <div class="text-center mb-12">
+      <p class="text-sm font-semibold text-primary uppercase tracking-wider">
+        {t('engineeringPerfection.segBadge') || 'Specialized Segments'}
+      </p>
+      <h2 class="mt-2 text-3xl font-bold">{t('engineeringPerfection.segTitle') || 'Tailored for Every Occasion'}</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      {
+        segments.map((s) => (
+          <div class="p-6 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
+            <h3 class="text-lg font-bold">{s.name}</h3>
+            <p class="mt-2 text-muted text-sm leading-relaxed">{s.desc}</p>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="px-6 sm:px-6 py-16 mx-auto max-w-4xl">
+    <div class="rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-8">
+      <h2 class="text-2xl font-bold text-center">
+        {t('engineeringPerfection.artTitle') || 'The Art & Science of Manufacturing'}
+      </h2>
+      <p class="mt-4 text-muted leading-relaxed text-center max-w-3xl mx-auto">
+        {
+          t('engineeringPerfection.artDesc') ||
+            'From precision fabric cutting and delicate lace bonding to controlled-environment assembly and exhaustive multi-stage testing, every BadQ lingerie set represents the pinnacle of intimate apparel craftsmanship. Our production process is designed to prevent common defects — seam failures, fraying, elastic degradation, sizing inconsistencies — before they can occur.'
+        }
+      </p>
+      <div class="text-center mt-8">
+        <a
+          href={withTrailingSlash(`/${lang}/contact`)}
+          class="inline-block px-6 py-3 bg-primary text-white font-semibold rounded-md hover:bg-primary/90"
+        >
+          {t('engineeringPerfection.cta') || 'Discuss your project'} →
+      </div>
+    </div>
+  </section>
+  <ExperienceLayer
+    title={t('engineeringPerfection.expTitle') || 'Engineering Philosophy in Practice'}
+    subtitle={t('engineeringPerfection.expSub') ||
+      'Real examples of how our engineering standards translate into field performance.'}
+    stories={[
+      {
+        quote:
+          "We tested five manufacturers' lingerie sets for our spa boutique. After a full year, the BadQ sets had the lowest defect rate — less than 2% vs 8-15% for competitors.",
+        narrative:
+          'A European resort group conducted a year-long comparative test of lingerie sets from five manufacturers for their spa and hotel boutique amenities. After a year of boutique cycles, the BadQ lingerie sets showed the least hardware wear, the fewest seam issues, and the best shape retention.',
+        context: 'Resort spa boutique comparison, Mediterranean, 2024',
+        source: 'Boutique Operations Director',
+      },
+      {
+        quote:
+          'When a customer reported a loose strap on a lingerie set after two years, we traced it to a slider that had been bent during a home adjustment. The garment itself was still in perfect condition.',
+        narrative:
+          "BadQ's quality team investigates every warranty claim thoroughly. In this case, a two-year-old lingerie set returned with a loose strap was found to have no manufacturing defects — the lace, seams, and elastics were all within specification.",
+        context: 'Warranty analysis, North America, 2024',
+        source: 'Quality Assurance Team',
+      },
+    ]}
+  />
+  <RelatedPages
+    title={t('engineeringPerfection.relatedTitle') || 'Explore More'}
+    subtitle={t('engineeringPerfection.relatedSub') || 'Related engineering and manufacturing resources'}
+    links={[
+      {
+        title: t('engineeringPerfection.rel1') || 'Quality Control & Testing',
+        description:
+          t('engineeringPerfection.rel1desc') ||
+          'Multi-layered QC system with stringent checks at each critical manufacturing step.',
+        href: withTrailingSlash(`/${lang}/quality`),
+        label: t('nav.qualityNav'),
+      },
+      {
+        title: t('engineeringPerfection.rel2') || 'R&D Center',
+        description:
+          t('engineeringPerfection.rel2desc') ||
+          'Our research facilities including the Fabric Lab, Fit Studio, and Prototype Workshop.',
+        href: withTrailingSlash(`/${lang}/factory`),
+        label: t('nav.randd'),
+      },
+      {
+        title: t('engineeringPerfection.rel3') || 'Factory Overview',
+        description:
+          t('engineeringPerfection.rel3desc') ||
+          '12,000 m² facility with precision cutting, lace production, and custom assembly lines.',
+        href: withTrailingSlash(`/${lang}/factory`),
+        label: t('nav.factory'),
+      },
+      {
+        title: t('engineeringPerfection.rel4') || 'Design & Innovation',
+        description:
+          t('engineeringPerfection.rel4desc') ||
+          'Full-service design studio for custom ODM projects, from concept to production.',
+        href: withTrailingSlash(`/${lang}/design-powerhouse`),
+        label: t('nav.designPowerhouse'),
+      },
+    ]}
+  />
+</Layout>

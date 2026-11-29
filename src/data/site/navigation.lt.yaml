@@ -1,0 +1,89 @@
+header:
+  topBar: []
+  links:
+    - text: Produktai
+      links:
+        - text: lingerie lentos
+          href: /lingerie/
+        - text: Priedai
+          href: /accessory/
+    - text: Atraskite BadQ
+      links:
+        - text: Kodėl BadQ
+          href: /badq-story/
+        - text: Technologijos ir medžiagos
+          href: /technology/
+        - text: Kokybė ir saugumas
+          href: /quality/
+        - text: Apie BadQ
+          href: /about/
+    - text: Pagalba
+      links:
+        - text: Garantija ir pretenzijos
+          href: /warranty/
+        - text: FAQ
+          href: /faq/
+        - text: Atsisiuntimai ir instrukcijos
+          href: /resources/download-catalog/
+        - text: Susisiekite su pagalba
+          href: /contact/
+  actions:
+    - text: Kur pirkti
+      href: /where-to-buy/
+      variant: primary
+footer:
+  links:
+    - title: Produktai
+      links:
+        - text: lingerie lentos
+          href: /lingerie/
+        - text: Priedai
+          href: /accessory/
+    - title: Atraskite BadQ
+      links:
+        - text: Kodėl BadQ
+          href: /badq-story/
+        - text: Technologijos ir medžiagos
+          href: /technology/
+        - text: Kokybė ir saugumas
+          href: /quality/
+        - text: Apie BadQ
+          href: /about/
+    - title: Pagalba
+      links:
+        - text: Kur pirkti
+          href: /where-to-buy/
+        - text: Garantija ir pretenzijos
+          href: /warranty/
+        - text: FAQ
+          href: /faq/
+        - text: Atsisiuntimai ir instrukcijos
+          href: /resources/download-catalog/
+        - text: Susisiekite su pagalba
+          href: /contact/
+    - title: Verslo partneriams
+      links:
+        - text: Bendras prekės ženklas su BadQ
+          href: /co-brand/
+        - text: Klubams ir kurortams
+          href: /custom/
+        - text: Mažmeninės prekybos partneriams
+          href: /distributor-program/
+  secondaryLinks:
+    - text: Sąlygos
+      href: /terms/
+    - text: Privatumo politika
+      href: /privacy/
+    - text: Medicinis atsakomybės apribojimas
+      href: /disclaimer/
+  socialLinks:
+    - text: YouTube
+      href: https://www.youtube.com/@badq
+    - text: X
+      href: https://x.com/badq
+    - text: Instagram
+      href: https://www.instagram.com/badq_lingerie/
+    - text: Facebook
+      href: https://www.facebook.com/profile.php?id=61572404318679
+    - text: RSS
+      href: /rss.xml

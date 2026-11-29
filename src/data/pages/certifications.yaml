@@ -1,0 +1,68 @@
+meta:
+  title: Certifications — OEKO-TEX, ISO 9001 & Compliance | {SITE}
+  description: 'BadQ quality certifications: OEKO-TEX Standard 100, ISO 9001:2015, BSCI. Compliance and quality for a lingerie manufacturer.'
+  keywords:
+    - oeko-tex lingerie
+    - iso 9001 lingerie
+    - lingerie compliance
+    - lingerie certification
+hero:
+  tagline: Certifications & Standards
+  title: Quality Certifications<br />& Compliance Standards
+  subtitle: BadQ lingerie manufacturing is certified to international quality standards, management systems, and environmental regulations — OEKO-TEX, ISO 9001, BSCI, and REACH.
+  image:
+    src: https://assets.badq.com/images/badq/certifications/certifications-hero.webp
+    alt: BadQ quality certifications and compliance documentation
+content_certifications:
+  tagline: Our Certifications
+  title: Certified Quality,<br />Globally Recognized
+  subtitle: Every BadQ product is backed by certifications that demonstrate our commitment to quality, safety, and environmental responsibility.
+  items:
+    - title: OEKO-TEX Standard 100
+      description: All BadQ fabrics are OEKO-TEX Standard 100 certified — tested for harmful substances and safe for direct, prolonged skin contact.
+      icon: tabler:certificate
+    - title: ISO 9001:2015
+      description: Our quality management system is ISO 9001:2015 certified, covering design, manufacturing, and distribution of lingerie and sleepwear.
+      icon: tabler:clipboard-check
+    - title: BSCI Compliant
+      description: BadQ is BSCI (Business Social Compliance Initiative) audited, demonstrating ethical manufacturing practices, fair labor conditions, and supply chain responsibility.
+      icon: tabler:heart-handshake
+    - title: REACH Compliant
+      description: All materials used in BadQ products comply with EU REACH regulations for chemical safety, ensuring no restricted substances in our fabrics, dyes, or components.
+      icon: tabler:flask
+    - title: Fabric Testing
+      description: Fabrics are tested for colorfastness, seam strength, stretch recovery, and pilling. Every production batch is sampled and verified.
+      icon: tabler:test-pipe
+    - title: Fit Verification
+      description: Every style is wear-tested on live models across the full size range to verify fit, comfort, and appearance before production approval.
+      icon: tabler:ruler-measure
+content_factory:
+  tagline: Factory Standards
+  title: Manufacturing Excellence<br />— Built to Specification
+  subtitle: Our 12,000 m² facility operates under strict quality control protocols at every stage of production.
+  list:
+    - 'Incoming Material Inspection: All raw materials — lace, mesh, silk, satin, elastics, hardware — are tested against specifications before entering production.'
+    - 'In-Process Quality Control: Every production stage has documented QC checkpoints. Stitch density, seam strength, hardware installation, and finishing are verified inline.'
+    - 'Fabric Testing: Every fabric batch is tested for colorfastness, stretch recovery, and seam strength. Batches that fail any test are rejected before production.'
+    - 'Final Inspection: Completed pieces are inspected for stitching, cosmetic finish, accessory completeness, and packaging integrity before shipping.'
+    - 'Batch Traceability: Every product carries a lot code linked to production batch records, enabling full traceability from fabric to finished goods.'
+content_safety:
+  tagline: Fabric Safety Standards
+  title: Skin-Safe by Standard<br />— Designed for Comfort
+  subtitle: BadQ products are designed and tested for direct, prolonged skin contact.
+  items:
+    - title: OEKO-TEX Standard 100
+      description: All fabrics are tested and certified free of harmful substances — safe for direct skin contact, every day.
+      icon: tabler:shield-check
+    - title: Skin Comfort Testing
+      description: Every style is wear-tested for softness, breathability, and comfort against skin before release.
+      icon: tabler:heart
+cta:
+  title: Need certified products for your project?
+  subtitle: Contact our team to discuss certification requirements, documentation, and compliance for your market.
+  actions:
+    - variant: primary
+      text: Request certification docs
+      href: /contact/
+    - text: View our quality page
+      href: /quality/

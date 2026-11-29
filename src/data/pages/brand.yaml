@@ -1,0 +1,34 @@
+meta:
+  title: The BadQ Brand — Lingerie Craftsmanship & Partnership | {SITE}
+  description: 'BadQ: a lingerie brand partnering with boutiques, brands, distributors, and retailers through co-branded collections, private label, and country distribution programs.'
+  keywords:
+    - badq brand
+    - lingerie brand
+    - china lingerie manufacturer
+hero:
+  tagline: Brand
+  title: '{BRAND}'
+  subtitle: Beautiful Lingerie for Every Woman
+  cta: Explore Collections →
+  cta_link: /products/
+  secondary_cta: Learn Styling
+  secondary_cta_link: /academy/
+position:
+  tagline: Position
+  subtitle: Beautiful Lingerie for Every Woman
+products_section:
+  tagline: Products
+  cta: All Products →
+  cta_link: /products/
+global_section:
+  tagline: Global
+  title: Available in {count} Regions
+social_section:
+  tagline: Social
+  title: What our customers are reading
+  read_guide: Read guide →
+cta_section:
+  title: Start your BadQ journey
+  subtitle: Every piece quality-inspected. Backed by our guarantee. Designed for real confidence.
+  cta_suffix: →
+  secondary_cta: About {BRAND}

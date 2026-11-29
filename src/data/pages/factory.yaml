@@ -1,0 +1,259 @@
+meta:
+  title: Factory & Manufacturing — Lingerie OEM | {SITE}
+  description: 'Tour the BadQ factory: 12,000 m² plant with cutting, stitching, printing, finishing, and quality lab for lingerie OEM/ODM manufacturing.'
+  keywords:
+    - lingerie factory china
+    - sexy lingerie set factory
+    - oem lingerie manufacturer
+    - sexy lingerie manufacturing
+hero:
+  tagline: Factory
+  title: Factory & Manufacturing
+  subtitle: 12,000 m² of integrated manufacturing — from raw material to finished lingerie set
+intro:
+  - As the production arm of **BadQ LLC**, badq's Qingdao Operation Team controls every stage of production — from the arrival of raw lace, silk, and mesh fabrics to the final pre-delivery inspection of the finished lingerie set. Our manufacturing facility in the Qingdao Economic Development Zone spans 12,000 square metres and houses dedicated workshops for fabric cutting, stitching and sewing, pattern making, lingerie printing, final assembly, and quality testing.
+  - By integrating design, engineering, prototyping, manufacturing, and testing under one roof, we eliminate the inefficiencies of contract manufacturing and maintain direct control over build quality, material selection, and delivery timelines. Every lingerie set that leaves our workshop is built by our people, on our equipment, to our standards.
+stats:
+  - value: 12,000 m²
+    label: Manufacturing floor
+  - value: 200+
+    label: Skilled workers
+  - value: 15,000+
+    label: lingerie sets produced annually
+  - value: ISO 9001
+    label: Quality certified
+intelligence_tagline: Factory Intelligence
+intelligence_title: Explore Our Manufacturing Capabilities
+intelligence_cards:
+  - title: Production Capacity
+    icon: C
+    icon_bg: blue
+    desc: 12,000 m² facility producing 15,000+ lingerie sets/yr across lingerie and accessory lines. 200+ workers, 2 shifts.
+    metrics:
+      - label: MOQ
+        value: Samples 5–10 · Bulk 50+
+      - label: Lead Time
+        value: 12–16 weeks (bulk)
+    link: /factory/capacity/
+    link_label: Full capacity details →
+  - title: Quality Lab & Testing
+    icon: Q
+    icon_bg: green
+    desc: 'Independent QC lab with 4 testing stages: raw material inspection (composition, colorfastness, shrinkage), construction and fit verification on every lingerie set, stretch recovery testing, and seam strength testing by batch sampling every 50 units.'
+    metrics:
+      - label: Lab Equipment
+        value: Fabric strength tester, colorfastness bath, shrinkage lab
+      - label: Standards
+        value: ISO 9001, OEKO-TEX, REACH
+    link: /factory/quality-lab/
+    link_label: Lab procedures & equipment →
+  - title: OEM/ODM Capability
+    icon: O
+    icon_bg: purple
+    desc: 'End-to-end OEM/ODM services: custom pattern design, private-label packaging, custom lingerie colors, prints (digital & screen printing), and drop-ship logistics.'
+    metrics:
+      - label: Certifications
+        value: ISO 9001, BSCI, OEKO-TEX, REACH
+      - label: Shipping
+        value: FOB, CIF, DDP to 50+ countries
+    link: /factory/oem-capability/
+    link_label: Full OEM services →
+workshops_section:
+  tagline: Workshops
+  title: Manufacturing Workshops
+  workshops:
+    - title: Fabric Cutting & Material Preparation
+      description: Automatic cutting machines process lace, silk, and mesh fabrics with sub-millimetre precision. Computer-optimised nesting minimises material waste and ensures every panel meets its pattern specification before stitching.
+      image: https://assets.badq.com/images/badq/hero/production-dept.webp
+    - title: Stitching & Seam Finishing
+      description: Dedicated sewing workshop with overlock, coverstitch, and flatlock machines. Precision stitching bonds delicate lace and mesh panels, while reinforced seams deliver high-strength construction that passes our stretch and pull tests.
+      image: https://assets.badq.com/images/badq/factory/badq-production-department.webp
+    - title: Pattern Making & Sample Room
+      description: Custom patterns for lingerie styles, produced by our in-house pattern makers. Each piece is cut, fitted, and refined on live models. The sample room produces photo-quality prototypes for client approval before bulk production.
+      image: https://assets.badq.com/images/badq/products/lingerie-series/medusa-glow-sheer-lace-set-1-1200w.webp
+    - title: Lingerie Printing & Decoration
+      description: Lingerie pieces are decorated using digital printing for full-colour graphics and screen printing for logos and repeating patterns. Digital printers produce photo-quality prints, while screen printing delivers durable, vivid brand marks.
+      image: https://assets.badq.com/images/badq/products/lingerie-series/medusa-glow-sheer-lace-set-1-1200w.webp
+    - title: Final Assembly & Finishing
+      description: Assembly line where lingerie pieces are finished with trim, straps, hooks, and sliders, and bows, clasps, and accessories are attached. Each lingerie set follows a 100-point assembly checklist signed off by the team lead.
+      image: https://assets.badq.com/images/badq/hero/factory-gate.webp
+    - title: Quality Testing & Inspection
+      description: Every completed lingerie set undergoes mandatory fit verification and a full construction check before shipping, with seam strength verified by batch sampling every 50 units. Our quality lab operates independently from production and reports directly to management.
+      image: https://assets.badq.com/images/badq/factory/badq-pressure-testing.webp
+equipment_section:
+  tagline: Equipment
+  title: Key Manufacturing Equipment
+  view_full: View full equipment list →
+  view_full_link: /factory/equipment/
+  items:
+    - name: Automatic Fabric Cutting Machine
+      spec: CNC-controlled, 0.1 mm accuracy
+    - name: Flatlock Sewing Machine
+      spec: Precision flatlock seams for lace and mesh
+    - name: Overlock & Coverstitch Machines
+      spec: Reinforced seam finishing
+    - name: Digital Pattern Grading System
+      spec: Patterns for all sizes and styles
+    - name: Digital Printer
+      spec: Full-colour fabric printing
+    - name: Screen Printing Machine
+      spec: Multi-colour logo printing
+qc_section:
+  tagline: Quality Control
+  title: Testing & Quality Assurance Process
+  subtitle: Every lingerie set undergoes mandatory testing before shipping. Our quality lab operates independently from production and reports directly to management.
+  steps:
+    - step: '1'
+      title: Raw Material Inspection
+      desc: Lace, silk, and mesh fabrics undergo composition verification, colorfastness testing, and shrinkage checks before any batch enters production.
+    - step: '2'
+      title: Stitch & Seam Inspection
+      desc: Every piece undergoes systematic seam inspection at each station. Any stitch irregularity triggers automatic rejection and re-inspection.
+    - step: '3'
+      title: Fit & Wear Testing
+      desc: Completed pieces are wear-tested on live models for fit, comfort, and appearance. Each style passes final inspection before shipment.
+oem_section:
+  tagline: OEM Projects
+  title: Brand & OEM Partnership Case Studies
+  subtitle: From concept to container — how we help global brands launch and scale their lingerie lines.
+  cases:
+    - challenge: European fashion retailer needed a private-label lingerie line with unique prints, OEKO-TEX fabrics, and retail-ready packaging — all delivered in 60 days.
+      solution: Developed custom print designs, sourced OEKO-TEX certified stretch lace, and compressed sampling from 3 rounds to 1 by co-locating the design team at our Qingdao factory.
+      result: 55 days from signed PO to FOB. 2,400 units across 4 SKUs. Repeat order placed before first container arrived.
+    - challenge: US intimate apparel startup needed a high-performance lace lingerie with a custom silhouette, co-branded packaging, and BSCI certification for retail placement.
+      solution: Adapted an existing lingerie pattern with a modified neckline, developed co-branded packaging artwork, and provided full BSCI audit documentation.
+      result: Successfully listed in 3 major US retail chains. 5,000+ units in first year with 98% sell-through rate.
+    - challenge: Australian distributor required a skin-safe lingerie range with custom colours and compliance with Australian labelling standards.
+      solution: Produced pre-production samples with 4 colour variants and coordinated third-party compliance testing.
+      result: 3-model lingerie range launched in AU/NZ market. Followed by a nationwide retail rollout to 12 department stores.
+faq_section:
+  tagline: FAQ
+  title: B2B & OEM Frequently Asked Questions
+  questions:
+    - q: What is the minimum order quantity (MOQ) for OEM sexy lingerie sets?
+      a: Samples and trial orders start at 5–10 units. Standard production MOQ is 50 units. Custom patterns and private-label projects require a minimum of 200 units depending on complexity.
+    - q: Does badq hold BSCI certification?
+      a: Yes. Our factory maintains valid BSCI social compliance certification (audit report available on request). We also hold ISO 9001 for quality management, OEKO-TEX Standard 100 for fabrics, and REACH compliance documentation provided with every OEM shipment.
+    - q: What is the typical lead time for an OEM order?
+      a: Production runs take 12–16 weeks for 50–100 units, 10–14 weeks for 300–1,000 units, and 8–12 weeks above 1,000 units, from confirmed PO and deposit to FOB Qingdao. Custom pattern development adds 15–20 days for grading and sampling. Expedited production is available for urgent orders and seasonal rushes. Prototype samples typically ship within 15–20 days.
+    - q: Can you ship FOB Qingdao or CIF to our port?
+      a: Yes. We ship FOB Qingdao, CIF major global ports, and DDP for qualified partners. Our logistics team manages container booking, export documentation, and customs clearance. We ship to 50+ countries across EU, US, AU, and Asia markets.
+b2b_moq: 'Samples from 5–10 units. Standard production MOQ: 50 units per model.'
+production_flow:
+  tagline: Production Flow
+  title: From Material to Finished lingerie set
+  subtitle: Every lingerie set passes through 6 production stages with QC checkpoints at every step. No shortcuts, no skipped inspections.
+  stages:
+    - stage: '01'
+      title: Material Receiving & Incoming QC
+      description: All incoming materials are logged by batch/lot number in our ERP system. Lace, silk, and mesh fabric rolls, elastics, clasps, and hardware are quarantined until QC sign-off.
+      qc_check: Fabric composition check, colorfastness test, shrinkage test, elastic stretch recovery, visual defect scan
+      qc_threshold: 100% of batches tested. Reject if colorfastness < grade 4, shrinkage > 3%, or any visual defect
+      responsibility: Incoming QC team (3 inspectors)
+    - stage: '02'
+      title: Cutting & Material Prep
+      description: Computer-optimized nesting lays out panels on fabric stock to minimize waste. Automatic cutting machines maintain 0.1 mm positional accuracy.
+      qc_check: Dimensional check against pattern files, edge quality inspection, panel count verification
+      qc_threshold: Every 20th panel measured. Tolerance ±0.5 mm. Reject batch if >2% out of tolerance
+      responsibility: Cutting workshop lead
+    - stage: '03'
+      title: Stitching & Seam Construction
+      description: Lace and mesh panels are joined with overlock, flatlock, and coverstitch seams. Reinforced stress points are bar-tacked, and delicate edges are finished with narrow hems.
+      qc_check: Seam strength test every 50 units, stitch density verification, thread tension log review, visual seam inspection under backlight
+      qc_threshold: Seam strength per spec. Stitch count tolerance ±5%. Any skipped stitch = reject
+      responsibility: Sewing QC (2 inspectors per shift)
+    - stage: '04'
+      title: Assembly & Finishing
+      description: 'lingerie sets move to final assembly where all components are mated: straps attached, hooks and sliders installed, rings, bows, and gift box fitting. Each unit follows a 100-point assembly checklist.'
+      qc_check: 100-point checklist sign-off per unit, clasp function test (10 open/close cycles), strap strength verification, visual inspection
+      qc_threshold: 'Zero-defect policy on safety-critical items (clasps, hooks, rings). Minor cosmetic: AQL 2.5 (ISO 2859)'
+      responsibility: Assembly team lead + line QC
+    - stage: '05'
+      title: Fit & Wear Testing
+      description: Completed pieces are wear-tested on live-fit models for fit, comfort, and stretch recovery. Sizing is verified against spec at every checkpoint. Pieces failing fit or construction checks are rejected and sent for re-inspection.
+      qc_check: Fit verification log, stretch recovery test, measurement check against spec, re-test after repair
+      qc_threshold: 100% of units fit-checked. Any measurement outside tolerance = 100% re-test of entire production batch
+      responsibility: Quality lab (independent of production, reports to management)
+    - stage: '06'
+      title: Final Inspection & Packing
+      description: Final visual and functional inspection. Surface defects, color consistency, label verification, packaging integrity, and accessory completeness. Units are poly-bagged, boxed, and palletized for container loading.
+      qc_check: Full visual inspection, accessory checklist per SKU, packaging drop test (1 m, random sample), label/bar code scan verification
+      qc_threshold: AQL 2.5 for major defects, AQL 4.0 for minor. Zero tolerance on safety defects. 100% of units visually inspected
+      responsibility: Final QC team (4 inspectors) + Packing team lead
+workforce:
+  tagline: Our People
+  title: Workforce & Expertise
+  engineers: 25+
+  engineers_detail: Specialists across design, pattern making, fabric lab, and production engineering. Average 7+ years in lingerie manufacturing.
+  shift_pattern: 2 shifts/day (07:00–15:30, 15:30–00:00). Optional night shift for urgent orders.
+  training: Monthly QC training, quarterly safety drills, annual skills assessment. New hires complete 40-hour induction before working on production line.
+  departments:
+    - name: R&D & Engineering
+      count: 25+
+      role: Product design, pattern engineering, fabric lab
+    - name: Cutting & Material Prep
+      count: 15
+      role: Fabric cutting, panel preparation, material handling
+    - name: Stitching & Sewing
+      count: 40
+      role: Overlock, flatlock, coverstitch sewing
+    - name: Trim & Finishing
+      count: 30
+      role: Strap attachment, trim, bows, final detailing
+    - name: Assembly & Finishing
+      count: 35
+      role: Final assembly, hardware installation, systems check
+    - name: Quality Control
+      count: 12
+      role: Incoming QC, in-process QC, final inspection, lab testing
+    - name: Logistics & Packing
+      count: 20
+      role: Packaging, container loading, export documentation
+    - name: Management & Admin
+      count: 15
+      role: Sales, procurement, HR, finance, compliance
+material_traceability:
+  tagline: Traceability
+  title: Material Tracking & Batch Control
+  description: Every batch of raw material is assigned a unique lot number in our ERP system. From arrival through production to the finished product, each lingerie set's bill of materials links back to the original supplier batch. This enables full upstream traceability for any quality or compliance inquiry.
+  system: Custom ERP (Qingdao Vatrad Group internal system) + physical batch tags on each work order
+  coverage: 100% of production materials — lace, silk, mesh, elastics, clasps, hardware, packaging
+  records_retained: 10 years (per internal compliance policy)
+  suppliers:
+    - material: stretch lace
+      source: Chinese and Korean suppliers
+      certified: ISO 9001, OEKO-TEX, REACH
+    - material: silk & mesh fabrics
+      source: Chinese and Italian suppliers
+      certified: Internal QC + supplier ISO 9001
+    - material: clasps & Hardware
+      source: Chinese OEM suppliers
+      certified: ISO 9001, material certs per batch
+qc_dashboard:
+  tagline: QC by the Numbers
+  title: Quality Control Metrics
+  subtitle: Real pass/fail data from our production line. Our quality lab operates independently from production and reports directly to management.
+  stats:
+    - value: 100%
+      label: Units inspected
+      detail: Every lingerie set, every seam, every batch
+    - value: <2%
+      label: Outgoing defect rate
+      detail: Across all final inspection batches
+    - value: AQL 2.5
+      label: Major defect threshold
+      detail: Per ISO 2859 sampling standard
+    - value: 100%
+      label: Fabric batches tested
+      detail: Incoming QC on every material lot
+    - value: 50
+      label: Seam strength sampling
+      detail: One test unit per 50 produced
+    - value: 0%
+      label: Tolerance on safety defects
+      detail: clasps, hooks, seams, stitching
+process_cta:
+  title: See our manufacturing process
+  desc: Follow a piece through every stage of production — from raw fabric to finished lingerie.
+  label: View production process →
+  link: /factory/process/

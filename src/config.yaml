@@ -1,0 +1,151 @@
+site:
+  name: BadQ
+  site: 'https://badq.com'
+  base: '/'
+  trailingSlash: true
+
+  googleSiteVerificationId: ''
+
+# Default SEO metadata
+metadata:
+  title:
+    default: BadQ | Women's Sexy Lingerie, Nightdresses & Intimate Apparel
+    template: '%s — BadQ'
+  description: "Discover BadQ women's sexy lingerie — lace lingerie sets, silk nightdresses, garter belts, bras and boudoir nightwear. My Bad, Queen's beauty: bold intimate apparel crafted for confident women, with free delivery and 24/7 support."
+  keywords:
+    - BadQ
+    - sexy lingerie
+    - women's lingerie
+    - lace lingerie set
+    - silk nightdress
+    - garter belt
+    - lingerie brand
+    - boudoir lingerie
+    - intimate apparel
+    - nightwear for women
+  author: BadQ
+  robots:
+    index: true
+    follow: true
+  openGraph:
+    site_name: BadQ
+    images:
+      - url: '~/assets/images/default.webp'
+        width: 1200
+        height: 628
+    type: website
+    locale: en_US
+  twitter:
+    handle: '@badq'
+    site: '@badq'
+    cardType: summary_large_image
+
+i18n:
+  textDirection: ltr
+
+apps:
+  blog:
+    isEnabled: true
+    postsPerPage: 6
+
+    post:
+      isEnabled: true
+      permalink: '/news/%slug%'
+      robots:
+        index: true
+        follow: true
+
+    list:
+      isEnabled: true
+      pathname: 'news'
+      robots:
+        index: true
+        follow: true
+
+    category:
+      isEnabled: true
+      pathname: 'category'
+      robots:
+        index: true
+        follow: true
+
+    tag:
+      isEnabled: true
+      pathname: 'tag'
+      robots:
+        index: false
+        follow: true
+
+    isRelatedPostsEnabled: true
+    relatedPostsCount: 4
+
+  products:
+    isEnabled: true
+    productsPerPage: 12
+    product:
+      isEnabled: true
+      permalink: '/products/%slug%'
+      robots:
+        index: true
+        follow: true
+    list:
+      isEnabled: true
+      pathname: 'products'
+      robots:
+        index: true
+        follow: true
+
+analytics:
+  vendors:
+    googleAnalytics:
+      id: null
+
+siteSettings:
+  siteName: BadQ
+  siteTagline: "My Bad, Queen's Beauty — Women's Sexy Lingerie & Nightdresses"
+  siteDescription: "BadQ is a women's sexy lingerie brand born to break the rules. Since our first collection, we have designed lace lingerie sets, silk nightdresses, garter belts and boudoir nightwear for independent women who dare to showcase their individuality. High-quality materials, free delivery and 24/7 support."
+  organization:
+    name: BadQ
+    logo: '/android-chrome-512x512.png'
+    contactEmail: info@badq.com
+    contactPhone: '+1 (279) 732-3333'
+    address: '1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA'
+  socialLinks:
+    - platform: linkedin
+      url: 'https://www.linkedin.com/company/badq'
+      icon: tabler:brand-linkedin
+    - platform: youtube
+      url: 'https://www.youtube.com/@BadQ'
+      icon: tabler:brand-youtube
+    - platform: x
+      url: 'https://x.com/badq'
+      icon: tabler:brand-x
+    - platform: instagram
+      url: 'https://www.instagram.com/badq'
+      icon: tabler:brand-instagram
+    - platform: facebook
+      url: 'https://www.facebook.com/badq'
+      icon: tabler:brand-facebook
+    - platform: rss
+      url: /rss.xml
+
+ui:
+  theme: 'system'
+
+branding:
+  site_name: 'BadQ'
+  logo_image: '/android-chrome-192x192.png'
+  logo_alt: 'BadQ_Logo'
+  copyright: '© {year} {site_name}. Operated by BadQ LLC. All Rights Reserved. For adults 18+ only.'
+  phone: '+1 279 732 3333'
+  address: '1209 Mountain Road PL NE STE N, Albuquerque, NM 87110, USA'
+  email: info@badq.com
+  whatsapp_number: '+12135577888'
+  whatsapp_default_message: 'Hello, I would like to inquire about a product.'
+  contact_email_to: info@badq.com
+  # API keys moved to /keystatic (API Keys panel) or Cloudflare Worker secrets
+  # Run: wrangler secret put CONTACT_RESEND_API_KEY
+  contact_from_email: web@badq.com
+  contact_from_name: BadQ
+  map_latitude: '36.8861'
+  map_longitude: '120.5261'

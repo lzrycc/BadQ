@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://badq.com/#organization",
+  "name": "badq",
+  "alternateName": "BadQ Lingerie",
+  "url": "https://badq.com",
+  "description": "badq is a global intimate apparel design and manufacturing partner — designing and manufacturing premium sexy lingerie sets and custom lingerie solutions for brands, distributors, and retailers worldwide.",
+  "industry": "Intimate Apparel Manufacturing",
+  "foundingDate": "2012",
+  "isicV4": "3012",
+  "numberOfEmployees": "200+",
+  "location": {
+    "@type": "Place",
+    "name": "BadQ LLC Headquarters",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1209 Mountain Road PL NE STE N",
+      "addressLocality": "Albuquerque",
+      "addressRegion": "NM",
+      "postalCode": "87110",
+      "addressCountry": "US"
+    }
+  },
+  "areaServed": [
+    { "@type": "Country", "name": "United States" },
+    { "@type": "Country", "name": "Germany" },
+    { "@type": "Country", "name": "France" },
+    { "@type": "Country", "name": "United Kingdom" },
+    { "@type": "Country", "name": "Australia" },
+    { "@type": "Country", "name": "Japan" },
+    { "@type": "Country", "name": "Spain" },
+    { "@type": "Country", "name": "Italy" },
+    { "@type": "Country", "name": "Netherlands" },
+    { "@type": "Country", "name": "United Arab Emirates" },
+    { "@type": "Country", "name": "China" }
+  ],
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+1-279-732-3333",
+      "contactType": "sales",
+      "availableLanguage": ["English", "Chinese", "French", "Spanish", "Arabic", "German"]
+    },
+    {
+      "@type": "ContactPoint",
+      "telephone": "+1-279-732-3333",
+      "contactType": "customer service",
+      "availableLanguage": ["English", "Chinese"]
+    }
+  ],
+  "sameAs": [
+    "https://www.youtube.com/@badq",
+    "https://x.com/badq",
+    "https://www.instagram.com/badq_lingerie/",
+    "https://www.facebook.com/profile.php?id=61572404318679",
+    "https://www.linkedin.com/company/badq"
+  ],
+  "foundingLocation": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Qingdao",
+      "addressCountry": "CN"
+    }
+  },
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "OEM Manufacturing" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "ODM Services" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Private Label Manufacturing" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Pattern Development" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Product Design & Engineering" } }
+  ],
+  "hasCertification": [
+    {
+      "@type": "Certification",
+      "name": "OEKO-TEX Standard 100",
+      "authority": { "@type": "Organization", "name": "OEKO-TEX Association" }
+    },
+    { "@type": "Certification", "name": "ISO 9001:2015", "authority": { "@type": "Organization", "name": "SGS" } },
+    { "@type": "Certification", "name": "BSCI Compliance", "authority": { "@type": "Organization", "name": "amfori" } },
+    {
+      "@type": "Certification",
+      "name": "REACH Compliance",
+      "authority": { "@type": "Organization", "name": "European Chemicals Agency" }
+    }
+  ],
+  "knowsAbout": [
+    "Lingerie Design",
+    "Lace Craftsmanship",
+    "Silk Garment Manufacturing",
+    "Stretch Fabric Engineering",
+    "OEKO-TEX Standard 100",
+    "ISO 9001 Quality Management"
+  ],
+  "sameAs": [
+    "https://www.youtube.com/@badq",
+    "https://x.com/badq",
+    "https://www.instagram.com/badq_lingerie/",
+    "https://www.facebook.com/profile.php?id=61572404318679",
+    "https://www.linkedin.com/company/badq",
+    "https://badq.en.alibaba.com",
+    "https://badq.en.made-in-china.com",
+    "https://www.globalspec.com/supplier/badq"
+  ],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "BadQ LLC"
+  }
+}

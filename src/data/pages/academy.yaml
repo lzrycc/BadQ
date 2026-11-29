@@ -1,0 +1,77 @@
+meta:
+  title: Academy — Lingerie Guides & Styling Knowledge | {SITE}
+  description: 'BadQ Academy: lingerie styling guides, fabric knowledge, care tutorials, and fit advice for beginners and enthusiasts.'
+  keywords:
+    - lingerie guides
+    - lingerie beginner guide
+    - lingerie styling tips
+    - lingerie fabric knowledge
+    - lingerie care
+hero:
+  tagline: BadQ Academy
+  title: Learning Center
+  subtitle: Guides and tutorials for every occasion — from lingerie basics to advanced styling and care techniques
+categories:
+  - level: Beginner
+    color: from-green-500 to-emerald-600
+    badge: bg-green-100 text-green-700
+    guides:
+      - title: Lingerie Basics
+        desc: Learn the fundamentals of choosing lingerie — styles, fabrics, and finding your perfect fit.
+        slug: beginner-lingerie-guide
+      - title: Finding Your Size
+        desc: How to measure your bust, waist, and hips and match them to the right size every time.
+        slug: lingerie-sizing-guide
+      - title: First Purchase Guide
+        desc: What to look for in your first piece — comfortable fabrics, versatile styles, and confident fits.
+        slug: lingerie-safety-guide
+  - level: Intermediate
+    color: from-blue-500 to-indigo-600
+    badge: bg-blue-100 text-blue-700
+    guides:
+      - title: Styling Essentials
+        desc: Layering lingerie under outfits, mixing pieces, and building a versatile lingerie wardrobe.
+        slug: styling-lingerie-guide
+      - title: Fabric Guide
+        desc: Understand lace, mesh, silk, and satin — how each fabric feels, fits, and flatters.
+        slug: lingerie-fabric-guide
+      - title: Occasion Styling
+        desc: Choosing the right piece for date nights, anniversaries, honeymoons, and everyday confidence.
+        slug: lingerie-occasion-guide
+      - title: Color & Confidence
+        desc: Finding the colors that suit your skin tone and make you feel your most confident.
+        slug: understanding-colors
+  - level: Advanced
+    color: from-purple-500 to-violet-600
+    badge: bg-purple-100 text-purple-700
+    guides:
+      - title: Building a Lingerie Collection
+        desc: Curate a complete collection — everyday essentials, special occasion pieces, and seasonal updates.
+        slug: lingerie-collection-guide
+      - title: Bridal & Honeymoon Styling
+        desc: Plan your bridal trousseau — wedding night pieces, honeymoon packing, and timeline planning.
+        slug: bridal-lingerie-guide
+      - title: Boudoir Photography Prep
+        desc: Choosing pieces that photograph beautifully — fabrics, fits, and colors that shine on camera.
+        slug: boudoir-styling-basics
+  - level: Care
+    color: from-amber-500 to-orange-600
+    badge: bg-amber-100 text-amber-700
+    guides:
+      - title: Washing & Care
+        desc: Hand washing, detergents, drying, and keeping delicate lace and silk looking new.
+        slug: lingerie-care-guide
+      - title: Storage Guide
+        desc: Best practices for storing lingerie — folding, drawer organization, and protecting delicate pieces.
+        slug: lingerie-storage-guide
+      - title: Fabric Care by Material
+        desc: Specific care for lace, mesh, silk, and satin so every piece stays beautiful wash after wash.
+        slug: lingerie-fabric-care
+      - title: Extending Garment Life
+        desc: Rotation, repair basics, and habits that keep your favorite pieces in rotation for years.
+        slug: lingerie-longevity-guide
+cta:
+  title: Not sure where to start?
+  desc: Contact our team for personalized styling advice and recommendations for your perfect first piece.
+  label: Contact us →
+  link: /contact/

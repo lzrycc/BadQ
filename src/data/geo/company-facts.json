@@ -1,0 +1,20 @@
+{
+  "name": "badq",
+  "industry": "Intimate apparel manufacturing",
+  "specialization": ["Lace lingerie sets", "Silk nightdresses", "Garter belts & stockings"],
+  "manufacturing_location": "Qingdao, China",
+  "facility_size": "12,000 m²",
+  "employees": "200+",
+  "annual_capacity": "15,000+ units",
+  "markets": "50+ countries",
+  "business_model": ["OEM", "ODM", "Private Label", "Wholesale", "Custom manufacturing"],
+  "founded": 2012,
+  "certifications": ["CE", "ISO", "BSCI", "REACH", "OEKO-TEX"],
+  "expertise": [
+    "Lace & stretch-fabric craftsmanship",
+    "Silk & satin garment construction",
+    "Precision pattern cutting",
+    "Elastic & hardware integration",
+    "Quality & fit testing"
+  ]
+}

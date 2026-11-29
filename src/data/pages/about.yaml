@@ -1,0 +1,114 @@
+meta:
+  title: About BadQ — Sexy Lingerie Brand | {SITE}
+  description: BadQ is a global lingerie brand, operated by BadQ LLC and built by our Qingdao Operation Team. Discover our story, craftsmanship, certified quality, and country partner programs.
+  keywords:
+    - lingerie brand
+    - sexy lingerie brand
+    - country lingerie distributor
+    - co-branded lingerie collections
+hero:
+  tagline: About us
+  image:
+    src: https://assets.badq.com/images/badq/factory/badq-factory-building.webp
+    alt: BadQ factory and workshop
+  title: |
+    Beautiful lingerie, <br />
+    built the <span class="text-accent dark:text-white">BadQ</span> way
+  subtitle: 'We started in a small workshop with one pattern and a stubborn belief: lingerie should be crafted like it matters, because it does. Today we ship to over 40 countries, but every piece still passes through the same hands that started the company.'
+stats:
+  title: By the numbers
+  columns: 4
+  stats:
+    - title: Pieces delivered
+      amount: 2,400+
+    - title: Countries shipped
+      amount: '40'
+    - title: Years of combined experience
+      amount: '60'
+    - title: Average support response (hours)
+      amount: '24'
+features3_what_we_build:
+  title: What we build
+  subtitle: 'We started in a small workshop with one pattern and a stubborn belief: lingerie should be crafted like it matters, because it does. Today we ship to over 40 countries, but every piece still passes through the same hands that started the company.'
+  columns: 3
+  isBeforeContent: true
+  items:
+    - title: Sexy Lingerie Sets
+      description: Lace, mesh, and strappy sets designed to flatter — from delicate everyday pieces to bold special-occasion styles.
+      icon: tabler:heart
+    - title: Sleepwear & Nightdresses
+      description: Silk nightdresses, satin nightshirts, and sheer babydolls. Light, luxurious, and beautifully made.
+      icon: tabler:moon
+    - title: Premium Bridal Pieces
+      description: Bridal white and ivory pieces custom-built for boutiques, bridal brands, and private labels.
+      icon: tabler:crown
+features3_more:
+  columns: 3
+  isAfterContent: true
+  items:
+    - title: Accessories
+      description: Care kits, storage accessories, and gift packaging. All matched to our lingerie collections.
+      icon: tabler:package
+    - title: Care & service
+      description: Fabric-specific care guidance, repair advice, and replacement support for every style.
+      icon: tabler:tool
+    - title: Custom collections
+      description: Project-by-project design for boutiques, bridal brands, and retail partners.
+      icon: tabler:hammer
+  image:
+    src: https://assets.badq.com/images/badq/factory/badq-design-discussion-2.webp
+    alt: Lingerie design and development discussion
+steps2_values:
+  title: Our values
+  subtitle: Three principles that have shaped every piece since day one.
+  items:
+    - title: Craft like it matters
+      description: Every seam, every clasp, and every fabric choice is treated as if our own loved ones will wear it.
+      icon: tabler:heart
+    - title: Fit before we sell
+      description: Every style is wear-tested and fitted on real bodies across the full size range before it goes on sale.
+      icon: tabler:settings
+    - title: Support that outlasts the purchase
+      description: Customers from years ago still reach out for care advice, and we still answer.
+      icon: tabler:headset
+steps2_milestones:
+  title: Milestones
+  subtitle: A short version of the BadQ story.
+  isReversed: true
+  items:
+    - title: Founded in a Qingdao workshop
+      description: Started by two designers with a sewing machine and a stubborn idea.
+      icon: tabler:building-factory
+    - title: First 1,000 pieces delivered
+      description: Reached in our seventh year, mostly through word of mouth and repeat customers.
+      icon: tabler:circle-check
+    - title: International export programme
+      description: Now shipping to 40+ countries with localised support partners on five continents.
+      icon: tabler:world
+features2_locations:
+  title: Our locations
+  tagline: Find us
+  columns: 3
+  items:
+    - title: Headquarters & workshop
+      description: Our 12,000 m² Qingdao facility — design studio, production lines, and QC under one roof.
+    - title: US warehouse
+      description: Stock held in Montclair, CA for fast delivery across North America.
+    - title: Global partner network
+      description: Authorized partners in Europe, the Middle East, Asia-Pacific, and the Americas.
+brand_hub_tagline: Brand
+brand_hub_title: Explore Our Brand
+brand_hub_subtitle: Dive deeper into our lingerie craftsmanship, global presence, and the principles that drive us.
+brand_hub_cards:
+  - title: Lingerie Expertise
+    desc: Years of fabric knowledge, precision manufacturing, and wear testing — from stretch lace to mulberry silk and structured pieces.
+    link: /technology/
+    link_label: Learn more →
+  - title: Global Presence
+    desc: Shipping to 50+ countries from our Qingdao facility with authorized partners across Europe, Asia-Pacific, and the Americas.
+    link: /brand-global-presence/
+    link_label: Learn more →
+  - title: Why BadQ
+    desc: A brand built on verified quality — certified fabrics (OEKO-TEX + ISO 9001), BSCI compliance, and exclusive country partnerships with limited co-branded collections.
+    link: /brand-why-badq/
+    link_label: Learn more →

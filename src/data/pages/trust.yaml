@@ -1,0 +1,177 @@
+meta:
+  title: Trust — Quality, Standards & Reputation | {SITE}
+  description: 'Why trust BadQ: OEKO-TEX certified fabrics, integrated factory, global references, and quality guarantee. A professional lingerie manufacturer.'
+  keywords:
+    - trusted lingerie manufacturer
+    - certified lingerie factory
+    - reliable lingerie supplier
+    - quality lingerie production
+hero:
+  tagline: Built to standards that matter
+  title: Trust BadQ
+  subtitle: |
+    Every piece we make is quality-inspected — tested for comfort,<br />
+    fit, and durability. No shortcuts. No exceptions.
+  taglineSection: Certified. Tested. Proven.
+  image: https://assets.badq.com/images/badq/hero/tech-meeting-small.webp
+  imageAlt: BadQ lingerie undergoing quality inspection
+stats:
+  title: BadQ by the numbers
+  stats:
+    - title: OEKO-TEX Certified
+      description: Fabrics tested and certified free of harmful substances
+    - title: ISO 9001
+      description: Quality management system since 2012
+    - title: BSCI & REACH
+      description: Ethical manufacturing and material compliance
+    - title: Quality Guarantee
+      description: On every BadQ product — no questions asked
+features3_certifications:
+  title: Certifications & Compliance
+  subtitle: Every product is independently tested and certified to international standards.
+  columns: 3
+  isBeforeContent: true
+  items:
+    - title: OEKO-TEX Standard 100
+      description: All BadQ lingerie is made with OEKO-TEX Standard 100 certified fabrics — tested for harmful substances and safe for direct skin contact.
+      icon: tabler:certificate
+    - title: ISO 9001
+      description: Our 12,000 m² Qingdao facility operates under an ISO 9001 quality management system. Every production batch is traceable, documented, and inspected.
+      icon: tabler:clipboard-check
+    - title: BSCI Social Compliance
+      description: We are BSCI-certified, ensuring ethical labor practices, safe working conditions, and environmental responsibility across our supply chain.
+      icon: tabler:users
+    - title: REACH Compliance
+      description: All materials — stretch lace, mesh, silk, elastics, and dyes — comply with EU REACH regulations. No restricted substances, no compromises.
+      icon: tabler:flask
+    - title: Material Testing Lab
+      description: In-house materials lab tests colorfastness, tensile strength, seam integrity, and pilling for every fabric batch before production.
+      icon: tabler:microscope
+    - title: Quality Guarantee
+      description: Every BadQ product is covered by our quality guarantee against manufacturing defects. We stand behind what we make.
+      icon: tabler:shield-check
+testimonials:
+  tagline: Customer Trust
+  title: What our customers say
+  subtitle: From first-time buyers to boutique partners — see why they trust BadQ.
+  items:
+    - content: We launched our private-label lingerie capsule with BadQ and the quality has been outstanding. The OEKO-TEX certification and test reports made our retail buyers comfortable from day one.
+      name: Marta L.
+      title: Boutique owner, United States
+    - content: As a first-time buyer, I was nervous about sizing and quality. The size guide was accurate, the fit was perfect, and the fabric feels beautiful against the skin.
+      name: James T.
+      title: Verified customer, Canada
+    - content: We have stocked BadQ pieces across three seasons. Their QC process is consistent across every batch — that reliability is why they are now our core lingerie supplier.
+      name: Amira K.
+      title: Retail buyer, United Arab Emirates
+steps2_manufacturing:
+  title: How we ensure quality
+  subtitle: From raw fabric inspection to final fit verification — every piece goes through a rigorous quality chain.
+  items:
+    - title: Fabric Inspection
+      description: Every roll of lace, mesh, and silk is tested for colorfastness, tensile strength, and defects before entering production.
+      icon: tabler:search
+    - title: In-Process QC
+      description: Cutting, stitching, and elastic application are inspected at each station during assembly. Seam allowances and finishing are checked against spec.
+      icon: tabler:eye
+    - title: Fit Testing
+      description: Every style is wear-tested on live models to verify fit, stretch recovery, and comfort across the full size range before production is approved.
+      icon: tabler:wind
+    - title: Final Inspection
+      description: Each piece is inspected for stitching, hardware, and finish before being approved for packaging. Batch samples go to our lab for destructive testing.
+      icon: tabler:clipboard-check
+factory_audit:
+  title: Factory Audit & Social Compliance
+  subtitle: Our 12,000 m² Qingdao facility is open to third-party audits. We maintain BSCI social compliance certification and welcome customer inspections.
+  stats:
+    - value: 12,000 m²
+      label: Production Facility
+    - value: 200+
+      label: Skilled Workers
+    - value: 15,000+
+      label: Annual Unit Capacity
+    - value: BSCI
+      label: Social Compliance
+  highlights:
+    - title: BSCI Certified
+      desc: amfori BSCI social compliance certification — ethical labour, safe conditions, environmental responsibility.
+      link: /certifications/
+    - title: Open for Inspection
+      desc: We welcome customer factory audits. Schedule a visit or virtual tour of our Qingdao production lines.
+      link: /factory/
+    - title: Full Traceability
+      desc: Every production batch is documented and traceable — from fabric lot numbers to final QC sign-off.
+warranty_section:
+  title: Quality Guarantee & After-Sales Support
+  subtitle: We stand behind every product with clear guarantee terms, fast claims processing, and genuine support.
+  items:
+    - title: Quality Guarantee
+      desc: All BadQ products are covered against manufacturing defects — seam failure, hardware defects, and fabric flaws under normal wear.
+    - title: Replacement Support
+      desc: Replacement straps, clasps, and care products are available for all styles. We keep patterns and materials on file for a minimum of 5 years after a style ends production.
+    - title: 48-Hour Claim Response
+      desc: Quality claims are acknowledged within 48 hours. Approved replacements ship within 10 business days.
+    - title: Care Guidance
+      desc: Every order includes fabric-specific care instructions so your lingerie stays beautiful wash after wash. Detailed guides are available for every material we use.
+    - title: OEM Customer Support
+      desc: Dedicated account managers for B2B partners. Quarterly business reviews, inventory planning, and co-branded marketing support.
+    - title: Certification Package
+      desc: Full compliance documentation provided with every shipment — OEKO-TEX certificates, test reports, and material safety documentation.
+      link: /contact/
+trust_resources:
+  title: Trust Resources
+  subtitle: Download our certification portfolio, QC reports, and compliance documentation.
+  items:
+    - title: Certification Portfolio
+      desc: OEKO-TEX, ISO 9001, BSCI, and REACH certificates in one package.
+    - title: QC Testing Standards Report
+      desc: Colorfastness, tensile strength, seam strength, and pilling test methodologies — complete documentation.
+    - title: Factory Profile & Audit Report
+      desc: 12,000 m² facility overview with production line photos and third-party audit summary.
+    - title: Quality Guarantee Document
+      desc: Full guarantee terms, claims process, and replacement support details.
+  cta_text: Request Trust Resources
+  cta_link: /contact/
+faqs_sup:
+  title: Lingerie FAQs
+  subtitle: Common questions about our sexy lingerie.
+  columns: 2
+  items:
+    - title: What sizes does BadQ offer?
+      description: Most BadQ pieces are available from XS to XXL, with exact size ranges listed on each product page. Our size chart converts between US, UK, and EU sizing so you can order with confidence.
+    - title: How do I choose the right size?
+      description: Measure your bust, waist, and hips, then match them to our size chart. If you are between sizes, we recommend sizing up — stretch lace and mesh adapt comfortably, while silk and satin have less give.
+    - title: Are BadQ fabrics certified?
+      description: Yes. All lingerie is made with OEKO-TEX Standard 100 certified fabrics — tested for harmful substances and safe for direct skin contact.
+    - title: What is the quality guarantee?
+      description: Every BadQ product is covered against manufacturing defects — seam failure, hardware defects, and fabric flaws under normal wear.
+    - title: How should I wash my lingerie?
+      description: Hand wash cold with mild detergent and lay flat to dry. Avoid bleach, ironing, and tumble drying — exact care instructions are included with every order.
+    - title: Can I order BadQ lingerie as a gift?
+      description: Absolutely. Our pieces arrive in elegant packaging ready for gifting, and we offer gift messaging at checkout.
+faqs:
+  title: Fabric & Care FAQs
+  subtitle: Common questions about our fabrics, care, and styling.
+  columns: 2
+  items:
+    - title: What fabrics does BadQ use?
+      description: We use premium stretch lace, power mesh, mulberry silk, satin, and soft tulle — all OEKO-TEX certified and selected for comfort against the skin.
+    - title: How long will my lingerie last?
+      description: With proper care, quality lingerie lasts for years. Hand washing, air drying, and storing pieces flat or on hangers significantly extend the life of delicate lace and silk.
+    - title: Will the lace stretch out over time?
+      description: Our lace and mesh fabrics are tested for stretch recovery, so they keep their shape wash after wash. Avoiding high heat and rough handling keeps elasticity at its best.
+    - title: Is silk difficult to care for?
+      description: Not as much as you might think. Hand wash cold with mild detergent or dry clean, keep away from direct sunlight, and your silk pieces will stay lustrous for years.
+    - title: How do I store my lingerie?
+      description: Store pieces flat in a drawer or on hangers, away from direct sunlight. Keep hooks and clasps fastened to prevent snagging, and avoid storing silk in plastic.
+    - title: What if the fit is not right?
+      description: If the fit is not perfect, our support team will help you exchange for the right size. Check the size chart first — it is accurate for every style we make.
+cta:
+  title: Want to see the certifications yourself?
+  subtitle: Request our certification portfolio, factory audit reports, or material compliance documentation. No NDA required.
+  actions:
+    - variant: primary
+      text: Request certification docs
+      href: /contact/
+    - text: Visit our factory page
+      href: /factory/

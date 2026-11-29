@@ -1,0 +1,47 @@
+{
+  "facility": {
+    "location": "Qingdao, China",
+    "size": "12,000 m²",
+    "employees": "200+",
+    "annual_capacity": "15,000+ units"
+  },
+  "capabilities": {
+    "design": ["Product requirement analysis", "3D modeling", "Prototype development"],
+    "materials": ["Stretch lace & mesh", "Mulberry silk", "Satin", "Microfiber & tulle"],
+    "processes": [
+      "Precision pattern cutting",
+      "Lace appliqué & embroidery",
+      "Serging & coverstitching",
+      "Elastic & underwire integration",
+      "Satin bias binding",
+      "Steam finishing",
+      "Fit & wash testing"
+    ],
+    "equipment": [
+      "Computerized cutting machines",
+      "Industrial overlock & coverstitch machines",
+      "Embroidery & appliqué stations",
+      "Steam finishing stations",
+      "Fabric inspection machines",
+      "Seam strength testers"
+    ]
+  },
+  "quality_control": [
+    "Incoming fabric inspection",
+    "In-process quality checks",
+    "Seam strength testing",
+    "Stretch & recovery testing for all sheer pieces",
+    "Final product inspection",
+    "Fit validation on live models"
+  ],
+  "oem_process": [
+    "Product requirement analysis",
+    "Design confirmation",
+    "Prototype production",
+    "Testing & validation",
+    "Mass production",
+    "Quality inspection",
+    "Global shipping"
+  ],
+  "customization_options": ["Fabric & lace colors", "Trim & hardware options", "Branding & logos", "Packaging"]
+}

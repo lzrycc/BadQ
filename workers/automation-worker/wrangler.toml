@@ -1,0 +1,15 @@
+name = "badq-automation"
+main = "src/index.ts"
+compatibility_date = "2026-07-08"
+compatibility_flags = ["nodejs_compat"]
+
+routes = [
+  { pattern = "badq.com/api/automation/*", zone_name = "badq.com" },
+]
+
+[triggers]
+crons = ["0 2 * * *"]
+
+[[r2_buckets]]
+binding = "DATA_BUCKET"
+bucket_name = "badq-data"

@@ -1,0 +1,86 @@
+meta:
+  title: Community — Customers, Boutiques & Stories | {SITE}
+  description: 'The BadQ community: boutique owners, stylists, and customers worldwide sharing their favorite lingerie pieces, styling ideas, and stories.'
+  keywords:
+    - lingerie community
+    - lingerie customers
+    - lingerie styling ideas
+    - lingerie stories
+hero:
+  tagline: Community
+  title: The BadQ Community
+  subtitle: |
+    Real people, real confidence, real stories. From first-time buyers to<br />
+    boutique owners and stylists — discover how our community wears BadQ.
+  image: https://assets.badq.com/images/badq/team/badq-garter-girls-team.webp
+  imageAlt: The BadQ community wearing favorite lingerie pieces
+stats:
+  title: Community by the numbers
+  stats:
+    - title: 40+
+      description: Countries with BadQ customers
+    - title: 12+
+      description: Years of craftsmanship
+    - title: 10,000+
+      description: Happy customers worldwide
+    - title: 98%
+      description: Would recommend BadQ
+stories:
+  tagline: Customer Stories
+  title: Real stories from real people
+  subtitle: Hear from customers, boutique buyers, and stylists who wear and recommend BadQ.
+  items:
+    - name: Sarah & Mike
+      title: Jungle Mandala customers, Canada
+      content: I bought the Jungle Mandala Exotic Lace Set for our anniversary and it instantly became my favorite piece. The lace detail is stunning in person, the fit is flattering, and the quality feels far above the price.
+      image: https://assets.badq.com/images/badq/products/lingerie-series/jungle-mandala-exotic-lace-set-1-1200w.webp
+      location: Toronto, Canada
+    - name: Carlos R.
+      title: Cheetah Surge wearer, Spain
+      content: The Cheetah Surge Animal Print Set is my go-to when I want something bold. The animal print is vibrant without being loud, and the stretch lace moves with you. It has held up perfectly after months of wear and washing.
+      image: https://assets.badq.com/images/badq/products/lingerie-series/cheetah-surge-animal-print-set-1-1200w.webp
+      location: Barcelona, Spain
+    - name: Lina & family
+      title: Flowing Lotus customers, Sweden
+      content: The Flowing Lotus Lace Bodysuit is elegant enough to style under a blazer yet beautiful on its own. The lace is soft, nothing scratches, and the cut is incredibly flattering. It has become a weekend staple in my wardrobe.
+      image: https://assets.badq.com/images/badq/products/lingerie-series/flowing-lotus-lace-bodysuit-1-1200w.webp
+      location: Stockholm, Sweden
+    - name: Amira K.
+      title: Dark Turquoise Silk Nightdress owner, UAE
+      content: The Dark Turquoise Silk Nightdress feels like pure luxury. The silk drapes beautifully and the color is even richer in person. After months of regular wear it still looks and feels like new — the quality is exceptional.
+      image: https://assets.badq.com/images/badq/products/lingerie-series/dark-turquoise-silk-nightdress-1-1200w.webp
+      location: Dubai, UAE
+    - name: Emma T.
+      title: Soft Breeze first-time buyer, Australia
+      content: I had never bought lingerie online before and was nervous about sizing. The size guide made it easy, and the Soft Breeze Sheer Babydoll fit perfectly on the first try. Now it is my favorite piece — I will definitely be back.
+      image: https://assets.badq.com/images/badq/products/lingerie-series/tropical-breeze-sheer-babydoll-1-1200w.webp
+      location: Gold Coast, Australia
+adventures_cta:
+  tagline: Share Your Story
+  title: Your story could be here
+  subtitle: 'Tag @badq_lingerie on Instagram or use #MyBadQStory for a chance to be featured.'
+  instagram: Follow on Instagram
+  youtube: Subscribe on YouTube
+  facebook: Join on Facebook
+locations:
+  tagline: Global Community
+  title: Where BadQ ships
+  subtitle: 'Tag @badq_lingerie on Instagram or use #MyBadQStory for a chance to be featured.'
+  regions:
+    - title: Europe
+      description: Paris · Milan · London · Berlin · Stockholm · Madrid
+    - title: Asia Pacific
+      description: Tokyo · Sydney · Singapore · Seoul · Bangkok · Auckland
+    - title: Americas
+      description: New York · Los Angeles · Toronto · São Paulo · Mexico City
+    - title: Middle East & Africa
+      description: Dubai · Riyadh · Doha · Cairo · Cape Town · Lagos
+cta:
+  title: Ready to join the community?
+  subtitle: Every BadQ piece is quality-inspected, backed by our guarantee, and designed to make you feel confident. Find yours today.
+  actions:
+    - variant: primary
+      text: Explore products
+      href: /products/
+    - text: Share your story
+      href: /contact/

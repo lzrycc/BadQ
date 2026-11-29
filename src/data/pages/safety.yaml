@@ -1,0 +1,28 @@
+meta:
+  title: Fabric Safety — Standards & Certifications | {SITE}
+  description: 'BadQ fabric safety: OEKO-TEX certified lingerie, rigorous fabric testing, and skin-safe materials in every piece.'
+  keywords:
+    - lingerie fabric safety
+    - oeko-tex lingerie
+    - skin-safe lingerie
+    - lingerie compliance
+hero:
+  tagline: Fabric Safety
+  title: Fabric Safety & Certification
+  subtitle: Every BadQ piece uses tested, skin-safe fabrics and meets international material safety standards.
+certifications:
+  - title: OEKO-TEX Standard 100
+    description: All BadQ fabrics are OEKO-TEX Standard 100 certified — tested for harmful substances and safe for direct, prolonged skin contact.
+  - title: REACH Compliance
+    description: All materials — fabrics, dyes, elastics, and hardware — comply with EU REACH chemical safety regulations.
+  - title: Skin Comfort Testing
+    description: Every style is wear-tested for softness, breathability, and comfort before release. No scratchy lace, no rough seams.
+related:
+  title: Related
+  links:
+    - text: Care Tips Guide
+      url: /academy/
+    - text: Technology
+      url: /technology
+    - text: All Products
+      url: /products

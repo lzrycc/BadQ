@@ -1,0 +1,42 @@
+origin:
+  tagline: 'Our Origin'
+  heading: "Born from a bold idea,<br />\n<span class=\"text-sky-600\">built for every woman</span>"
+  paragraphs:
+    - 'BadQ started in a small design studio with one sewing machine and a stubborn belief: a woman\u2019s lingerie should be crafted like it matters — because it does.'
+    - 'Our founders, two designers, saw an industry where corners were cut, fabrics were downgraded, and fit was treated as an afterthought. They built the first BadQ collection not for profit, but to prove that beautiful lingerie could also be genuinely comfortable and made to last.'
+    - 'That first collection is still worn today. That principle never changed.'
+    - 'We are not the biggest brand. We do not make the cheapest lingerie. But every piece that leaves our atelier passes through the same hands that started the company — and meets the same standard that first collection set.'
+  image: https://assets.badq.com/images/badq/hero/tech-meeting-small.webp
+  image_alt: 'BadQ design studio'
+
+philosophy:
+  tagline: 'Our Philosophy'
+  heading: 'Rooted in her confidence'
+  description: 'She is not our customer. She is our muse. Every design decision starts with understanding how she lives, how she moves, and how she wants to feel when she wears BadQ.'
+  cards:
+    - emoji: "\U0001F30A"
+      title: 'Respect the Moment'
+      description: 'Confidence is intimate. Our pieces are crafted for her most important moments, not just the everyday. If a set can carry her through an anniversary night, it will carry her through any evening — and that is intentional.'
+    - emoji: "\U0001F527"
+      title: 'Built to Last, Not to Replace'
+      description: 'The most sustainable garment is the one that does not need replacing. Premium laces and reinforced seam construction are chosen for longevity. We still offer care guidance for pieces bought a decade ago.'
+    - emoji: "\U0001F3C6"
+      title: 'Accessible by Design'
+      description: 'Beautiful lingerie should not be a luxury. We craft pieces that deliver premium quality at a price that makes sense for every woman — not just special occasions.'
+
+design:
+  tagline: 'Design Philosophy'
+  heading: "Designed for the edge<br />\n<span class=\"text-sky-600\">of emotion</span>"
+  paragraphs:
+    - 'Every BadQ piece starts with one question: <em>how does she want to feel?</em> We design from the moment outward — the anniversary, the honeymoon, the night that matters.'
+    - 'Our laces are sourced from specialist mills — not because every piece needs couture-grade fabric, but because a premium lace keeps its shape and feel wash after wash. Our elastics are specified for all-day comfort — not because every piece is worn all day, but because comfort is the #1 reason women stop wearing a piece.'
+    - 'We do not design to a price point. We design to a feeling — then craft well beyond it.'
+  image: https://assets.badq.com/images/badq/hero/hero-4.webp
+  image_alt: 'BadQ design and craftsmanship'
+  stats:
+    - value: '100+'
+      label: 'fit tests<br />per style'
+    - value: '1,500+'
+      label: 'hours of<br />wear testing'
+    - value: '10yr'
+      label: 'garment<br />lifespan'

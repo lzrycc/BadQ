@@ -1,0 +1,177 @@
+﻿---
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Factory', href: '/factory' }, { name: 'Equipment' }];
+
+const metadata = {
+  title: `Factory Equipment — Cutting, Sewing & Finishing | ${SITE.name}`,
+  description: `Industrial-grade ${SITE.name} manufacturing equipment: fabric cutting, industrial sewing, embroidery, digital printing, assembly, and testing for lingerie sets.`,
+};
+
+const categories = [
+  {
+    title: 'Cutting & Material Preparation',
+    items: [
+      {
+        name: 'Automatic stretch lace Cutting Machine',
+        spec: 'CNC-controlled, 6.5 m × 2.5 m, 0.1 mm accuracy',
+        desc: 'Computer-controlled automatic cutting machine for stretch lace, mesh, and silk fabrics. Nesting software optimises material utilisation to below 5% waste.',
+      },
+      {
+        name: 'Fabric Spreader',
+        spec: '3 m max width, tension-controlled feed',
+        desc: 'Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.',
+      },
+    ],
+  },
+  {
+    title: 'Seam Construction & Bonding',
+    items: [
+      {
+        name: 'Ultrasonic Seam Bonding Machine',
+        spec: 'Variable intensity, 0.5–5 m/min feed',
+        desc: 'Ultrasonic bonding machine for finishing stretch lace and mesh edges. Used for tacking, sealing, and producing smooth, chafe-free bonded seams.',
+      },
+      {
+        name: 'Coverstitch Machine',
+        spec: 'High-speed, differential feed',
+        desc: 'Coverstitch machine for elastic edges, flatlock seams, and stretch binding on lace and mesh panels.',
+      },
+      {
+        name: 'Overlock Sewing Station',
+        spec: 'Programmable, 5-thread overlock',
+        desc: 'Programmable overlock sewing for curved seams, complex geometries, and precision lace patchwork.',
+      },
+    ],
+  },
+
+  {
+    title: 'Lingerie Set Manufacturing',
+    items: [
+      {
+        name: 'Lace Appliqué & Embroidery Station',
+        spec: 'Multi-head embroidery, appliqué, and layered lace assembly',
+        desc: 'Precision application of layered lace and appliqués to mesh and satin bases. Each layer is aligned and secured for consistent quality and strength.',
+      },
+      {
+        name: 'CNC Router (5-axis)',
+        spec: '3 m × 2 m × 1 m envelope, water-cooled spindle',
+        desc: 'Machining of pattern templates and custom lingerie set components.',
+      },
+    ],
+  },
+
+  {
+    title: 'lingerie Printing & Decoration',
+    items: [
+      {
+        name: 'Digital Printer',
+        spec: 'High-resolution inkjet, up to 2 m print width',
+        desc: 'Direct-to-fabric digital printing for full-colour placement prints. Prints custom patterns, gradients, and photo-quality images with durable water-based inks.',
+      },
+      {
+        name: 'Screen Printing Machine',
+        spec: 'Manual and semi-automatic, multi-colour registration',
+        desc: 'Screen printing for lingerie set logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.',
+      },
+    ],
+  },
+
+  {
+    title: 'Assembly & Finishing',
+    items: [
+      {
+        name: 'Lingerie Assembly Station',
+        spec: 'Modular adjustable, multi-station layout',
+        desc: 'Assembly of straps, hooks and eyes, sliders, rings, and lace panels onto lingerie sets.',
+      },
+      {
+        name: 'Hook & Eye Installation Press',
+        spec: 'Pneumatic, adjustable pressure',
+        desc: 'Precision installation of hook-and-eye closures and other lingerie fasteners.',
+      },
+      {
+        name: 'Steam Finishing Station',
+        spec: '3 m × 1.5 m, temperature-controlled',
+        desc: 'Steam pressing and finishing of completed garments with consistent, wrinkle-free, boutique-ready presentation.',
+      },
+    ],
+  },
+
+  {
+    title: 'Testing & Quality Control',
+    items: [
+      {
+        name: 'Universal Tensile Tester',
+        spec: '50 kN, ISO 13934-2',
+        desc: 'Breaking force, elongation at break, and seam slippage testing for fabric batches.',
+      },
+      {
+        name: 'Stretch & Recovery Test Rig',
+        spec: 'Programmable, cyclic stretch-hold',
+        desc: 'Automated stretch-recovery test for elastic fabrics and bands before assembly.',
+      },
+      {
+        name: 'Seam Strength Tester',
+        spec: 'Motorised 180° test at 100 mm/min',
+        desc: 'Bonded and sewn-seam strength testing per ISO 13935-2.',
+      },
+      {
+        name: 'Xenon-Arc Weathering Chamber',
+        spec: '2000 h exposure',
+        desc: 'Colourfastness and light-aging testing for colour change and strength retention.',
+      },
+    ],
+  },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-6 sm:px-6 py-16 sm:py-20 mx-auto max-w-5xl">
+    <a href="/factory" class="text-sm text-gray-500 hover:underline">&larr; Back to Factory</a>
+    <div class="mt-4 max-w-3xl">
+      <p class="text-sm font-semibold text-primary uppercase tracking-wider">Equipment</p>
+      <h1 class="mt-2 text-3xl md:text-4xl font-bold">Manufacturing Equipment & Machinery</h1>
+      <p class="mt-3 text-lg text-muted">Industrial-grade equipment across cutting, sewing, printing, and assembly</p>
+    </div>
+  </section>
+
+  <section class="px-6 sm:px-6 pb-20 mx-auto max-w-5xl space-y-16">
+    {
+      categories.map((cat) => (
+        <div>
+          <h2 class="text-2xl font-bold mb-6">{cat.title}</h2>
+          <div class="grid gap-4">
+            {cat.items.map((eq) => (
+              <div class="p-5 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950">
+                <div class="flex items-start justify-between gap-4">
+                  <div class="flex-1">
+                    <h3 class="font-bold">{eq.name}</h3>
+                    <p class="text-sm text-primary font-medium mt-0.5">{eq.spec}</p>
+                    <p class="text-sm text-muted mt-2">{eq.desc}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      ))
+    }
+  </section>
+
+  <section class="px-6 sm:px-6 pb-20 mx-auto max-w-4xl text-center">
+    <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-900 p-8">
+      <h2 class="text-xl font-bold">Interested in a factory tour?</h2>
+      <p class="mt-2 text-sm text-muted">
+        We welcome visitors to our Qingdao facility. See our equipment and processes in person.
+      </p>
+      <a
+        href="/contact"
+        class="mt-4 inline-block px-6 py-3 bg-primary text-white font-semibold rounded-md hover:bg-primary/90"
+      >
+        Schedule a visit →
+      </a>
+    </div>
+  </section>
+</Layout>

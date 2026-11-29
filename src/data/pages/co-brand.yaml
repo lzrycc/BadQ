@@ -1,0 +1,114 @@
+meta:
+  title: Co-Brand With BadQ — Limited Co-Branded lingerie Collections | {SITE}
+  description: BadQ creates limited co-branded lingerie collections with qualified boutiques, brands, events, communities, and country partners. Co-branded products remain BadQ products — designed, crafted, and backed by the BadQ brand.
+  keywords:
+    - co-brand lingerie
+    - lingerie co-branded collection
+    - lingerie partnership
+    - lingerie for boutiques and events
+    - lingerie brand collaboration
+    - BadQ co-branding
+hero:
+  tagline: Co-Brand With BadQ
+  title: Create a<br />Co-Branded Collection
+  subtitle: BadQ is a global sheer intimate apparel brand building exclusive country partnerships and limited co-branded collections with qualified intimate apparel businesses. Co-branded products remain BadQ products — designed, engineered, quality-checked, and backed by the BadQ brand.
+  actions:
+    - text: Start a Co-Brand Project
+      href: /contact/?subject=Co-Brand Project
+      variant: primary
+    - text: Explore the Country Partnership
+      href: /distributor-program/
+      variant: secondary
+stats:
+  - value: '1'
+    label: Country call / market for each distributor
+  - value: 50+
+    label: Countries served with partners
+  - value: 12–15
+    label: styles in a typical co-brand collection
+  - value: 100%
+    label: Quality-inspected piece by piece before shipping
+features:
+  title: What Co-Branding Means at BadQ
+  subtitle: Co-branding is our design-partnership program — built around the BadQ brand, territory protection, and limited collections, not unbranded production.
+  columns: 3
+  items:
+    - title: BadQ Products Stay BadQ Products
+      description: A co-branded collection is a limited edition of BadQ lingerie sets with your identity woven in. It is never unbranded, never a third-party brand, and never an open private-label program.
+      icon: tabler:trademark
+    - title: Designed With You
+      description: Your colors, naming, and story shape the collection. Our design and engineering team handles decks, graphics, packaging, and documentation from brief to delivery.
+      icon: tabler:pencil
+    - title: For Boutiques, Events & Communities
+      description: Capsule collections for boutiques and bridal stores, event editions for launches and community series — all carrying the BadQ quality and guarantee.
+      icon: tabler:users
+    - title: Protects Country Partners
+      description: Co-branding runs alongside our one-country-one-distributor model. National partners keep their territory; co-brand collections do not open the door to parallel brands in their market.
+      icon: tabler:shield-check
+    - title: Engineering & Quality Standards
+      description: Every collection ships from our certified supply chain with CE and ISO 9001 documentation, pressure-testing, and the same QC checkpoints as our core range.
+      icon: tabler:certificate
+    - title: Becomes a Brand Asset
+      description: A limited co-branded collection builds your own story — sell-through margin, media content, and a reason for customers to come back season after season.
+      icon: tabler:star
+table:
+  title: Co-Brand Collection Tiers
+  subtitle: Typical co-brand collection terms. Prices in USD, FOB Qingdao. Custom designs add 15–20 working days for development; new patterns are quoted per project.
+  caption: All co-branded products remain BadQ products and carry the BadQ brand identity. Project scope, exclusivity window, and final terms are agreed in the Co-Brand Project Agreement.
+  head:
+    - Co-Brand Tier
+    - Minimum Order (units)
+    - Lead Time
+    - Payment
+  rows:
+    - - Pilot Collection
+      - 30–50
+      - 12–16 weeks
+      - 30% deposit / 70% before shipment
+    - - Standard Co-Branded Collection
+      - 50–100
+      - 12–16 weeks
+      - 30% deposit / 70% before shipment
+    - - Large / Multi-Region Collection
+      - 100+
+      - 10–14 weeks
+      - 30% deposit / 70% before shipment
+    - - New Pattern or Deep Localization
+      - 200+
+      - 12–16 weeks + 15–20 days tooling
+      - 30% deposit / 70% before shipment
+faqs:
+  title: Co-Brand — FAQ
+  subtitle: How BadQ co-branding works, and how it differs from OEM and private label.
+  items:
+    - title: Is co-branding the same as OEM or private label?
+      description: No. BadQ no longer runs an open OEM/private-label program. Co-branded products remain BadQ products — designed, engineered, quality-checked, and backed by the BadQ brand. Your identity appears as a co-brand, not as an unbranded third-party product.
+    - title: Who can start a co-brand project?
+      description: 'Qualified businesses: existing country partners, boutiques and bridal stores, event organizers, and communities. Send us a project brief and we confirm applicability before design work begins.'
+    - title: Will co-branding conflict with my country distributor?
+      description: No. The one-country-one-distributor model takes priority. Co-brand collections are coordinated with the local country partner where one exists, so no parallel or competing brand appears inside a protected territory.
+    - title: What is the minimum order for a co-brand collection?
+      description: Pilot collections start at 30–50 units. Standard collections are 50–100 units; large or multi-region editions are 100+ units. Custom development timelines are agreed per project.
+    - title: What amounts to BadQ quality versus partner input?
+      description: BadQ owns product design, fabrics, construction, QC, and guarantee. Partners contribute collection concept, naming, colors, graphics input, and go-to-market. This keeps one quality standard across every collection.
+    - title: How do I apply?
+      description: Complete the co-brand inquiry form with your business, market, and collection idea. We review fit, then respond within 3 business days with a proposal and the Co-Brand Project Agreement.
+cta:
+  title: Build a limited collection worth remembering.
+  subtitle: Start a co-brand project with BadQ and turn your boutique, brand, or community into a label customers love — backed by BadQ craftsmanship and guarantee.
+  actions:
+    - text: Start a Co-Brand Project
+      href: /contact/?subject=Co-Brand Project
+      variant: primary
+    - text: Explore Country Partnership
+      href: /distributor-program/
+      variant: secondary
+geo:
+  tagline: Who We Co-Brand With
+  sentence: BadQ co-brands with established businesses — country partners, boutiques and bridal stores, event organizers, and styling communities — that want a distinctive, limited collection built on a reliable global brand.
+  audiences:
+    - Country Distributors
+    - Boutiques & Bridal Stores
+    - Beauty & Fashion Brands
+    - Event Organizers
+    - Styling Communities

@@ -1,0 +1,44 @@
+{
+  "en": {
+    "hero": {
+      "title": "About BadQ",
+      "subtitle": "Engineering sheer nightwear for real-world conditions"
+    }
+  },
+  "nl": {
+    "hero": {
+      "title": "Over BadQ",
+      "subtitle": "Engineering sheer nightwear for real-world conditions"
+    }
+  },
+  "sv": {
+    "hero": {
+      "title": "Om BadQ",
+      "subtitle": "Engineering sheer nightwear for real-world conditions"
+    }
+  },
+  "no": {
+    "hero": {
+      "title": "Om BadQ",
+      "subtitle": "Engineering sheer nightwear for real-world conditions"
+    }
+  },
+  "el": {
+    "hero": {
+      "title": "Σχετικά με την BadQ",
+      "subtitle": "Engineering sheer nightwear for real-world conditions"
+    }
+  },
+  "tr": {
+    "hero": {
+      "title": "BadQ Hakkında",
+      "subtitle": "Engineering sheer nightwear for real-world conditions"
+    }
+  },
+  "fi": {
+    "hero": {
+      "title": "Tietoa BadQista",
+      "subtitle": "Engineering sheer nightwear for real-world conditions"
+    }
+  }
+}

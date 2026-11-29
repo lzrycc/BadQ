@@ -1,0 +1,8 @@
+lingerie:
+  name: Lingerie Sets
+  image: https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp
+  gradient: from-sky-400 to-blue-500
+ACCESSORY:
+  name: Accessories
+  image: https://assets.badq.com/images/badq/categories/badq-accessories-category.webp
+  gradient: from-violet-400 to-purple-500

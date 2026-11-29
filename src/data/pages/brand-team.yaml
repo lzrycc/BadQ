@@ -1,0 +1,85 @@
+meta:
+  title: Our Team — Designers & Craftspeople | {SITE}
+  description: Founded in 2012 in Qingdao, BadQ was built by designers, pattern makers, and lingerie craftspeople who believe in making beautiful quality lingerie accessible worldwide.
+  keywords:
+    - badq team
+    - lingerie designers
+    - sexy lingerie manufacturer
+    - lingerie factory team
+hero:
+  tagline: Our Team
+  title: The People Behind BadQ<br />— Crafting Confidence
+  subtitle: Founded in 2012 in Qingdao, China, BadQ was built by designers, pattern makers, and lingerie craftspeople who believed in making beautiful, quality lingerie accessible worldwide.
+  image:
+    src: /images/team-all.webp
+    alt: BadQ full team photo — design, production, and leadership
+founding:
+  tagline: Our Founding
+  title: From a Qingdao Workshop<br />to a 12,000 m² Facility
+  subtitle: BadQ was founded by a team of designers with decades of combined experience in lingerie design, lace and silk craftsmanship, and global fashion manufacturing.
+  items:
+    - title: 'Founded: 2012'
+      description: Established in Qingdao, China — a major textile and garment manufacturing hub.
+      icon: tabler:calendar
+    - title: 200+ Employees
+      description: Including 50+ R&D engineers, quality control specialists, and production technicians.
+      icon: tabler:users
+    - title: 12,000 m² Facility
+      description: Dedicated manufacturing plant with 6 production lines for sexy lingerie sets.
+      icon: tabler:building-factory
+    - title: 50+ Countries Served
+      description: Exporting to Europe, Americas, Middle East, Asia-Pacific, and Africa.
+      icon: tabler:globe
+leadership:
+  tagline: Leadership
+  title: Management & Engineering Leadership
+  subtitle: Our leadership team brings together deep expertise in lingerie design, international trade, and quality management.
+  columns: 3
+  items:
+    - title: Founder & CEO
+      name: Toby Liu
+      description: 15+ years in lingerie manufacturing. Previously led design at a major Chinese intimate apparel manufacturer. Holds multiple design awards in lingerie.
+      icon: tabler:crown
+      image: https://assets.badq.com/images/badq/team/badq-toby-liu-team.webp
+    - title: Chief Engineer
+      name: Zhang Wei
+      description: 20+ years in lace fabrication and garment construction. Former technical director at a European lingerie brand.
+      icon: tabler:engine
+      image: data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E
+    - title: Head of R&D
+      name: Chen Ming
+      description: PhD in Materials Science. Specializes in fabric performance and dyeing processes. 10+ years in textile innovation.
+      icon: tabler:flask
+      image: data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E
+    - title: Production Director
+      name: Liu Qiang
+      description: 18+ years in lean manufacturing and production line optimization. Six Sigma Black Belt. Implemented ISO 9001 quality systems.
+      icon: tabler:settings
+      image: data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E
+    - title: Quality Manager
+      name: Wang Fang
+      description: 12+ years in garment quality control. Certified ISO auditor. Oversees quality inspection for every production batch.
+      icon: tabler:shield-check
+      image: data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"%3E%3Ccircle cx="64" cy="64" r="64" fill="%23e5e7eb"/%3E%3Ccircle cx="64" cy="48" r="18" fill="%239ca3af"/%3E%3Cellipse cx="64" cy="100" rx="32" ry="20" fill="%239ca3af"/%3E%3C/svg%3E
+    - title: Sales & Operations Director
+      name: Helen Lee
+      description: 15+ years in international B2B trade. Managed co-brand and distribution partnerships across 30+ countries. Fluent in 4 languages.
+      icon: tabler:briefcase
+      image: https://assets.badq.com/images/badq/team/badq-helen-contact-sales.webp
+philosophy:
+  tagline: Design Philosophy
+  title: Fit-Led Design<br />— Every Detail Matters
+  subtitle: Our design philosophy centers on three principles that guide every piece we make.
+  list:
+    - 'Fit First: Every BadQ piece is wear-tested on real bodies across the full size range — from everyday comfort to special-occasion confidence. We perfect the fit where it matters most.'
+    - 'Craftsmanship Precision: Our facilities use precision cutting, professional stitching, and systematic quality inspection. Every seam, every clasp, every finish meets documented specifications.'
+    - 'Continuous Innovation: Our design team evaluates new fabrics, construction methods, and fit improvements continuously. We do not wait for problems — we anticipate them.'
+cta:
+  title: Want to discuss a project with our team?
+  subtitle: Our team is ready to advise on product selection, customization, and co-branded collections.
+  actions:
+    - variant: primary
+      text: Contact our team
+      href: /contact/
+    - text: View our products
+      href: /products/

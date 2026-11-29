@@ -1,0 +1,6 @@
+Contact: mailto:security@badq.com
+Expires: 2026-12-31T23:59:59.000Z
+Preferred-Languages: en, zh
+Canonical: https://badq.com/.well-known/security.txt
+Policy: https://badq.com/security
+Hiring: https://badq.com/contact

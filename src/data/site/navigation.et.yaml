@@ -1,0 +1,89 @@
+header:
+  topBar: []
+  links:
+    - text: Tooted
+      links:
+        - text: lingerie lauad
+          href: /lingerie/
+        - text: Tarvikud
+          href: /accessory/
+    - text: Avastage BadQ
+      links:
+        - text: Miks BadQ
+          href: /badq-story/
+        - text: Tehnoloogiad ja materjalid
+          href: /technology/
+        - text: Kvaliteet ja ohutus
+          href: /quality/
+        - text: BadQist
+          href: /about/
+    - text: Tugi
+      links:
+        - text: Garantii ja kaebused
+          href: /warranty/
+        - text: KKK
+          href: /faq/
+        - text: Allalaadimised ja juhendid
+          href: /resources/download-catalog/
+        - text: Võtke toega ühendust
+          href: /contact/
+  actions:
+    - text: Kust osta
+      href: /where-to-buy/
+      variant: primary
+footer:
+  links:
+    - title: Tooted
+      links:
+        - text: lingerie lauad
+          href: /lingerie/
+        - text: Tarvikud
+          href: /accessory/
+    - title: Avastage BadQ
+      links:
+        - text: Miks BadQ
+          href: /badq-story/
+        - text: Tehnoloogiad ja materjalid
+          href: /technology/
+        - text: Kvaliteet ja ohutus
+          href: /quality/
+        - text: BadQist
+          href: /about/
+    - title: Tugi
+      links:
+        - text: Kust osta
+          href: /where-to-buy/
+        - text: Garantii ja kaebused
+          href: /warranty/
+        - text: KKK
+          href: /faq/
+        - text: Allalaadimised ja juhendid
+          href: /resources/download-catalog/
+        - text: Võtke toega ühendust
+          href: /contact/
+    - title: Äripartneritele
+      links:
+        - text: Ühine bränd BadQiga
+          href: /co-brand/
+        - text: Brändidele ja butiikidele
+          href: /custom/
+        - text: Jaekaubanduspartneritele
+          href: /distributor-program/
+  secondaryLinks:
+    - text: Tingimused
+      href: /terms/
+    - text: Privaatsuspoliitika
+      href: /privacy/
+    - text: Meditsiinilise vastutuse piirang
+      href: /disclaimer/
+  socialLinks:
+    - text: YouTube
+      href: https://www.youtube.com/@badq
+    - text: X
+      href: https://x.com/badq
+    - text: Instagram
+      href: https://www.instagram.com/badq_lingerie/
+    - text: Facebook
+      href: https://www.facebook.com/profile.php?id=61572404318679
+    - text: RSS
+      href: /rss.xml

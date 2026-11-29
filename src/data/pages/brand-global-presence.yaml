@@ -1,0 +1,86 @@
+meta:
+  title: Global Presence — lingerie Manufacturer Serving 50+ Countries | {SITE}
+  description: badq exports sexy lingerie sets to 50+ countries across every continent. Professional manufacturer and supplier for brands, distributors, and fleets.
+  keywords:
+    - global lingerie manufacturer
+    - lingerie set exporter
+    - lingerie factory china
+    - professional lingerie supplier
+hero:
+  tagline: Global Presence
+  title: Serving 50+ Countries<br />Across Every Continent
+  subtitle: From European boutiques to Australian retailers to Middle East distributors — BadQ lingerie is worn worldwide.
+  image:
+    src: https://assets.badq.com/images/badq/factory/badq-factory-building.webp
+    alt: BadQ global lingerie manufacturing and distribution
+stats:
+  title: Global Reach
+  stats:
+    - title: Countries
+      amount: 50+
+    - title: Export Markets
+      amount: Europe, Americas, Asia, Middle East, Oceania
+    - title: Production
+      amount: Qingdao, China
+    - title: US Warehouse
+      amount: Montclair, CA
+features3_markets:
+  tagline: Key Markets
+  title: Regional Expertise<br />for Local Requirements
+  subtitle: We understand that different markets have different regulatory requirements, preferences, and use cases.
+  isBeforeContent: false
+  columns: 4
+  items:
+    - title: Europe & UK
+      description: OEKO-TEX certified fabrics. Strong demand for lingerie across EU markets. UK distributors appreciate our quick turnaround.
+      icon: tabler:map-pin
+    - title: North America
+      description: US warehouse in Montclair, CA for fast West Coast delivery. Growing demand for lingerie and private-label collections.
+      icon: tabler:map-pin
+    - title: Australia & Oceania
+      description: Strong market for lingerie and sleepwear. Australian distributors value our quality construction and consistent sizing. Quick shipping from our Asia facility.
+      icon: tabler:map-pin
+    - title: Middle East
+      description: Growing demand for sensual lingerie. Our elegant pieces and gift-ready packaging are popular with boutiques and retailers. Custom configurations for local preferences.
+      icon: tabler:map-pin
+features3_distribution:
+  tagline: Distribution Network
+  title: Partnering with Distributors<br />Worldwide
+  subtitle: We work with established lingerie distributors, retail brands, and procurement partners.
+  isBeforeContent: false
+  columns: 3
+  items:
+    - title: Co-Brand Programs
+      description: Private label manufacturing for global intimate apparel brands. We handle everything from design to production to drop-shipping.
+      icon: tabler:building
+    - title: Distributor Network
+      description: Authorized distributors in 20+ countries carry stock and provide local support. New distributor inquiries welcome.
+      icon: tabler:users
+    - title: Retail & Institutional
+      description: Direct supply to retail chains, hospitality groups, and corporate gifting programs. Compliance with institutional procurement requirements.
+      icon: tabler:building-community
+steps2_logistics:
+  title: Global Logistics & Support
+  subtitle: From factory to destination — we manage the entire supply chain.
+  items:
+    - title: Shipping Options
+      description: Sea freight (FOB Qingdao), air freight for urgent orders, and express courier for samples and spare parts.
+      icon: tabler:truck-delivery
+    - title: US Warehouse
+      description: 'Stock held in Montclair, CA for fast delivery across North America. West Coast: 2-3 days, Central: 3-4 days, East Coast: 4-5 days.'
+      icon: tabler:building-warehouse
+    - title: Spare Parts
+      description: Genuine badq spare parts and consumables stocked year-round. Common parts ship within 24 hours.
+      icon: tabler:package
+    - title: Technical Support
+      description: Direct line to our engineering team for technical questions, repair advice, and replacement-part support. We support lingerie sets we built 20 years ago.
+      icon: tabler:headset
+cta:
+  title: Want to become a distributor?
+  subtitle: We are actively expanding our distribution network. Contact our export team to discuss partnership opportunities.
+  actions:
+    - variant: primary
+      text: Partnership inquiry
+      href: /contact/
+    - text: View our product range
+      href: /products/

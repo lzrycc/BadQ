@@ -1,0 +1,89 @@
+header:
+  topBar: []
+  links:
+    - text: Продукти
+      links:
+        - text: lingerie дъски
+          href: /lingerie/
+        - text: Аксесоари
+          href: /accessory/
+    - text: Разгледайте BadQ
+      links:
+        - text: Защо BadQ
+          href: /badq-story/
+        - text: Технологии и материали
+          href: /technology/
+        - text: Качество и безопасност
+          href: /quality/
+        - text: За BadQ
+          href: /about/
+    - text: Поддръжка
+      links:
+        - text: Гаранция и рекламации
+          href: /warranty/
+        - text: ЧЗВ
+          href: /faq/
+        - text: Изтегляния и ръководства
+          href: /resources/download-catalog/
+        - text: Свържете се с поддръжката
+          href: /contact/
+  actions:
+    - text: Где да купя
+      href: /where-to-buy/
+      variant: primary
+footer:
+  links:
+    - title: Продукти
+      links:
+        - text: lingerie дъски
+          href: /lingerie/
+        - text: Аксесоари
+          href: /accessory/
+    - title: Разгледайте BadQ
+      links:
+        - text: Защо BadQ
+          href: /badq-story/
+        - text: Технологии и материали
+          href: /technology/
+        - text: Качество и безопасност
+          href: /quality/
+        - text: За BadQ
+          href: /about/
+    - title: Поддръжка
+      links:
+        - text: Где да купя
+          href: /where-to-buy/
+        - text: Гаранция и рекламации
+          href: /warranty/
+        - text: ЧЗВ
+          href: /faq/
+        - text: Изтегляния и ръководства
+          href: /resources/download-catalog/
+        - text: Свържете се с поддръжката
+          href: /contact/
+    - title: За бизнес партньори
+      links:
+        - text: Съвместна марка с BadQ
+          href: /co-brand/
+        - text: За клубове и курорти
+          href: /custom/
+        - text: за търговски партньори
+          href: /distributor-program/
+  secondaryLinks:
+    - text: Условия
+      href: /terms/
+    - text: Политика за поверителност
+      href: /privacy/
+    - text: Медицинска декларация
+      href: /disclaimer/
+  socialLinks:
+    - text: YouTube
+      href: https://www.youtube.com/@badq
+    - text: X
+      href: https://x.com/badq
+    - text: Instagram
+      href: https://www.instagram.com/badq_lingerie/
+    - text: Facebook
+      href: https://www.facebook.com/profile.php?id=61572404318679
+    - text: RSS
+      href: /rss.xml

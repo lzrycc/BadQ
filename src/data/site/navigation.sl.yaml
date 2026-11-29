@@ -1,0 +1,89 @@
+header:
+  topBar: []
+  links:
+    - text: Izdelki
+      links:
+        - text: lingerie deske
+          href: /lingerie/
+        - text: Dodatki
+          href: /accessory/
+    - text: Raziščite BadQ
+      links:
+        - text: Zakaj BadQ
+          href: /badq-story/
+        - text: Tehnologija in materiali
+          href: /technology/
+        - text: Kakovost in varnost
+          href: /quality/
+        - text: O BadQju
+          href: /about/
+    - text: Podpora
+      links:
+        - text: Garancija in reklamacije
+          href: /warranty/
+        - text: FAQ
+          href: /faq/
+        - text: Prenosi in priročniki
+          href: /resources/download-catalog/
+        - text: Obrnite se na podporo
+          href: /contact/
+  actions:
+    - text: Kje kupiti
+      href: /where-to-buy/
+      variant: primary
+footer:
+  links:
+    - title: Izdelki
+      links:
+        - text: lingerie deske
+          href: /lingerie/
+        - text: Dodatki
+          href: /accessory/
+    - title: Raziščite BadQ
+      links:
+        - text: Zakaj BadQ
+          href: /badq-story/
+        - text: Tehnologija in materiali
+          href: /technology/
+        - text: Kakovost in varnost
+          href: /quality/
+        - text: O BadQju
+          href: /about/
+    - title: Podpora
+      links:
+        - text: Kje kupiti
+          href: /where-to-buy/
+        - text: Garancija in reklamacije
+          href: /warranty/
+        - text: FAQ
+          href: /faq/
+        - text: Prenosi in priročniki
+          href: /resources/download-catalog/
+        - text: Obrnite se na podporo
+          href: /contact/
+    - title: Za poslovne partnerje
+      links:
+        - text: Skupna znamka z BadQjem
+          href: /co-brand/
+        - text: Za klube in letovišča
+          href: /custom/
+        - text: Za maloprodajne partnerje
+          href: /distributor-program/
+  secondaryLinks:
+    - text: Pogoji
+      href: /terms/
+    - text: Pravilnik o zasebnosti
+      href: /privacy/
+    - text: Medicinska izjava
+      href: /disclaimer/
+  socialLinks:
+    - text: YouTube
+      href: https://www.youtube.com/@badq
+    - text: X
+      href: https://x.com/badq
+    - text: Instagram
+      href: https://www.instagram.com/badq_lingerie/
+    - text: Facebook
+      href: https://www.facebook.com/profile.php?id=61572404318679
+    - text: RSS
+      href: /rss.xml

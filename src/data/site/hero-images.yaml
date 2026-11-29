@@ -1,0 +1,21 @@
+slides:
+  - image: https://assets.badq.com/images/badq/hero/badq-hero-design-concept.webp
+    label: Design & Innovation
+    categories:
+      - lingerie
+      - ACCESSORY
+  - image: https://assets.badq.com/images/badq/hero/tech-meeting-small.webp
+    label: R&D Team
+    categories:
+      - lingerie
+      - ACCESSORY
+  - image: https://assets.badq.com/images/badq/hero/production-dept.webp
+    label: Production Workshop
+    categories:
+      - lingerie
+      - ACCESSORY
+  - image: https://assets.badq.com/images/badq/hero/factory-gate.webp
+    label: badq Factory
+    categories:
+      - lingerie
+      - ACCESSORY

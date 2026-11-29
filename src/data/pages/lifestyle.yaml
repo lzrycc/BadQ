@@ -1,0 +1,49 @@
+meta:
+  title: Lifestyle — Style, Confidence & Moments | {SITE}
+  description: 'Explore the BadQ lifestyle: styling ideas, confidence, and beautiful moments with sexy lingerie designed for real life.'
+  keywords:
+    - lingerie lifestyle
+    - lingerie styling
+    - sexy lingerie confidence
+    - lingerie for every occasion
+hero:
+  tagline: Lifestyle
+  title: The BadQ<br />Lifestyle
+  subtitle: Made for the moments that matter — from quiet evenings at home to nights you will never forget.
+values:
+  - icon: 💜
+    title: Confidence First
+    desc: Every design starts with one question — how does this piece make her feel? The right lingerie transforms not just your look, but your whole mood.
+  - icon: 🔧
+    title: Built to Last
+    desc: The most sustainable garment is the one that does not need replacing. Premium fabrics, reinforced seams, and stitching that outlasts the season.
+  - icon: 🏆
+    title: Beauty for Everyone
+    desc: Beautiful lingerie should not be a luxury. Quality craftsmanship at a price that makes sense — in sizes XS to XXL, for every body.
+  - icon: 🌍
+    title: Global Community
+    desc: 'From Qingdao to Paris, Dubai to New York — our customers share one thing: the confidence that comes from wearing something made with care.'
+  - icon: ♻️
+    title: Responsible Manufacturing
+    desc: Optimized fabric cutting keeps material waste low. Durable construction reduces replacement cycles. We build for longevity because that is the most sustainable choice.
+  - icon: 🤝
+    title: Support That Lasts
+    desc: Our customer care response averages 24 hours. We do not disappear after the sale — we are here for the life of every piece.
+ethos_section:
+  tagline: Our Ethos
+  title: More than a product. A philosophy.
+  subtitle: Six principles that shape every decision we make — from fabric selection to customer support.
+community_section:
+  tagline: Community
+  title: Join the BadQ Community
+  subtitle: Follow our journey and share your favorite BadQ moments.
+  instagram: Follow on Instagram
+  youtube: Subscribe on YouTube
+  x: Follow on X
+cta_section:
+  title: Start your journey
+  subtitle: Every piece quality-inspected. Backed by our guarantee. Designed for real life and unforgettable moments.
+  products_cta: Explore Products →
+  about_cta: About Us
+  products_link: /products/
+  about_link: /about/

@@ -1,0 +1,289 @@
+﻿---
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+import JsonLd from '~/components/common/JsonLd.astro';
+import RelatedPages from '~/components/content/RelatedPages.astro';
+
+const metadata = {
+  title: `Lingerie Quality Control & Testing – BadQ Factory Inspection Program – ${SITE.name}`,
+  description: `${SITE.name}'s lingerie factory quality control program covers stretch and recovery, seam strength, colorfastness (ISO 105), wash durability, abrasion, fit validation on live models, and AQL 2.5 outgoing inspection. Every lingerie set is certified before shipping to OEM and wholesale buyers.`,
+};
+
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Quality Testing', href: '/quality/' },
+];
+const faqItems = [
+  {
+    q: 'What quality tests do BadQ lingerie sets undergo?',
+    a: 'Every BadQ lingerie set undergoes stretch and recovery testing, seam strength testing, colorfastness testing (ISO 105), wash durability testing, abrasion testing, fit validation on live models, and a final AQL 2.5 inspection before shipping.',
+  },
+  {
+    q: 'Are BadQ lingerie sets certified?',
+    a: 'Yes. All BadQ fabrics are OEKO-TEX Standard 100 certified and compliant with EU REACH and US CPSIA requirements. Our quality management system is ISO 9001 certified.',
+  },
+  {
+    q: 'How do you test lingerie durability?',
+    a: 'We conduct controlled tensile and seam strength tests to assess tear and split-stitch resistance. Repeated wash cycles simulate years of wear. Abrasion tests verify fabric wear resistance.',
+  },
+  {
+    q: 'Do you test lingerie sets for repeated washing?',
+    a: 'Yes. Wash durability testing evaluates shape retention, seam integrity, and colorfastness across repeated full wash cycles. Our lace and mesh fabrics maintain their fit and feel wash after wash.',
+  },
+  {
+    q: 'Can I visit your factory for a quality audit?',
+    a: 'Yes. BadQ welcomes factory audits and third-party inspections. Contact our team to schedule a visit to our ISO 9001 certified production facility in Qingdao, China.',
+  },
+];
+
+const tests = [
+  {
+    title: 'Stretch & Recovery Testing',
+    description:
+      'Fabric panels and elastics are stretched to 1.5x their rated extension for extended periods. This verifies the elasticity and structural integrity of the lace, mesh, and straps, ensuring each garment retains its shape and support through repeated wear without sagging or loss of fit.',
+    image: 'https://assets.badq.com/images/badq/factory/badq-pressure-testing.webp',
+  },
+  {
+    title: 'Seam Strength Testing',
+    description:
+      "Seams are subjected to controlled tensile loads from multiple directions. This assesses the construction's resistance to tearing, split stitches, and stress damage, demonstrating durability and longevity through repeated wear and washing.",
+    image: 'https://assets.badq.com/images/badq/factory/badq-production-department.webp',
+  },
+  {
+    title: 'Colorfastness Testing (ISO 105)',
+    description:
+      "Finished garments are exposed to simulated washing, rubbing, perspiration, and light to evaluate the fabric's resistance to fading, bleeding, and staining — critical for lingerie that is worn close to the skin and washed frequently.",
+    image: 'https://assets.badq.com/images/badq/factory/badq-uv-resistance-testing.webp',
+  },
+  {
+    title: 'Abrasion Resistance Testing',
+    description:
+      "Fabric samples are rubbed against abrasive surfaces for a specified number of cycles under controlled pressure. This measures the material's ability to withstand wear and tear from repeated use and contact with skin and clothing, ensuring long-term beauty and durability.",
+    image: 'https://assets.badq.com/images/badq/factory/badq-pvc-material-testing.webp',
+  },
+  {
+    title: 'Wash Durability Testing',
+    description:
+      'Garments are put through repeated full wash cycles to assess shape retention, seam integrity, and hardware performance. Essential for lingerie destined for everyday wear, our 24-wash cycle protocol simulates months of real-world care.',
+    image: 'https://assets.badq.com/images/badq/factory/badq-factory-exterior.webp',
+  },
+  {
+    title: 'Fit Validation on Live Models',
+    description:
+      "Every style is fitted on live models across our full size range to confirm support, comfort, and silhouette. Each model's graded fit is verified before release, so the garment flatters and supports exactly as designed.",
+    image: 'https://assets.badq.com/images/badq/factory/badq-stock-boat-inventory.webp',
+  },
+  {
+    title: 'Elastic & Hardware Testing',
+    description:
+      'Straps, hooks, sliders, and elastics are tested for adjustability, holding power, and ease of use. Wear trials validate that real-world comfort and support match design specifications.',
+    image: 'https://assets.badq.com/images/badq/products/sup-series/dolphin-wave-silk-chemise-1-1200w.webp',
+  },
+  {
+    title: 'AQL 2.5 Outgoing Inspection',
+    description:
+      'Fully assembled garments are inspected for stitching defects, fabric flaws, and measurement accuracy before packing. Every lingerie set passes a mandatory final inspection before shipping.',
+    image: 'https://assets.badq.com/images/badq/factory/badq-warehouse-storage.webp',
+  },
+];
+
+const stats = [
+  { value: '100%', label: 'Units inspected' },
+  { value: '8', label: 'Testing protocols' },
+  { value: '', label: 'Quality certified' },
+  { value: '3-Year', label: 'Warranty' },
+];
+---
+
+<JsonLd
+  type="BreadcrumbList"
+  data={{
+    itemListElement: crumbs.map((c, i) => ({
+      position: i + 1,
+      name: c.name,
+      item: c.href.startsWith('http') ? c.href : 'https://badq.com' + c.href,
+    })),
+  }}
+/>
+<JsonLd
+  type="FAQPage"
+  data={{
+    mainEntity: faqItems.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  }}
+/>
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-6 sm:px-6 py-16 sm:py-20 lg:py-24 mx-auto max-w-5xl text-center">
+    <p class="text-sm font-semibold text-primary uppercase tracking-wider">Quality Assurance</p>
+    <h1 class="mt-3 text-4xl md:text-5xl font-bold">Performance & Quality Testing</h1>
+    <p class="mt-3 text-lg text-muted max-w-3xl mx-auto">
+      Every {SITE.name} lingerie set undergoes rigorous performance and quality control testing at our R&D Center before
+      it ships. Our comprehensive lingerie quality testing provides tangible proof of product excellence for OEM and wholesale
+      buyers.
+    </p>
+  </section>
+
+  <section class="px-6 sm:px-6 pb-8 mx-auto max-w-6xl">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      {
+        stats.map((s) => (
+          <div class="text-center p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+            <span class="block text-3xl font-bold text-primary">{s.value}</span>
+            <span class="text-sm text-muted mt-1">{s.label}</span>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="px-6 sm:px-6 py-16 mx-auto max-w-6xl">
+    <div class="text-center mb-12">
+      <p class="text-sm font-semibold text-primary uppercase tracking-wider">Testing Procedures</p>
+      <h2 class="mt-2 text-3xl font-bold">Rigorous Testing at Every Stage</h2>
+    </div>
+    <div class="space-y-8">
+      {
+        tests.map((t, i) => (
+          <div
+            class={`grid md:grid-cols-2 gap-8 items-center ${i % 2 === 1 ? 'md:direction-rtl' : ''}`}
+            style={i % 2 === 1 ? 'direction: rtl;' : ''}
+          >
+            <div class={i % 2 === 1 ? 'direction: ltr;' : ''}>
+              <h3 class="text-xl font-bold">{t.title}</h3>
+              <p class="mt-3 text-muted leading-relaxed">{t.description}</p>
+            </div>
+            <div class={i % 2 === 1 ? 'direction: ltr;' : ''}>
+              <img src={t.image} alt={t.title} class="w-full h-64 object-cover rounded-xl" loading="lazy" />
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="px-6 sm:px-6 py-16 mx-auto max-w-4xl">
+    <div class="rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-8">
+      <h2 class="text-2xl font-bold text-center">Our Commitment</h2>
+      <p class="mt-4 text-muted leading-relaxed text-center max-w-3xl mx-auto">
+        Through these rigorous testing procedures, {SITE.name} provides customers with the assurance that our lingerie sets
+        are not only beautiful but also built to last — ensuring comfort, confidence, and quality wash after wash.
+        Our quality lab operates independently from production and reports directly to management.
+      </p>
+      <div class="text-center mt-8">
+        <a
+          href="/contact"
+          class="inline-block px-6 py-3 bg-primary text-white font-semibold rounded-md hover:bg-primary/90"
+        >
+          Request testing documentation →
+      </div>
+    </div>
+  </section>
+
+  <section class="sr-only" data-ai-block="definition" aria-hidden="true">
+    <p>
+      badq quality testing and assurance program. Eight testing protocols: stretch and recovery testing (1.5x rated
+      extension shape-retention verification), seam strength testing (tear and split-stitch resistance), colorfastness
+      testing (ISO 105 wash, rub, perspiration, and light), abrasion resistance testing (cycle-based wear measurement),
+      wash durability testing (repeated full wash cycles), fit validation on live models (graded fit verification across
+      the size range), elastic and hardware testing (adjustability and holding power), and AQL 2.5 outgoing inspection
+      (stitching, fabric, and measurement checks). 100% of units inspected. certified quality management.
+      Quality lab operates independently from production.
+    </p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-gray-50 py-16 px-6">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-secondary mb-4 text-center">
+        Quality Testing — Frequently Asked Questions
+      </h2>
+      <p class="text-lg text-gray-500 text-center mb-12">
+        Common questions about BadQ quality assurance and testing.
+      </p>
+      <div class="space-y-4">
+        <div class="bg-white border border-gray-200 rounded-2xl p-6">
+          <h3 class="text-lg font-semibold text-secondary">What quality tests do BadQ lingerie sets undergo?</h3>
+          <p class="mt-2 text-sm text-gray-500 leading-relaxed">
+            Every BadQ lingerie set undergoes stretch and recovery testing, seam strength testing, colorfastness testing
+            (ISO 105), wash durability testing, abrasion testing, fit validation on live models, and a final AQL 2.5
+            inspection before shipping.
+          </p>
+        </div>
+        <div class="bg-white border border-gray-200 rounded-2xl p-6">
+          <h3 class="text-lg font-semibold text-secondary">Are BadQ lingerie sets certified?</h3>
+          <p class="mt-2 text-sm text-gray-500 leading-relaxed">
+            Yes. All BadQ fabrics are OEKO-TEX Standard 100 certified and compliant with EU REACH and US CPSIA
+            requirements. Our quality management system is ISO 9001 certified.
+          </p>
+        </div>
+        <div class="bg-white border border-gray-200 rounded-2xl p-6">
+          <h3 class="text-lg font-semibold text-secondary">How do you test lingerie durability?</h3>
+          <p class="mt-2 text-sm text-gray-500 leading-relaxed">
+            We conduct controlled tensile and seam strength tests to assess tear and split-stitch resistance. Repeated
+            wash cycles simulate years of wear. Abrasion tests verify fabric wear resistance.
+          </p>
+        </div>
+        <div class="bg-white border border-gray-200 rounded-2xl p-6">
+          <h3 class="text-lg font-semibold text-secondary">Do you test lingerie sets for repeated washing?</h3>
+          <p class="mt-2 text-sm text-gray-500 leading-relaxed">
+            Yes. Wash durability testing evaluates shape retention, seam integrity, and colorfastness across repeated
+            full wash cycles. Our lace and mesh fabrics maintain their fit and feel wash after wash.
+          </p>
+        </div>
+        <div class="bg-white border border-gray-200 rounded-2xl p-6">
+          <h3 class="text-lg font-semibold text-secondary">Can I visit your factory for a quality audit?</h3>
+          <p class="mt-2 text-sm text-gray-500 leading-relaxed">
+            Yes. BadQ welcomes factory audits and third-party inspections. Contact our team to schedule a visit to our
+            ISO 9001 certified production facility in Qingdao, China.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <RelatedPages
+    title="Explore Quality & Manufacturing"
+    subtitle="Related quality, factory, and OEM resources"
+    links={[
+      {
+        title: 'Factory Overview',
+        description: 'Tour our 12,000 m² ISO 9001 & BSCI certified manufacturing facility in Qingdao.',
+        href: '/factory',
+        label: 'Factory',
+      },
+      {
+        title: 'Technology & Materials',
+        description: 'Lace, silk, and mesh material innovation behind every badq collection.',
+        href: '/technology',
+        label: 'Technology',
+      },
+      {
+        title: 'OEM/ODM Manufacturing',
+        description: 'Custom and private label lingerie manufacturing for brands.',
+        href: '/oem-odm-manufacturer',
+        label: 'OEM',
+      },
+      {
+        title: 'Engineering & R&D',
+        description: 'Product development from concept to production with a dedicated R&D team.',
+        href: '/factory',
+        label: 'R&D',
+      },
+      {
+        title: 'Custom Lingerie Projects',
+        description: 'OEM/ODM lingerie manufacturing from concept to bulk production.',
+        href: '/custom',
+        label: 'Custom',
+      },
+      {
+        title: 'Evidence & Certifications',
+        description: 'Test records, certifications, and verifiable factory evidence.',
+        href: '/evidence',
+        label: 'Evidence',
+      },
+    ]}
+  />
+</Layout>

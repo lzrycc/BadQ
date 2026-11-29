@@ -1,0 +1,86 @@
+meta:
+  title: BadQ Women's Sexy Lingerie | My Bad, Queen's Beauty
+  description: Discover BadQ women's sexy lingerie — lace lingerie sets, silk nightdresses, garter belts and boudoir nightwear designed for confident women. My Bad, Queen's beauty. Free delivery and 24/7 support.
+  keywords:
+    - sexy lingerie
+    - women's lingerie
+    - lace lingerie set
+    - silk nightdress
+    - garter belt
+    - babydoll nightwear
+    - boudoir lingerie
+    - women's underwear
+hero:
+  tagline: Women's Sexy Lingerie
+  title: Sexy Lingerie for Every Queen
+  slogan: My Bad. Queen's Beauty.
+  subtitle: Discover the freedom of self-expression with BadQ. Explore lace lingerie sets, silk nightdresses and boudoir nightwear designed for independent women who dare to showcase their individuality.
+  taglineSection: Born to break. Designed to stand apart.
+  actions:
+    - variant: primary
+      text: Shop the Collection
+      href: /products/
+      icon: tabler:sparkles
+    - text: Explore Lingerie Sets
+      href: /lingerie/
+      icon: tabler:heart
+    - text: Why BadQ
+      href: /badq-story/
+      icon: tabler:crown
+  image:
+    src: ~/assets/images/hero-image.webp
+    alt: BadQ women's sexy lingerie — lace lingerie set styled for a confident queen
+who_we_serve:
+  tagline: My Bad, Queen's Beauty
+  title: Find the Lingerie That Is Uniquely You
+  subtitle: Every queen has her own idea of allure. Discover a BadQ lingerie set designed around the way you shine.
+  items:
+    - title: Lace & Special Occasions
+      keywords: lace lingerie set, honeymoon lingerie, anniversary lingerie
+      description: Delicate lace lingerie sets and bridal pieces that make special nights unforgettable.
+      icon: tabler:heart
+      cta: Shop Lace Lingerie
+      link: /products/
+proof_points:
+  title: Quality You Can Feel Against Your Skin
+  subtitle: Design, materials, and craftsmanship you can verify — in the fabric and in the details.
+  items:
+    - metric: 10+
+      label: Years of Craftsmanship
+      detail: Refined stitch by stitch since 2012
+    - metric: 50+
+      label: Countries Served
+      detail: Queens and partners worldwide
+    - metric: 100%
+      label: Premium Lace & Silk
+      detail: High-quality materials in every piece
+    - metric: 24/7
+      label: Customer Support
+      detail: Free delivery and easy returns
+business_solutions:
+  tagline: Why It Wears Different
+  title: Confidence You Can Feel the Moment You Put It On
+  subtitle: Four pillars shaped by real women — design, materials, craftsmanship, and service.
+  items:
+    - title: Avant-Garde Design
+      description: Collections drawn from bold art, rebellious energy and the queen within — lingerie you want to be seen in.
+      icon: tabler:sparkles
+    - title: Premium Materials
+      description: High-quality lace, mulberry silk, soft cotton and blended fabrics selected for skin-first comfort.
+      icon: tabler:shield-check
+    - title: Expert Craftsmanship
+      description: Precise cuts, reinforced stitching and hand-finished details built for repeated wear.
+      icon: tabler:tool
+    - title: Verified Quality
+      description: Every piece inspected before it ships, backed by clear returns and responsive 24/7 after-sales support.
+      icon: tabler:truck-delivery
+cta:
+  title: Find your next favorite set.
+  subtitle: Whether you are dressing for a special night or every day — BadQ has the lingerie that makes you feel like a queen.
+  actions:
+    - variant: primary
+      text: Explore the Collection
+      href: /products/
+      icon: tabler:send
+    - text: Request a Catalog
+      href: /resources/download-catalog/

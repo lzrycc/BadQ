@@ -1,0 +1,55 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/academy.ts';
+
+setPageContentData(__pageData);
+const lang = 'en';
+const page = getPageContent(lang, 'academy') || {};
+const hero = page.hero || {};
+const categories = page.categories || [];
+const cta = page.cta || {};
+
+const metadata = {
+  title: 'BadQ Academy — Lingerie Knowledge Platform',
+  description:
+    'Knowledge platform for sexy lingerie — styling guides, fabric knowledge, fit advice, and care tutorials. Industry guides and buying advice from lingerie experts.',
+};
+
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Academy' }];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <JsonLd type="BreadcrumbList" breadcrumbs={crumbs} />
+  <section class="px-6 sm:px-6 py-16 sm:py-20 lg:py-24 mx-auto max-w-5xl text-center">
+    <p class="text-sm font-semibold text-primary uppercase tracking-wider">{hero.tagline}</p>
+    <h1 class="mt-3 text-4xl md:text-5xl font-bold">{hero.title}</h1>
+    <p class="mt-3 text-lg text-muted">{hero.subtitle}</p>
+  </section>
+
+  <section class="px-6 sm:px-6 py-20 mx-auto max-w-4xl text-center">
+    <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-900 p-8">
+      <h2 class="text-xl font-bold">{cta.title}</h2>
+      <p class="mt-2 text-sm text-muted">{cta.desc}</p>
+      <a
+        href={cta.link}
+        class="mt-4 inline-block px-6 py-3 bg-primary text-white font-semibold rounded-md hover:bg-primary/90"
+      >
+        {cta.label}
+      </a>
+    </div>
+  </section>
+
+  <script
+    is:inline
+    type="application/ld+json"
+    set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'BadQ Academy — Learning Center',
+      description: 'Guides and tutorials for every occasion from lingerie basics to advanced styling and care techniques.',
+      url: 'https://badq.com/academy',
+    })}
+  />
+</Layout>

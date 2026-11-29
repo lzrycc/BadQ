@@ -1,0 +1,31 @@
+meta:
+  title: Gallery — Sexy Lingerie Sets | {SITE}
+  description: 'Browse the badq gallery: sexy lingerie sets, factory, and production photos from our professional lingerie set factory.'
+  keywords:
+    - lingerie photos
+    - sexy lingerie gallery
+    - lingerie set pictures
+    - sheer lingerie photos
+hero:
+  tagline: Gallery
+  title: Gallery
+  subtitle: Product shots, factory floor, and behind-the-scenes moments
+albums:
+  - title: Lingerie Sets
+    desc: Lace, mesh, and silk lingerie sets for every occasion.
+    images:
+      - https://assets.badq.com/images/badq/products/lingerie-series/dark-turquoise-silk-nightdress-1-1200w.webp
+      - https://assets.badq.com/images/badq/hero/tech-meeting-small.webp
+      - https://assets.badq.com/images/badq/hero/badq-hero-design-concept.webp
+  - title: Factory & Workshop
+    desc: Our 12,000 m² manufacturing facility in Qingdao, China.
+    images:
+      - https://assets.badq.com/images/badq/factory/badq-factory-building.webp
+      - https://assets.badq.com/images/badq/factory/badq-production-department.webp
+      - https://assets.badq.com/images/badq/factory/badq-warehouse-storage.webp
+      - https://assets.badq.com/images/badq/factory/badq-pressure-testing.webp
+cta:
+  title: Want to see more?
+  desc: Follow us on social media for the latest product releases, factory updates, and customer adventures.
+  instagram: Instagram
+  youtube: YouTube

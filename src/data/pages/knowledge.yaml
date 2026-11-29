@@ -1,0 +1,93 @@
+meta:
+  title: Knowledge — Lingerie Guides | {SITE}
+  description: 'BadQ knowledge base: guides on sexy lingerie, fabrics, fit and sizing, styling, and industry insights for brands and professionals.'
+  keywords:
+    - lingerie knowledge
+    - sexy lingerie guide
+    - lingerie fabrics
+    - lingerie industry insights
+hero:
+  tagline: Knowledge Graph
+  title: Lingerie Knowledge
+  subtitle: |
+    A structured knowledge base covering lingerie fabrics,<br />
+    fit and sizing, styling, and care.
+  taglineSection: Explore. Learn. Shop with confidence.
+clusters:
+  tagline: Knowledge Clusters
+  title: Explore by topic
+  subtitle: Deep dives into the fabrics, fit, and styling knowledge behind every BadQ piece.
+  items:
+    - title: Lingerie Buying Guides
+      description: From choosing your first piece to building a collection — everything about buying lingerie.
+      icon: tabler:shopping-bag
+      topics:
+        - How to choose your first lingerie piece
+        - Lingerie size and fit guide
+        - Best lingerie for beginners and special occasions
+        - Common lingerie buying mistakes to avoid
+        - Lace vs mesh vs silk comparison
+    - title: Fabrics & Construction
+      description: Technical guides on lingerie materials — fabrics, construction methods, and manufacturing processes.
+      icon: tabler:microscope
+      topics:
+        - Stretch lace fabric deep dive
+        - Premium mulberry silk specifications
+        - Power mesh construction and support
+        - Boning and structured pieces explained
+        - Clasps, hooks, and adjustable straps
+    - title: Care & Maintenance
+      description: Essential care knowledge for every piece — from washing to storage to keeping lace beautiful.
+      icon: tabler:shield
+      topics:
+        - Lingerie care checklist
+        - How to hand wash delicate lace and silk
+        - Storing lingerie without snags or creases
+        - Traveling with delicate pieces
+        - Extending the life of your favorite pieces
+    - title: Styling & Fit
+      description: Styling techniques and fit advice for every body and occasion.
+      icon: tabler:sparkles
+      topics:
+        - Styling lingerie under everyday outfits
+        - Choosing pieces for your body type
+        - Occasion styling for date nights and anniversaries
+        - Bridal and honeymoon lingerie planning
+        - Building a versatile lingerie wardrobe
+    - title: Occasions & Gifting
+      description: Specialized guidance — bridal nights, anniversaries, gifting, and travel tips.
+      icon: tabler:heart
+      topics:
+        - Honeymoon lingerie packing guide
+        - Choosing lingerie as a gift
+        - Boudoir photography preparation
+        - Traveling with lingerie by air and car
+        - Lingerie accessories and care kits
+    - title: Comparisons & References
+      description: Side-by-side comparisons to help you make informed decisions.
+      icon: tabler:chart-bar
+      topics:
+        - Babydoll vs chemise vs nightdress
+        - Lace material grades explained
+        - Bralette vs underwired styles
+        - Lingerie fabrics explained
+        - Silk vs satin comparison
+featured_guides:
+  tagline: Featured Guides
+  title: Most popular knowledge resources
+  items:
+    - title: Lingerie Basics
+      href: /academy/
+    - title: Compare Styles
+      href: /products/compare/
+    - title: Lingerie Tech Center
+      href: /technology/
+cta:
+  title: Start exploring
+  subtitle: Dive into our knowledge base and get the information you need for your next favorite piece.
+  actions:
+    - variant: primary
+      text: Browse all guides
+      href: /academy/
+    - text: Explore Knowledge Graph
+      href: /knowledge/

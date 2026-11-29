@@ -1,0 +1,64 @@
+meta:
+  title: Quality Lab — Testing & Quality Assurance | {SITE}
+  description: 'Independent quality lab with ISO 9001 processes at BadQ: every piece tested before shipment to guarantee lingerie quality.'
+  keywords:
+    - lingerie quality control
+    - lingerie set testing lab
+    - iso 9001 lingerie factory
+    - sexy lingerie quality
+hero:
+  tagline: Quality Control Laboratory
+  title: Testing Laboratory & Quality Assurance
+  subtitle: Independent quality lab with ISO 9001 processes — every unit tested before shipment
+intro: badq operates a dedicated quality control laboratory that operates independently from production. Every batch of raw material and every finished lingerie set passes through documented inspection protocols before release. Our QC team reports directly to management, ensuring impartial quality decisions.
+highlights:
+  - value: 100%
+    label: Units inspected
+    detail: Every seam, every lingerie set
+  - value: 100%
+    label: Fabric batches tested
+    detail: Before entering production
+  - value: '&lt;2%'
+    label: Outgoing defect rate
+    detail: Across all final inspection batches
+  - value: AQL 2.5
+    label: Major defect threshold
+    detail: Per ISO 2859 sampling
+test_procedures:
+  - title: Raw Material Inspection
+    description: Every incoming batch of lace, silk, mesh, and hardware is tested before acceptance. Fabric composition, colorfastness, shrinkage, and stretch recovery are verified. Non-conforming materials are quarantined and returned.
+    standards:
+      - Colorfastness (ISO 105)
+      - Shrinkage (ISO 3759)
+      - Stretch recovery (ASTM D2594)
+  - title: In-Process QC Checkpoints
+    description: Production operators perform self-inspection at each stage. QC auditors conduct random sampling throughout the shift. Seam strength tests are performed every 50 units. Dimensional checks happen every 20th panel.
+    standards:
+      - Seam strength (internal spec)
+      - Internal 100-point checklist
+      - ISO 2859 sampling
+  - title: Stitch & Seam Inspection
+    description: Every piece undergoes systematic seam inspection with stitch density verification. Any irregularity triggers automatic batch re-inspection.
+    standards:
+      - ISO 9001
+      - AQL 2.5 sampling
+  - title: Fit & Wear Testing
+    description: Every style is wear-tested on live models across the full size range for fit, comfort, and appearance before final inspection approval.
+    standards:
+      - Internal fit protocol
+      - ISO 9001
+equipment:
+  - name: Universal Testing Machine (fabric strength)
+    spec: 5 kN capacity
+  - name: Colorfastness Testing Bath
+    spec: Wash, rub, and perspiration fastness
+  - name: Shrinkage Test Ruler & Marker (digital)
+    spec: 0.01 mm resolution
+  - name: Stretch Recovery Analyzer
+    spec: Cyclic elongation, 0–100% strain
+  - name: Seam Strength Tester
+    spec: Motorized, 50 N capacity
+  - name: Temperature & Humidity Chamber
+    spec: '-40 °C to +100 °C'
+  - name: Light Box (color evaluation)
+    spec: D65 / TL84 / UV illumination

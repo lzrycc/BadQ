@@ -1,0 +1,82 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import { SITE } from 'astrowind:config';
+import { defaultLang } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import AnswerCenter from '~/components/ai/AnswerCenter.astro';
+import { langsForRoute } from '~/i18n/routing';
+
+export async function getStaticPaths() {
+  return langsForRoute('/ai-answer-center/').map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
+
+const heroTitle = t('answerCenter.title');
+const heroSubtitle = t('answerCenter.subtitle');
+const placeholder = t('answerCenter.placeholder');
+const askButton = t('answerCenter.button');
+const categories = [
+  {
+    label: t('answerCenter.catProducts'),
+    icon: '\u{1F6F6}',
+    questions: [
+      'What lingerie set do you recommend for a first-time buyer?',
+      'What fabrics and certifications should I look for in quality lingerie?',
+    ],
+  },
+  {
+    label: t('answerCenter.catTechnology'),
+    icon: '\u{2699}\u{FE0F}',
+    questions: [
+      'What lace construction techniques does BadQ use?',
+      'Compare lace vs mesh lingerie durability.',
+      'How should I care for delicate lace lingerie?',
+      'How is a BadQ lingerie set manufactured?',
+    ],
+  },
+  {
+    label: t('answerCenter.catUseCases'),
+    icon: '\u{1F30A}',
+    questions: [
+      'What lingerie is best for romantic weekends and honeymoons?',
+      'I need a bridal lingerie set for my wedding and honeymoon. What do you recommend?',
+      'Do you offer comfortable lingerie for everyday wear?',
+      'What co-branding and private label options are available for sexy lingerie sets?',
+    ],
+  },
+];
+
+const metadata = {
+  title: `${heroTitle} | ${SITE.name}`,
+  description: t('answerCenter.subtitle'),
+  ignoreTitleTemplate: true,
+};
+---
+
+<Layout metadata={metadata}>
+  <JsonLd
+    data={{
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      headline: heroTitle,
+      description: metadata.description,
+      author: { '@type': 'Organization', name: SITE.name },
+    }}
+  />
+
+  <div class="max-w-6xl mx-auto px-4 py-10">
+    <AnswerCenter
+      lang={lang}
+      heroTitle={heroTitle}
+      heroSubtitle={heroSubtitle}
+      placeholder={placeholder}
+      askButton={askButton}
+      categories={categories}
+    />
+  </div>
+</Layout>

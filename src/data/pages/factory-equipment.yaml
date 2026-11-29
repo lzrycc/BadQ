@@ -1,0 +1,80 @@
+meta:
+  title: Factory Equipment — Cutting, Stitching & Finishing | {SITE}
+  description: 'Industrial-grade BadQ manufacturing equipment: precision fabric cutting, professional stitching, printing, finishing, and testing for quality lingerie.'
+  keywords:
+    - lingerie manufacturing equipment
+    - sexy lingerie factory
+    - lingerie production
+    - lingerie quality control
+hero:
+  tagline: Equipment
+  title: Manufacturing Equipment & Machinery
+  subtitle: Industrial-grade equipment across cutting, stitching, printing, and finishing
+  back_label: Back to Factory
+  back_link: /factory/
+categories:
+  - title: Cutting & Material Preparation
+    items:
+      - name: Automatic Fabric Cutting Machine
+        spec: CNC-controlled, precision cutting, 0.1 mm accuracy
+        desc: Computer-controlled automatic cutting machine for lace, mesh, silk, and satin fabrics. Nesting software optimises material utilisation to below 5% waste.
+      - name: Fabric Spreader
+        spec: 3 m max width, tension-controlled feed
+        desc: Lays fabric in single or multiple plies with controlled tension to prevent distortion before cutting.
+  - title: Stitching & Construction
+    items:
+      - name: Industrial Overlock Stations
+        spec: Multi-needle, adjustable differential feed
+        desc: Professional overlock and coverstitch machines for stretch lace and mesh seams — elastic, flat, and comfortable against skin.
+      - name: Zigzag & Satin Stitch Machines
+        spec: Programmable stitch patterns, precision tension control
+        desc: Decorative and structural stitching for lace edging, appliqué, and delicate seam finishes.
+      - name: Programmable Pattern Stitcher
+        spec: XY-automated, multi-pattern memory
+        desc: Programmable stitching for complex geometries, logo embroidery, and precision patchwork.
+  - title: Structured Piece Manufacturing
+    items:
+      - name: Fusing & Bonding Press
+        spec: Large-format temperature-controlled press
+        desc: Precision fusing of interlinings and structured panels. Each layer is heat-bonded for consistent quality and shape retention.
+      - name: Boning & Structuring Station
+        spec: Modular, multi-station layout
+        desc: Assembly of boned panels, underwires, and structured components for bodysuits, corsetry, and shaped pieces.
+  - title: Printing & Decoration
+    items:
+      - name: Digital Fabric Printer
+        spec: High-resolution inkjet, up to 2 m print width
+        desc: Direct-to-fabric digital printing for full-colour patterns and custom designs. Prints gradients and photo-quality images with colourfast water-based inks.
+      - name: Screen Printing Machine
+        spec: Manual and semi-automatic, multi-colour registration
+        desc: Screen printing for logos, brand marks, and repeating patterns. Provides durable, opaque prints with vibrant colour saturation.
+  - title: Assembly & Finishing
+    items:
+      - name: Final Assembly Station
+        spec: Modular adjustable, multi-station layout
+        desc: Assembly of clasps, hooks, adjustable straps, and lace panels onto finished pieces.
+      - name: Hardware Setting Press
+        spec: Pneumatic, adjustable pressure
+        desc: Precision installation of hooks, clasps, and sliders with consistent setting pressure.
+      - name: Steam Finishing Station
+        spec: Temperature-controlled steam, vacuum table
+        desc: Final pressing and steaming of silk and satin pieces for a flawless finish before packaging.
+  - title: Testing & Quality Control
+    items:
+      - name: Universal Tensile Tester
+        spec: Fabric strength, ASTM standards
+        desc: Breaking force, elongation at break, and tear propagation testing for fabric batches.
+      - name: Stretch Recovery Tester
+        spec: Programmable cyclic loading
+        desc: Automated stretch and recovery testing for lace and mesh to verify long-term shape retention.
+      - name: Seam Strength Tester
+        spec: Motorised peel and shear testing
+        desc: Seam strength and elastic attachment testing to verify every seam holds wash after wash.
+      - name: Colorfastness Testing
+        spec: Wash, rub, and light fastness
+        desc: Colorfastness verification for every dye lot — no fading, no bleeding onto skin or fabrics.
+cta:
+  title: Interested in a factory tour?
+  desc: We welcome visitors to our Qingdao facility. See our equipment and processes in person.
+  label: Schedule a visit →
+  link: /contact/

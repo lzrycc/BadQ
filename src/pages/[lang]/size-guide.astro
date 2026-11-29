@@ -1,0 +1,204 @@
+﻿---
+/* eslint-disable @typescript-eslint/no-explicit-any */
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+import { getProducts } from '~/utils/products';
+
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/size-guide.ts';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { withTrailingSlash, langsForRoute } from '~/i18n/routing';
+
+export async function getStaticPaths() {
+  return langsForRoute('/size-guide').map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = (k: string) => getUiForLang(lang)?.[k] || getUiForLang('en')?.[k] || '';
+setPageContentData(__pageData);
+const page = getPageContent(lang, 'size-guide') || {};
+const hero = page.hero || {};
+const categoriesText = page.categories || {};
+const tableHeaders = page.table?.headers || {};
+const sizeChart = page.size_chart || {};
+const howToMeasure = page.how_to_measure || {};
+const howToChoose = page.how_to_choose || {};
+
+const metadata = {
+  title: `Size Guide — ${SITE.name}`,
+  description:
+    t('sizeGuide.metaDesc') ||
+    'Find the right lingerie size for your body. Compare sizes, fabrics, and fit guidance across the full BadQ collection.',
+};
+
+const products = await getProducts();
+
+const getSpec = (p: (typeof products)[number], label: string) => {
+  const s = p.specs?.find((s) => s.label.toLowerCase().includes(label.toLowerCase()));
+  return s?.value || '-';
+};
+
+const sizeChartRows: any[] = (sizeChart.rows && sizeChart.rows.length > 0
+  ? sizeChart.rows
+  : [
+      { size: 'XS', us: '2', uk: '6', eu: '32', bust: '80–84', waist: '61–65', hips: '87–91' },
+      { size: 'S', us: '4–6', uk: '8–10', eu: '34–36', bust: '84–88', waist: '65–69', hips: '91–95' },
+      { size: 'M', us: '8–10', uk: '12–14', eu: '38–40', bust: '88–92', waist: '69–73', hips: '95–99' },
+      { size: 'L', us: '12–14', uk: '16–18', eu: '42–44', bust: '92–97', waist: '73–78', hips: '99–104' },
+      { size: 'XL', us: '16–18', uk: '20–22', eu: '46–48', bust: '97–103', waist: '78–84', hips: '104–110' },
+      { size: 'XXL', us: '20–22', uk: '24–26', eu: '50–52', bust: '103–110', waist: '84–91', hips: '110–117' },
+    ]) as any[];
+---
+
+<Layout metadata={metadata}>
+  <section class="max-w-6xl mx-auto py-24 px-6">
+    <h1 class="text-4xl font-semibold text-gray-900">{hero.title || 'Size & Fit Guide'}</h1>
+    <p class="mt-4 text-lg text-gray-500">
+      {hero.subtitle || 'Find your perfect fit. Sizes, fabrics, and fit guidance for every BadQ product.'}
+    </p>
+
+    <section class="mt-12">
+      <h2 class="text-2xl font-semibold text-gray-900 mb-2">{sizeChart.title || 'International Size Chart'}</h2>
+      <p class="text-gray-500 mb-6 max-w-3xl">
+        {sizeChart.subtitle ||
+          'Measure yourself, then match your measurements to the chart below. If you are between sizes, we recommend sizing up for a more comfortable fit.'}
+      </p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm border-collapse">
+          <thead>
+            <tr class="bg-gray-50">
+              <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                {sizeChart.headers?.size || 'Size'}
+              </th>
+              <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                {sizeChart.headers?.us || 'US'}
+              </th>
+              <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                {sizeChart.headers?.uk || 'UK'}
+              </th>
+              <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                {sizeChart.headers?.eu || 'EU'}
+              </th>
+              <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                {sizeChart.headers?.bust || 'Bust (cm)'}
+              </th>
+              <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                {sizeChart.headers?.waist || 'Waist (cm)'}
+              </th>
+              <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                {sizeChart.headers?.hips || 'Hips (cm)'}
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              sizeChartRows.map((row, i) => (
+                <tr class={i % 2 === 0 ? 'bg-white' : 'bg-gray-50/50'}>
+                  <td class="px-4 py-3 font-medium text-gray-900 border-b border-gray-200">{row.size}</td>
+                  <td class="px-4 py-3 text-gray-600 border-b border-gray-200">{row.us}</td>
+                  <td class="px-4 py-3 text-gray-600 border-b border-gray-200">{row.uk}</td>
+                  <td class="px-4 py-3 text-gray-600 border-b border-gray-200">{row.eu}</td>
+                  <td class="px-4 py-3 text-gray-600 border-b border-gray-200">{row.bust}</td>
+                  <td class="px-4 py-3 text-gray-600 border-b border-gray-200">{row.waist}</td>
+                  <td class="px-4 py-3 text-gray-600 border-b border-gray-200">{row.hips}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mt-12 p-6 bg-sky-50 rounded-2xl border border-sky-100">
+      <h2 class="text-xl font-semibold text-gray-900">{howToMeasure.title || 'How to Measure'}</h2>
+      <p class="mt-2 text-sm text-gray-600 max-w-3xl">{howToMeasure.subtitle || ''}</p>
+      <div class="mt-4 grid md:grid-cols-3 gap-6">
+        {
+          (howToMeasure.cards || []).map((card: any) => (
+            <div>
+              <h3 class="font-medium text-gray-900">{card.title}</h3>
+              <p class="mt-2 text-sm text-gray-600">{card.description}</p>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <div class="mt-16 space-y-16">
+      {
+        (['lingerie', 'accessory'] as const).map((cat) => {
+          const catProducts = products.filter((p) => p.category === cat);
+          if (catProducts.length === 0) return null;
+          const catLabel = catProducts[0]?.categoryLabel || cat;
+          return (
+            <section>
+              <h2 class="text-2xl font-semibold text-gray-900 mb-2">{catLabel}</h2>
+              <p class="text-gray-500 mb-6">{categoriesText[cat] || ''}</p>
+              <div class="overflow-x-auto">
+                <table class="w-full text-sm border-collapse">
+                  <thead>
+                    <tr class="bg-gray-50">
+                      <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                        {tableHeaders.product || 'Product'}
+                      </th>
+                      <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                        {tableHeaders.sizes || 'Sizes'}
+                      </th>
+                      <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                        {tableHeaders.material || 'Material'}
+                      </th>
+                      <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                        {tableHeaders.style || 'Style'}
+                      </th>
+                      <th class="px-4 py-3 text-left font-semibold text-gray-900 border-b border-gray-200">
+                        {tableHeaders.best_for || 'Best For'}
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {catProducts.map((p, i) => (
+                      <tr class={i % 2 === 0 ? 'bg-white' : 'bg-gray-50/50'}>
+                        <td class="px-4 py-3 font-medium text-gray-900 border-b border-gray-200">
+                          <a href={withTrailingSlash(`/${lang}/products/${p.slug}`)} class="hover:text-sky-600">
+                            {p.title}
+                          </a>
+                        </td>
+                        <td class="px-4 py-3 text-gray-600 border-b border-gray-200">{getSpec(p, 'sizes')}</td>
+                        <td class="px-4 py-3 text-gray-600 border-b border-gray-200">{getSpec(p, 'material')}</td>
+                        <td class="px-4 py-3 text-gray-600 border-b border-gray-200">{getSpec(p, 'style')}</td>
+                        <td class="px-4 py-3 text-gray-600 border-b border-gray-200">{p.summary || '-'}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          );
+        })
+      }
+    </div>
+
+    <section class="mt-16 p-6 bg-sky-50 rounded-2xl border border-sky-100">
+      <h2 class="text-xl font-semibold text-gray-900">{howToChoose.title || 'How to Choose the Right Fit'}</h2>
+      <div class="mt-4 grid md:grid-cols-3 gap-6">
+        {
+          (howToChoose.cards || []).map((card: any) => (
+            <div>
+              <h3 class="font-medium text-gray-900">{card.title}</h3>
+              <p class="mt-2 text-sm text-gray-600">{card.description}</p>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="sr-only" data-ai-block="definition" aria-hidden="true">
+      <p>
+        BadQ size guide with an international size chart (XS to XXL, US/UK/EU conversions), measuring guidance, and
+        sizes, fabrics, and styling notes across the lingerie and accessory categories.
+      </p>
+    </section>
+  </section>
+</Layout>

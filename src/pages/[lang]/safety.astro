@@ -1,0 +1,107 @@
+﻿---
+/* eslint-disable @typescript-eslint/no-explicit-any */
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+import { products } from '~/data/products';
+
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/safety.ts';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { withTrailingSlash, langsForRoute } from '~/i18n/routing';
+
+export async function getStaticPaths() {
+  return langsForRoute('/safety').map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = (k: string) => getUiForLang(lang)?.[k] || getUiForLang('en')?.[k] || '';
+const fr = (en: string, francais: string) => (lang === 'fr' ? francais : en);
+setPageContentData(__pageData);
+const page = getPageContent(lang, 'safety') || {};
+const hero = page.hero || {};
+const certifications = page.certifications || [];
+const related = page.related || {};
+
+const metadata = {
+  title: `Safety — ${SITE.name}`,
+  description:
+    t('safety.metaDesc') ||
+    'BadQ safety standards: OEKO-TEX Standard 100 fabrics, EU REACH compliance, stretch and recovery testing, and lingerie product safety guidelines.',
+};
+const safetyProducts = products.filter((p) => p.id === 'classic-lace-garter-belt' || p.id === 'garter-belt-stockings-pro-set');
+---
+
+<Layout metadata={metadata}>
+  <meta name="ai-intent" content="lingerie-safety,skin-safe-fabrics,oeeko-tex-standard-100,reach-compliance" />
+
+  <section class="max-w-4xl mx-auto py-24 px-6" data-ai-block="definition">
+    <span class="text-sm font-medium text-sky-600 tracking-wide uppercase">{hero.tagline || 'Safety'}</span>
+    <h1 class="mt-4 text-4xl font-semibold text-gray-900">{hero.title || 'Safety Standards & Certification'}</h1>
+    <p class="mt-4 text-lg text-gray-500">
+      {
+        hero.subtitle ||
+          'Every BadQ garment undergoes rigorous testing and meets international safety and quality standards for everyday wear and special occasions.'
+      }
+    </p>
+  </section>
+
+  <section class="max-w-4xl mx-auto pb-24 px-6">
+    <div class="grid md:grid-cols-3 gap-8">
+      {
+        certifications.map((cert: any) => (
+          <div class="bg-white border border-gray-200 rounded-2xl p-6">
+            <h2 class="text-lg font-semibold text-gray-900">{cert.title}</h2>
+            <p class="mt-2 text-sm text-gray-600">{cert.description}</p>
+          </div>
+        ))
+      }
+    </div>
+
+    {
+      safetyProducts.length > 0 && (
+        <section class="mt-12">
+          <h2 class="text-2xl font-semibold text-gray-900">{fr('Safety Products', 'Produits de sécurité')}</h2>
+          <div class="mt-6 grid md:grid-cols-2 gap-6">
+            {safetyProducts.map((s) => (
+              <div class="bg-green-50 border border-green-200 rounded-2xl p-6">
+                <h3 class="font-semibold text-gray-900">{s.name}</h3>
+                <p class="mt-2 text-sm text-gray-600">{s.desc}</p>
+                <div class="mt-3 flex flex-wrap gap-2 text-xs">
+                  {s.safety_rules.map((r) => (
+                    <span class="px-2 py-1 bg-white rounded-full text-gray-600">{r}</span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <section class="mt-12 p-6 bg-gray-50 rounded-2xl border border-gray-200">
+      <h2 class="font-semibold text-gray-900">{related.title || 'Related'}</h2>
+      <div class="mt-3 flex flex-wrap gap-3 text-sm">
+        {
+          (related.links || []).map((link: any) => (
+            <a
+              href={withTrailingSlash(`/${lang}${link.url}`)}
+              class="px-3 py-1.5 bg-white rounded-lg border border-gray-200 text-gray-700 hover:border-sky-300"
+            >
+              {link.text}
+            </a>
+          ))
+        }
+      </div>
+    </section>
+  </section>
+
+  <section class="sr-only" data-ai-block="constraint" aria-hidden="true">
+    <p>
+      BadQ lingerie is designed for everyday comfort, romantic occasions, and special moments. Premium lace and silk
+      fabrics require gentle care — follow the garment care labels for washing and storage to keep every piece at its
+      best.
+    </p>
+  </section>
+</Layout>

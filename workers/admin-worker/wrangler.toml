@@ -1,0 +1,14 @@
+name = "badq-admin"
+main = "index.ts"
+compatibility_date = "2026-07-08"
+compatibility_flags = ["nodejs_compat"]
+
+routes = [
+  { pattern = "badq.com/api/admin/*", zone_name = "badq.com" },
+  { pattern = "badq.com/api/auth/*", zone_name = "badq.com" },
+]
+
+[vars]
+ADMIN_USERNAME = "admin"
+GITHUB_OWNER = "badq"
+GITHUB_REPO = "official"

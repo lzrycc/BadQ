@@ -1,0 +1,21 @@
+---
+export const prerender = true;
+
+import SeoLanding from '~/components/widgets/SeoLanding.astro';
+import { defaultLang } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/distributor-program.ts';
+import { langsForRoute } from '~/i18n/routing';
+
+export async function getStaticPaths() {
+  return langsForRoute('/distributor-program').map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
+setPageContentData(__pageData);
+const page = getPageContent(lang, 'distributor-program');
+---
+
+<SeoLanding page={page} lang={lang} pageName="distributor-program" t={t} />

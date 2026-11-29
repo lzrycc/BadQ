@@ -1,0 +1,106 @@
+meta:
+  title: Warranty — Sexy Lingerie | {SITE}
+  description: BadQ quality guarantee and after-sales support for sexy lingerie and accessories. Our quality commitment for partners and customers.
+  keywords:
+    - lingerie guarantee
+    - lingerie quality guarantee
+    - lingerie returns
+    - after-sales support
+label: Warranty
+headline: BadQ Quality Guarantee
+subtitle: BadQ stands behind the quality of every piece we manufacture. This Quality Guarantee sets forth the terms and coverage for your BadQ product.
+seo:
+  headline: BadQ Quality Guarantee — Lingerie Warranty | BadQ
+  description: BadQ offers a quality guarantee covering fabric, seams, and hardware defects in every piece. Also covering clasps, straps, and factory-installed components. Full terms and conditions for the BadQ lingerie guarantee.
+  datePublished: '2024-01-01'
+  dateModified: '2026-11-18'
+body: |
+  <p class="text-lg text-gray-600 dark:text-gray-400 mb-8">
+    This Quality Guarantee applies to new BadQ branded products purchased directly from BadQ or from an authorized BadQ dealer or retailer. The effective date is the verifiable date of original retail purchase.
+  </p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 mb-10">
+    <h2 class="text-xl font-bold mb-3">Guarantee Coverage & Duration</h2>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 Year</h3>
+        <p class="text-sm text-gray-600 mt-1">Fabric integrity (lace, mesh, silk, satin)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 Year</h3>
+        <p class="text-sm text-gray-600 mt-1">Stitching and seam construction</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 Year</h3>
+        <p class="text-sm text-gray-600 mt-1">Hardware functionality (clasps, hooks, sliders)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 Year</h3>
+        <p class="text-sm text-gray-600 mt-1">Elastic and adjustable strap function</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">90 Days</h3>
+        <p class="text-sm text-gray-600 mt-1">Factory-included accessories and care items</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-amber-700 dark:text-amber-400">90 Days*</h3>
+        <p class="text-sm text-gray-600 mt-1">Commercial, wholesale, or resale use — all components</p>
+      </div>
+    </div>
+    <p class="text-xs text-gray-500 mt-4">*Commercial, wholesale, retail, or promotional use reduces the guarantee to 90 days. Alteration or modification of the garment voids the guarantee entirely.</p>
+  </div>
+
+  <h2>What Is Covered</h2>
+  <h3>Fabric Integrity (1 Year)</h3>
+  <p>BadQ warrants the principal fabrics against manufacturing defects including fabric flaws, runs, and weaving defects that compromise the appearance or integrity of the piece. This applies to all fabrics used in manufacture, including lace, mesh, silk, and satin.</p>
+
+  <h3>Stitching and Seam Construction (1 Year)</h3>
+  <p>The seams and stitching of every piece, where joined during manufacture, are warranted against manufacturing defects that result in seam failure, unravelling, or separation under normal wear and care.</p>
+
+  <h3>Hardware Functionality (1 Year)</h3>
+  <p>Clasps, hooks, eyelets, and sliders originally installed by BadQ are warranted against manufacturing defects in materials or workmanship that prevent them from functioning as designed.</p>
+
+  <h3>Elastic and Adjustable Straps (1 Year)</h3>
+  <p>Elastic components and adjustable straps are warranted against defects that cause loss of elasticity or failure of adjustment mechanisms within the guarantee period under normal wear and care.</p>
+
+  <h3>Factory-Included Accessories (90 Days)</h3>
+  <p>Accessories and care items manufactured by BadQ and originally included with your purchase are warranted against defects in material and workmanship for 90 days. This excludes third-party items, which are covered only by their respective manufacturer warranties.</p>
+
+  <h2>What Is Not Covered</h2>
+  <ul>
+    <li>Cosmetic variations inherent to natural fabrics, including subtle color and texture differences</li>
+    <li>Snags, tears, rips, or other physical damage from wear, washing, or handling</li>
+    <li>Damage from improper washing, bleaching, ironing, tumble drying, or dry cleaning against care instructions</li>
+    <li>Fading or color change from sunlight, washing, or normal wear</li>
+    <li>Damage from contact with perfumes, lotions, oils, or chemicals</li>
+    <li>Damage from negligence, improper use, abuse, accident, or normal wear and tear</li>
+    <li>Loss of elasticity from stretching beyond intended use or improper storage</li>
+    <li>Sizing issues where the published size chart was not followed</li>
+    <li>Third-party accessories or components (covered by their respective manufacturers)</li>
+    <li>Pieces that have been altered, modified, or repaired by third parties</li>
+  </ul>
+
+  <h2>Manufacturer's Obligation & Remedy</h2>
+  <p>BadQ's sole and exclusive obligation is the repair or replacement, at BadQ's option, of any piece determined to be defective in materials or workmanship and covered under this guarantee. Replacements are provided by BadQ or its designated authorized partners. Replaced pieces are warranted only for the unexpired portion of the original guarantee period.</p>
+
+  <h2>Conditions of Guarantee</h2>
+  <ul>
+    <li><strong>Proof of Purchase:</strong> A valid order number or receipt must be provided with any claim.</li>
+    <li><strong>Proper Care:</strong> The piece must be cared for in accordance with BadQ's published care instructions.</li>
+    <li><strong>Cooperation:</strong> The purchaser must fully and promptly cooperate with BadQ in all matters pertaining to guarantee claims.</li>
+    <li><strong>Original Purchaser:</strong> This guarantee is extended exclusively to the original end-user purchaser and is not transferable.</li>
+  </ul>
+
+  <h2>Commercial Use</h2>
+  <p>If the product is purchased for commercial, wholesale, retail, promotional, or any purpose other than personal use, the guarantee period for all components is reduced to ninety (90) days from the original date of purchase. Alteration or modification of the garment immediately and irrevocably voids the guarantee entirely.</p>
+
+  <h2>How to Make a Claim</h2>
+  <p>Contact BadQ or your authorized dealer with proof of purchase and a detailed description of the issue, including photographs where possible. BadQ will review the claim and provide instructions for return or replacement.</p>
+  <p>For guarantee service inquiries, please contact us through our <a href="/contact/" class="text-sky-600 underline">contact page</a> with your order number and product details.</p>
+
+  <h2>Third-Party Items</h2>
+  <p>Accessories or components manufactured by third parties (even if included by BadQ) are covered exclusively by any warranty offered by their respective manufacturer. BadQ expressly disclaims any warranty responsibility for such third-party items.</p>
+
+  <p class="text-sm text-gray-500 mt-8 border-t border-gray-200 dark:border-gray-800 pt-6">
+    This guarantee statement is a summary of the complete BadQ Quality Guarantee. The full legal guarantee document governs all terms and conditions. Specifications subject to change without notice. BadQ is a brand operated by BadQ LLC.
+  </p>
