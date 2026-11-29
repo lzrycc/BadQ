@@ -23,15 +23,29 @@ const metadata = {
   ignoreTitleTemplate: true,
 };
 
-const categories: { key: ProductRecord['category']; label: string; desc: string }[] = [
-  { key: 'lingerie', label: t('techspecs.lingerie'), desc: t('techspecs.supDesc') },
-  { key: 'ACCESSORY', label: t('techspecs.accessories'), desc: t('techspecs.accessoriesDesc') },
+const CATEGORY_ORDER: ProductRecord['category'][] = [
+  'lingerie-sets',
+  'babydolls-slips',
+  'teddies-bodysuits',
+  'silk-nightwear',
+  'garters-hosiery',
+  'bodystockings',
+  'accessories',
 ];
 
-const catProducts = categories.map((cat) => ({
-  ...cat,
-  items: products.filter((p) => p.category === cat.key),
-}));
+const CATEGORY_DESC: Partial<Record<ProductRecord['category'], string>> = {
+  'lingerie-sets': 'techspecs.supDesc',
+  accessories: 'techspecs.accessoriesDesc',
+};
+
+const specLabel = (key: string) => key.replace(/_/g, ' ').replace(/^\w/, (c) => c.toUpperCase());
+
+const catProducts = CATEGORY_ORDER.map((key) => ({
+  key,
+  label: t(`home.category.${key}`),
+  desc: CATEGORY_DESC[key] ? t(CATEGORY_DESC[key] as string) : '',
+  items: products.filter((p) => p.category === key),
+})).filter((c) => c.items.length > 0);
 ---
 
 <Layout metadata={metadata}>
@@ -52,54 +66,27 @@ const catProducts = categories.map((cat) => ({
     </section>
 
     {
-      catProducts
-        .filter((c) => c.items.length > 0)
-        .map((cat) => (
-          <section class="mb-14">
-            <h2 class="text-2xl font-bold text-gray-900 dark:text-slate-100 mb-2">{cat.label}</h2>
-            <p class="text-gray-500 dark:text-slate-400 mb-5 text-sm">{cat.desc}</p>
-            <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-slate-700">
-              <table class="w-full text-sm">
-                <thead class="bg-gray-50 dark:bg-slate-800 text-left text-gray-600 dark:text-slate-300">
-                  <tr>
-                    <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramLength')}</th>
-                    <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramBeam')}</th>
-                    <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramWeight')}</th>
-                    <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramMaxLoad')}</th>
-                    <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramCapacity')}</th>
-                    {cat.key !== 'lingerie' && (
-                      <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramMaxEngine')}</th>
-                    )}
-                    <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramMaterial')}</th>
-                    <th class="px-4 py-3 font-semibold whitespace-nowrap">{t('techspecs.paramWarranty')}</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-gray-200 dark:divide-slate-700">
-                  {cat.items.map((p) => (
-                    <tr class="hover:bg-gray-50 dark:hover:bg-slate-800/50">
-                      <td class="px-4 py-3 font-medium text-gray-900 dark:text-slate-100">
-                        {p.ai_specs.length || '—'}
-                      </td>
-                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">
-                        {p.ai_specs.beam || p.ai_specs.width || '—'}
-                      </td>
-                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.weight || '—'}</td>
-                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.max_load || '—'}</td>
-                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.capacity || '—'}</td>
-                      {cat.key !== 'lingerie' && (
-                        <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.max_engine || '—'}</td>
-                      )}
-                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">
-                        {p.ai_specs.hull || p.ai_specs.tubes || p.ai_specs.material || '—'}
-                      </td>
-                      <td class="px-4 py-3 text-gray-500 dark:text-slate-400">{p.ai_specs.warranty || '—'}</td>
-                    </tr>
+      catProducts.map((cat) => (
+        <section class="mb-14">
+          <h2 class="text-2xl font-bold text-gray-900 dark:text-slate-100 mb-2">{cat.label}</h2>
+          {cat.desc && <p class="text-gray-500 dark:text-slate-400 mb-5 text-sm">{cat.desc}</p>}
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {cat.items.map((p) => (
+              <div class="p-5 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800">
+                <h3 class="font-semibold text-gray-900 dark:text-slate-100">{p.name}</h3>
+                <dl class="mt-3 space-y-1.5 text-sm">
+                  {Object.entries(p.ai_specs).map(([k, v]) => (
+                    <div class="flex gap-3">
+                      <dt class="text-gray-500 dark:text-slate-400 min-w-28 shrink-0">{specLabel(k)}</dt>
+                      <dd class="text-gray-900 dark:text-slate-100">{v}</dd>
+                    </div>
                   ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
-        ))
+                </dl>
+              </div>
+            ))}
+          </div>
+        </section>
+      ))
     }
 
     <section class="mb-14">

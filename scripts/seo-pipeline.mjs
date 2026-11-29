@@ -8,7 +8,7 @@ const OUT = join(__dirname, '..', 'output');
 const SAMPLE_DATA = [
   {
     query: 'sexy lingerie set for women',
-    page: '/products/leviathan-wave-strappy-set',
+    page: '/products/midnight-ruffle-strappy-set',
     impressions: 340,
     clicks: 6,
     ctr: 0.0176,
@@ -16,7 +16,7 @@ const SAMPLE_DATA = [
   },
   {
     query: 'sheer babydoll for special occasions',
-    page: '/products/tropical-breeze-sheer-babydoll',
+    page: '/products/soft-breeze-sheer-babydoll',
     impressions: 280,
     clicks: 4,
     ctr: 0.0143,
@@ -48,7 +48,7 @@ const SAMPLE_DATA = [
   },
   {
     query: 'strappy teddy lingerie',
-    page: '/products/rheo-adjustable-strappy-teddy',
+    page: '/products/flex-adjustable-strappy-teddy',
     impressions: 145,
     clicks: 2,
     ctr: 0.0138,
@@ -64,7 +64,7 @@ const SAMPLE_DATA = [
   },
   {
     query: 'blue lace lingerie set',
-    page: '/products/ocean-pulse-blue-lace-set',
+    page: '/products/sky-pulse-blue-lace-set',
     impressions: 230,
     clicks: 5,
     ctr: 0.0217,
