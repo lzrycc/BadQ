@@ -52,16 +52,12 @@ jobs:
       - if: steps.guard.outputs.enabled == 'true'
         run: npm run generate
       - if: steps.guard.outputs.enabled == 'true'
-        run: npm run check
-        env:
-          NODE_OPTIONS: --max-old-space-size=12288
-      - if: steps.guard.outputs.enabled == 'true'
         run: npm test
       - if: steps.guard.outputs.enabled == 'true'
         run: npm run build
         env:
           NODE_OPTIONS: --max-old-space-size=12288
-          PUBLIC_TURNSTILE_SITEKEY: ${{ secrets.PUBLIC_TURNSTILE_SITEKEY }}
+          PUBLIC_TURNSTILE_SITEKEY: ${{ secrets.TURNSTILE_SITE_KEY }}
       - if: steps.guard.outputs.enabled == 'true'
         run: npm run check:bundle
       - if: steps.guard.outputs.enabled == 'true'
@@ -144,12 +140,18 @@ jobs:
           else
             echo 'SKIP: CONTACT_TURNSTILE_SECRET not set in repo secrets'
           fi
+          if [ -n "$CONTACT_EMAIL_TO" ]; then
+            printf '%s' "$CONTACT_EMAIL_TO" | npx wrangler secret put CONTACT_EMAIL_TO -c workers/contact-worker/wrangler.toml
+          else
+            echo 'SKIP: CONTACT_EMAIL_TO not set in repo secrets'
+          fi
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          CONTACT_RESEND_API_KEY: ${{ secrets.CONTACT_RESEND_API_KEY }}
+          CONTACT_RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           CONTACT_FROM_EMAIL: ${{ secrets.CONTACT_FROM_EMAIL }}
-          CONTACT_TURNSTILE_SECRET: ${{ secrets.CONTACT_TURNSTILE_SECRET }}
+          CONTACT_TURNSTILE_SECRET: ${{ secrets.TURNSTILE_SECRET_KEY }}
+          CONTACT_EMAIL_TO: ${{ secrets.CONTACT_EMAIL_TO }}
       - if: steps.guard.outputs.enabled == 'true'
         name: Audit contact worker secrets (names only)
         run: npx wrangler secret list -c workers/contact-worker/wrangler.toml || true

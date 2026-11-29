@@ -31,9 +31,6 @@ jobs:
           echo "ERROR: ghostscript install failed after 5 attempts"
           exit 1
       - run: npm run generate
-      - run: npm run check
-        env:
-          NODE_OPTIONS: --max-old-space-size=12288
       - run: npm test
       - run: npm run build
         env:

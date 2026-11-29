@@ -14,7 +14,7 @@ import { withTrailingSlash } from '~/i18n/routing';
 const lang = 'en';
 const t = (k: string) => getUiForLang(lang)?.[k] || getUiForLang('en')?.[k] || '';
 const __lt = __landing[lang] || {};
-const fr = (en: string, francais: string) => __lt[en] || en;
+const fr = (en: string, _francais: string) => __lt[en] || en;
 setPageContentData(__pageData);
 const page = getPageContent(lang, 'badq-story') || {};
 const hero = page.hero || {};

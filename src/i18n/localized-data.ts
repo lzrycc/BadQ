@@ -34,7 +34,7 @@ import { faqsLv } from '~/data/faq.lv';
 import { faqsEt } from '~/data/faq.et';
 import { faqsTl } from '~/data/faq.tl';
 
-export function getGuidesForLang(lang: string | undefined): GuideRecord[] {
+export function getGuidesForLang(_lang: string | undefined): GuideRecord[] {
   return guides;
 }
 
