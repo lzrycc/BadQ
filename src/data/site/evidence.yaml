@@ -179,10 +179,12 @@ test_results:
     detail: Straps, hooks, seams, elastics
 
 spec_sheets:
-  - name: lingerie Series
-    href: /lingerie/
-  - name: Garter Belt Sets & Accessories
-    href: /accessory/
+  - name: Lingerie Sets
+    href: /lingerie-sets/
+  - name: Garter Belts & Hosiery
+    href: /garters-hosiery/
+  - name: Accessories & Care
+    href: /accessories/
 
 deployment_photos:
   - image: https://assets.badq.com/images/badq/hero/hero-5.webp

@@ -17,15 +17,40 @@ const isDefault = locale === 'en';
 const file = siteFileForLocale('src/data/site/categories.yaml', locale);
 
 const defaultData: Record<string, { name: string; image: string; gradient: string }> = {
-  lingerie: {
+  'lingerie-sets': {
     name: 'Lingerie Sets',
-    image: 'https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp',
+    image: 'https://assets.badq.com/images/badq/products/lingerie-series/medusa-glow-sheer-lace-set-1-1200w.webp',
+    gradient: 'from-rose-400 to-red-500',
+  },
+  'babydolls-slips': {
+    name: 'Babydolls & Slips',
+    image: 'https://assets.badq.com/images/badq/products/lingerie-series/tropical-breeze-sheer-babydoll-1-1200w.webp',
+    gradient: 'from-pink-400 to-rose-500',
+  },
+  'teddies-bodysuits': {
+    name: 'Teddies & Bodysuits',
+    image: 'https://assets.badq.com/images/badq/products/lingerie-series/flowing-lotus-lace-bodysuit-1-1200w.webp',
+    gradient: 'from-violet-400 to-purple-500',
+  },
+  'silk-nightwear': {
+    name: 'Silk Nightwear',
+    image: 'https://assets.badq.com/images/badq/products/lingerie-series/dark-turquoise-silk-nightdress-1-1200w.webp',
     gradient: 'from-sky-400 to-blue-500',
   },
-  ACCESSORY: {
-    name: 'Accessories',
-    image: 'https://assets.badq.com/images/badq/categories/badq-accessories-category.webp',
-    gradient: 'from-violet-400 to-purple-500',
+  'garters-hosiery': {
+    name: 'Garter Belts & Hosiery',
+    image: 'https://assets.badq.com/images/badq/products/badq-classic-lace-garter-belt.webp',
+    gradient: 'from-fuchsia-400 to-pink-500',
+  },
+  bodystockings: {
+    name: 'Bodystockings',
+    image: 'https://assets.badq.com/images/badq/products/lingerie-series/open-fishnet-bodystocking-1-1200w.webp',
+    gradient: 'from-slate-500 to-gray-700',
+  },
+  accessories: {
+    name: 'Accessories & Care',
+    image: 'https://assets.badq.com/images/badq/products/badq-electric-pump.webp',
+    gradient: 'from-amber-400 to-orange-500',
   },
 };
 
@@ -91,7 +116,7 @@ const keys = Object.keys(defaultData);
       </div>
     </div>
     <p class="mt-1 text-sm text-gray-500">
-      Images and gradients for the 6 product category cards on the homepage. File: <code class="font-mono">{file}</code>
+      Images and gradients for the 7 product category cards on the homepage. File: <code class="font-mono">{file}</code>
       {!isDefault && <span class="text-amber-600 dark:text-amber-400"> — locale override</span>}
     </p>
   </div>
@@ -216,7 +241,15 @@ const keys = Object.keys(defaultData);
         saveBtn.textContent = 'Saving...';
         publishBtn.disabled = true;
         const fd = new FormData(form);
-        const keys = ['lingerie', 'ACCESSORY'];
+        const keys = [
+          'lingerie-sets',
+          'babydolls-slips',
+          'teddies-bodysuits',
+          'silk-nightwear',
+          'garters-hosiery',
+          'bodystockings',
+          'accessories',
+        ];
         const data = {};
         for (const key of keys) {
           data[key] = {

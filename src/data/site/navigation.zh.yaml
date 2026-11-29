@@ -3,10 +3,22 @@ header:
   links:
     - text: Products
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Lingerie Sets
+          href: /lingerie-sets/
+        - text: Babydolls & Slips
+          href: /babydolls-slips/
+        - text: Teddies & Bodysuits
+          href: /teddies-bodysuits/
+        - text: Silk Nightwear
+          href: /silk-nightwear/
+        - text: Garter Belts & Hosiery
+          href: /garters-hosiery/
+        - text: Bodystockings
+          href: /bodystockings/
+        - text: Accessories & Care
+          href: /accessories/
+        - text: View All
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -35,10 +47,22 @@ footer:
   links:
     - title: Products
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Lingerie Sets
+          href: /lingerie-sets/
+        - text: Babydolls & Slips
+          href: /babydolls-slips/
+        - text: Teddies & Bodysuits
+          href: /teddies-bodysuits/
+        - text: Silk Nightwear
+          href: /silk-nightwear/
+        - text: Garter Belts & Hosiery
+          href: /garters-hosiery/
+        - text: Bodystockings
+          href: /bodystockings/
+        - text: Accessories & Care
+          href: /accessories/
+        - text: View All
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

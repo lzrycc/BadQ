@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: المنتجات
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: أطقم ملابس داخلية
+          href: /lingerie-sets/
+        - text: بيبي دول وقمصان نوم
+          href: /babydolls-slips/
+        - text: تيدي وبودي
+          href: /teddies-bodysuits/
+        - text: ملابس نوم حريرية
+          href: /silk-nightwear/
+        - text: أحزمة الأربطة والجوارب
+          href: /garters-hosiery/
+        - text: ملابس الجسم
+          href: /bodystockings/
+        - text: الإكسسوارات والعناية
+          href: /accessories/
+        - text: عرض الكل
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: المنتجات
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: أطقم ملابس داخلية
+          href: /lingerie-sets/
+        - text: بيبي دول وقمصان نوم
+          href: /babydolls-slips/
+        - text: تيدي وبودي
+          href: /teddies-bodysuits/
+        - text: ملابس نوم حريرية
+          href: /silk-nightwear/
+        - text: أحزمة الأربطة والجوارب
+          href: /garters-hosiery/
+        - text: ملابس الجسم
+          href: /bodystockings/
+        - text: الإكسسوارات والعناية
+          href: /accessories/
+        - text: عرض الكل
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

@@ -3,10 +3,22 @@ header:
   links:
     - text: Продукти
       links:
-        - text: lingerie дъски
-          href: /lingerie/
-        - text: Аксесоари
-          href: /accessory/
+        - text: Комплекти бельо
+          href: /lingerie-sets/
+        - text: Бебидола и нощници
+          href: /babydolls-slips/
+        - text: Теди и бодита
+          href: /teddies-bodysuits/
+        - text: Копринено нощно бельо
+          href: /silk-nightwear/
+        - text: Пояси за чорапи и чорапи
+          href: /garters-hosiery/
+        - text: Бодистокинги
+          href: /bodystockings/
+        - text: Аксесоари и грижа
+          href: /accessories/
+        - text: Вижте всички
+          href: /products/
     - text: Разгледайте BadQ
       links:
         - text: Защо BadQ
@@ -35,10 +47,22 @@ footer:
   links:
     - title: Продукти
       links:
-        - text: lingerie дъски
-          href: /lingerie/
-        - text: Аксесоари
-          href: /accessory/
+        - text: Комплекти бельо
+          href: /lingerie-sets/
+        - text: Бебидола и нощници
+          href: /babydolls-slips/
+        - text: Теди и бодита
+          href: /teddies-bodysuits/
+        - text: Копринено нощно бельо
+          href: /silk-nightwear/
+        - text: Пояси за чорапи и чорапи
+          href: /garters-hosiery/
+        - text: Бодистокинги
+          href: /bodystockings/
+        - text: Аксесоари и грижа
+          href: /accessories/
+        - text: Вижте всички
+          href: /products/
     - title: Разгледайте BadQ
       links:
         - text: Защо BadQ

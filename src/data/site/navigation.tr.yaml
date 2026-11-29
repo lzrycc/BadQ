@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: Ürünler
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: İç giyim takımları
+          href: /lingerie-sets/
+        - text: Babydoll & Gecelik
+          href: /babydolls-slips/
+        - text: Teddy & Body
+          href: /teddies-bodysuits/
+        - text: İpek Gecelik
+          href: /silk-nightwear/
+        - text: Jartiyer & Çorap
+          href: /garters-hosiery/
+        - text: Bodystocking
+          href: /bodystockings/
+        - text: Aksesuar & Bakım
+          href: /accessories/
+        - text: Tümünü Görüntüle
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: Ürünler
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: İç giyim takımları
+          href: /lingerie-sets/
+        - text: Babydoll & Gecelik
+          href: /babydolls-slips/
+        - text: Teddy & Body
+          href: /teddies-bodysuits/
+        - text: İpek Gecelik
+          href: /silk-nightwear/
+        - text: Jartiyer & Çorap
+          href: /garters-hosiery/
+        - text: Bodystocking
+          href: /bodystockings/
+        - text: Aksesuar & Bakım
+          href: /accessories/
+        - text: Tümünü Görüntüle
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

@@ -30,8 +30,6 @@ if (!activeCategory) {
 }
 
 const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || getUiForLang('en')?.[key] || '';
-const categoryKey = (cat: string) =>
-  ({ INFLATABLE: 'lingerie sets', lingerie: 'lingerie sets', ACCESSORY: 'accessories' })[cat] || cat.toLowerCase();
 const catName = t('home.category.' + (activeCategory || '')) || urlSlug || '';
 
 const localizedProducts = getLocalizedProducts(lang!);
@@ -51,7 +49,11 @@ const rawVisuals = ((
 const yamlVisuals = Object.fromEntries(rawVisuals.map((v) => [v.id, v.image]).filter(([, img]) => img));
 const productVisuals: Record<string, string> = { ...defaultVisuals, ...yamlVisuals };
 
-const categories = [...new Set(localizedProducts.map((p) => p.category))];
+const categories = [...new Set(localizedProducts.map((p) => p.category))].sort(
+  (a, b) =>
+    Object.keys(CATEGORY_SLUG_TO_URL).indexOf(a.toLowerCase()) -
+    Object.keys(CATEGORY_SLUG_TO_URL).indexOf(b.toLowerCase())
+);
 
 const metadata: MetaData = {
   title: `${catName} — ${SITE.name}`,
@@ -97,7 +99,7 @@ const metadata: MetaData = {
                     : 'bg-white border-gray-200 text-gray-600 hover:bg-gray-50',
                 ]}
               >
-                {t('home.category.' + categoryKey(cat)) || cat}(
+                {t('home.category.' + cat.toLowerCase()) || cat} (
                 {localizedProducts.filter((p) => p.category === cat).length})
               </a>
             );
@@ -131,7 +133,7 @@ const metadata: MetaData = {
                   />
                 ) : (
                   <div class="flex items-center justify-center h-full text-gray-400 text-sm">
-                    {t('home.category.' + categoryKey(p.category)) || p.category}
+                    {t('home.category.' + p.category.toLowerCase()) || p.category}
                   </div>
                 )}
               </a>

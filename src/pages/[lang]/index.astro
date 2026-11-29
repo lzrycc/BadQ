@@ -17,8 +17,8 @@ import { getUiForLang } from '~/i18n/generated/ui-all';
 import { getPageContent, setPageContentData } from '~/i18n/page-content';
 import __pageData from '~/i18n/generated/pages/home.ts';
 import productVisualsData from '~/data/site/product-visuals.yaml';
+import categoriesData from '~/data/site/categories.yaml';
 import { pageContentData } from '~/i18n/generated/data';
-import { supScenarios } from '~/data/sup-scenarios';
 import { localizeHref, langsForRoute } from '~/i18n/routing';
 
 export async function getStaticPaths() {
@@ -154,18 +154,19 @@ const faqItems = defaultFaqItems;
 const faqLd = faqItems.map((f: { q: string; a: string }) => ({ question: f.q, answer: f.a }));
 const faqCategories = [{ id: 'lingerie', label: t('faq.tab.lingerie') || 'Lingerie Sets' }];
 
-const catalogCategories = [
-  {
-    key: 'lingerie',
-    label: t('home.catalog.lingerie') || 'Lingerie Sets',
-    desc: t('home.catalog.lingerie.desc') || 'Lace sets, silk nightwear, bodysuits, and bold statement pieces.',
-  },
-  {
-    key: 'ACCESSORY',
-    label: t('home.catalog.accessory') || 'Accessories',
-    desc: t('home.catalog.accessory.desc') || 'Care kits, garter belts, stockings, and storage essentials.',
-  },
+const catalogCategoryKeys = [
+  'lingerie-sets',
+  'babydolls-slips',
+  'teddies-bodysuits',
+  'silk-nightwear',
+  'garters-hosiery',
+  'bodystockings',
+  'accessories',
 ];
+const catalogCategories = catalogCategoryKeys.map((key) => ({
+  key,
+  label: t('home.category.' + key) || key.replace(/-/g, ' '),
+}));
 const groupedProducts: Record<string, typeof products> = {};
 for (const cat of catalogCategories) {
   groupedProducts[cat.key] = products
@@ -174,6 +175,37 @@ for (const cat of catalogCategories) {
     .map((p) => localizeProduct(p, lang || defaultLang));
 }
 const localizedProducts = products.map((p) => localizeProduct(p, lang || defaultLang));
+
+interface CategoryCard {
+  slug: string;
+  name: string;
+  image: string;
+}
+const categoryCards: CategoryCard[] = catalogCategoryKeys
+  .map((slug) => {
+    const entry = (categoriesData as Record<string, { name: string; image: string }>)[slug];
+    return entry ? { slug, name: t('home.category.' + slug) || entry.name, image: entry.image } : null;
+  })
+  .filter((c): c is CategoryCard => c !== null);
+
+const moodCards = [
+  {
+    slug: 'romance-honeymoon',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp',
+  },
+  {
+    slug: 'bold-provocative',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp',
+  },
+  {
+    slug: 'everyday-comfort',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/dolphin-wave-silk-chemise-1-1200w.webp',
+  },
+  {
+    slug: 'exotic-prints',
+    img: 'https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp',
+  },
+].map((m) => ({ ...m, label: t('home.series.' + m.slug) || m.slug.replace(/-/g, ' ') }));
 ---
 
 <Layout metadata={metadata}>
@@ -181,7 +213,7 @@ const localizedProducts = products.map((p) => localizeProduct(p, lang || default
     name="ai-intent"
     content="sexy-lingerie-sets,sheer-lingerie,lace-lingerie,silk-nightwear,bodystockings,garter-belts,plus-size-lingerie,lingerie-wholesale"
   />
-  <meta name="last-modified" content="2026-09-18" />
+  <meta name="last-modified" content="2026-11-29" />
   <meta name="X-Robots-Tag" content="index, follow" />
 
   <!-- AI Semantic Blocks -->
@@ -262,7 +294,7 @@ const localizedProducts = products.map((p) => localizeProduct(p, lang || default
           />
           <p
             class="mt-5 text-2xl md:text-4xl font-bold tracking-tight text-white/90"
-            set:html={page.hero?.slogan || 'Go Farther. Ride Stronger.'}
+            set:html={page.hero?.slogan || 'My Bad. Queen’s Beauty.'}
           />
           <p
             class="mt-6 text-lg md:text-xl text-white/70 max-w-2xl text-pretty leading-relaxed"
@@ -282,7 +314,7 @@ const localizedProducts = products.map((p) => localizeProduct(p, lang || default
                   </a>
                 ) : (
                   <a
-                    href={lh(act.href || '/lingerie')}
+                    href={lh(act.href || '/lingerie-sets')}
                     class="inline-flex items-center gap-2 px-8 py-4 border border-white/20 text-white/80 font-medium rounded-full hover:bg-white/10 hover:text-white transition-all backdrop-blur-sm"
                   >
                     {act.text || 'Explore Lingerie Sets'}
@@ -301,7 +333,7 @@ const localizedProducts = products.map((p) => localizeProduct(p, lang || default
                     <span class="text-lg">→</span>
                   </a>
                   <a
-                    href={lh('/lingerie')}
+                    href={lh('/lingerie-sets')}
                     class="inline-flex items-center gap-2 px-8 py-4 border border-white/20 text-white/80 font-medium rounded-full hover:bg-white/10 hover:text-white transition-all backdrop-blur-sm"
                   >
                     {t('home.preview.title') || 'Explore Lingerie Sets'}
@@ -368,46 +400,45 @@ const localizedProducts = products.map((p) => localizeProduct(p, lang || default
     ) : null
   }
 
-  <!-- lingerie Usage Scenarios -->
+  <!-- Shop by Category -->
   <section class="relative py-28 md:py-36 px-6 bg-white">
     <div class="max-w-6xl mx-auto">
       <div class="text-center max-w-3xl mx-auto mb-16 reveal">
         <span class="inline-flex items-center gap-2 text-xs font-medium tracking-[0.25em] uppercase text-primary mb-4">
           <span class="w-8 h-px bg-primary"></span>
-          {t('home.scenarios.tagline') || 'Usage Scenarios'}
+          {t('home.categorySection.tagline') || 'Shop by Category'}
         </span>
         <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-secondary">
-          {t('home.scenarios.title') || 'How Will You Wear Yours?'}
+          {t('home.categorySection.title') || 'Browse the Full Collection'}
         </h2>
         <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
           {
-            t('home.scenarios.desc') ||
-              'From slow Sunday mornings to unforgettable nights — find the piece that fits your mood.'
+            t('home.categorySection.desc') ||
+              'Seven categories, one standard — premium fabrics and hand-inspected quality in every piece.'
           }
         </p>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
         {
-          supScenarios.map((scenario) => (
+          categoryCards.map((cat) => (
             <a
-              href={lh(scenario.href)}
+              href={lh('/' + cat.slug)}
               class="group bg-[#F8FAFB] rounded-3xl overflow-hidden border border-gray-200 hover:border-primary/30 hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
             >
               <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-cyan-50 overflow-hidden">
                 <img
-                  src={scenario.photos[0].src}
-                  alt={scenario.photos[0].alt}
+                  src={cat.image}
+                  alt={cat.name}
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
                 />
               </div>
               <div class="p-6">
                 <h3 class="text-lg font-bold text-secondary group-hover:text-primary transition-colors">
-                  {scenario.title}
+                  {cat.name}
                 </h3>
-                <p class="mt-2 text-sm text-gray-500 leading-relaxed">{scenario.short}</p>
                 <span class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary group-hover:gap-2 transition-all">
-                  {t('home.scenarios.cta') || 'Explore'} →
+                  {t('home.scenarios.cta') || 'Shop Now'} →
                 </span>
               </div>
             </a>
@@ -584,7 +615,7 @@ const localizedProducts = products.map((p) => localizeProduct(p, lang || default
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         <a
-          href={lh('/lingerie')}
+          href={lh('/lingerie-sets')}
           class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
         >
           <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-cyan-50 flex items-center justify-center p-8">
@@ -614,12 +645,12 @@ const localizedProducts = products.map((p) => localizeProduct(p, lang || default
           </div>
         </a>
         <a
-          href={lh('/accessory')}
+          href={lh('/accessories')}
           class="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
         >
           <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-gray-50 flex items-center justify-center p-8">
             <div
-              class="w-full h-full bg-[url('https://assets.badq.com/images/badq/categories/badq-accessories-category.webp')] bg-contain bg-center bg-no-repeat group-hover:scale-105 transition-transform duration-700"
+              class="w-full h-full bg-[url('https://assets.badq.com/images/badq/products/badq-electric-pump.webp')] bg-contain bg-center bg-no-repeat group-hover:scale-105 transition-transform duration-700"
             >
             </div>
           </div>
@@ -633,7 +664,7 @@ const localizedProducts = products.map((p) => localizeProduct(p, lang || default
             <p class="mt-3 text-gray-500 text-sm leading-relaxed">
               {
                 t('home.products.accessories.desc') ||
-                  'Garter belts, stockings, and care essentials that complete every look.'
+                  'Care kits and storage essentials that keep every piece beautiful.'
               }
             </p>
             <span
@@ -887,87 +918,39 @@ const localizedProducts = products.map((p) => localizeProduct(p, lang || default
 
   <JsonLd type="FAQPage" faqs={faqLd} />
 
-  <!-- Our Boards -->
+  <!-- Shop by Mood -->
   <section id="products" class="max-w-6xl mx-auto py-12 px-6">
     <div class="text-center max-w-3xl mx-auto mb-16">
       <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase"
-        >{t('home.products.tagline') || 'Our Collections'}</span
+        >{t('home.moodSection.tagline') || 'Shop by Mood'}</span
       >
-      <h2 class="mt-4 text-4xl font-bold text-gray-900">{t('home.products.title') || 'Performance Meets Freedom'}</h2>
+      <h2 class="mt-4 text-4xl font-bold text-gray-900">
+        {t('home.moodSection.title') || 'Find the Set That Fits Your Mood'}
+      </h2>
       <p class="mt-4 text-lg text-gray-500">
         {
-          t('home.products.subtitle') ||
-            'Every BadQ piece is crafted to feel as good as it looks — built to perform, designed to inspire.'
+          t('home.moodSection.desc') ||
+            'From everyday comfort to bold statement nights — pick a mood, we have the set.'
         }
       </p>
     </div>
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
       {
-        [
-          {
-            id: 'all-around',
-            label: t('home.boards.allAround') || 'Everyday Lace',
-            desc: t('home.boards.allAround.desc') || 'Everyday lace essentials for every woman.',
-            img: 'https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp',
-          },
-          {
-            id: 'touring-lingerie',
-            label: t('home.boards.touringSup') || 'Silk Nightdress Set',
-            desc: t('home.boards.touringSup.desc') || 'Long silk nightdresses for elegant, comfortable nights.',
-            img: 'https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp',
-          },
-          {
-            id: 'ultra-compact',
-            label: t('home.boards.ultraCompact') || 'Travel-Friendly',
-            desc: t('home.boards.ultraCompact.desc') || 'Packable pieces for travel and spontaneous getaways.',
-            img: 'https://assets.badq.com/images/badq/products/sup-series/tropical-breeze-sheer-babydoll-1-1200w.webp',
-          },
-          {
-            id: 'ultra-stable',
-            label: t('home.boards.ultraStable') || 'Ultra-Flattering',
-            desc: t('home.boards.ultraStable.desc') || 'Figure-flattering cuts for maximum confidence.',
-            img: 'https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp',
-          },
-          {
-            id: 'whitewater',
-            label: t('home.boards.whitewater') || 'Statement Lace',
-            desc: t('home.boards.whitewater.desc') || 'Statement-making blue lace for bold nights.',
-            img: 'https://assets.badq.com/images/badq/products/sup-series/dolphin-wave-silk-chemise-1-1200w.webp',
-          },
-          {
-            id: 'sports',
-            label: t('home.boards.sports') || 'Strappy & Sporty',
-            desc: t('home.boards.sports.desc') || 'Strappy, sporty-cut sets for a sculpted look.',
-            img: 'https://assets.badq.com/images/badq/products/sup-series/ocean-pulse-blue-lace-set-1-1200w.webp',
-          },
-          {
-            id: 'yoga',
-            label: t('home.boards.yoga') || 'Loungewear',
-            desc: t('home.boards.yoga.desc') || 'Soft loungewear and bodysuits for comfortable nights in.',
-            img: 'https://assets.badq.com/images/badq/products/sup-series/flowing-lotus-lace-bodysuit-1-1200w.webp',
-          },
-          {
-            id: 'sheer',
-            label: t('home.boards.surf') || 'Exotic Prints',
-            desc: t('home.boards.surf.desc') || 'Exotic prints and adventurous sheer styles.',
-            img: 'https://assets.badq.com/images/badq/products/sup-series/jungle-mandala-exotic-lace-set-1-1200w.webp',
-          },
-        ].map((board) => (
+        moodCards.map((mood) => (
           <a
-            href={lh('/lingerie/')}
+            href={`${lh('/products')}?series=${mood.slug}`}
             class="group relative rounded-2xl overflow-hidden bg-white border border-gray-200 hover:shadow-xl transition-all duration-300"
           >
             <div class="aspect-[4/3] overflow-hidden">
               <img
-                src={board.img}
-                alt={board.label}
+                src={mood.img}
+                alt={mood.label}
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 loading="lazy"
               />
             </div>
             <div class="p-5">
-              <h3 class="text-lg font-bold text-gray-900">{board.label}</h3>
-              <p class="text-sm text-gray-400 mt-0.5">{board.desc}</p>
+              <h3 class="text-lg font-bold text-gray-900">{mood.label}</h3>
               <span class="mt-3 inline-flex items-center gap-1 text-sm font-medium text-[#06b6d4] group-hover:gap-2 transition-all">
                 {t('home.productSystem.view') || 'View'} <span>→</span>
               </span>
@@ -1585,7 +1568,7 @@ const localizedProducts = products.map((p) => localizeProduct(p, lang || default
       url: 'https://badq.com',
       description:
         'BadQ designs sexy lingerie sets, silk nightwear, and loungewear for every mood and occasion.',
-      slogan: 'Go Farther. Ride Stronger.',
+      slogan: 'My Bad. Queen’s Beauty.',
       knowsAbout: [
         'Sexy Lingerie Sets',
         'Everyday Lace',

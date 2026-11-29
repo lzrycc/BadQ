@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: Produkty
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Soupravy prádla
+          href: /lingerie-sets/
+        - text: Babydolly a noční košilky
+          href: /babydolls-slips/
+        - text: Teddy a body
+          href: /teddies-bodysuits/
+        - text: Hedvábné noční prádlo
+          href: /silk-nightwear/
+        - text: Podvazkové pásy a punčochy
+          href: /garters-hosiery/
+        - text: Body punčochy
+          href: /bodystockings/
+        - text: Doplňky a péče
+          href: /accessories/
+        - text: Zobrazit vše
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: Produkty
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Soupravy prádla
+          href: /lingerie-sets/
+        - text: Babydolly a noční košilky
+          href: /babydolls-slips/
+        - text: Teddy a body
+          href: /teddies-bodysuits/
+        - text: Hedvábné noční prádlo
+          href: /silk-nightwear/
+        - text: Podvazkové pásy a punčochy
+          href: /garters-hosiery/
+        - text: Body punčochy
+          href: /bodystockings/
+        - text: Doplňky a péče
+          href: /accessories/
+        - text: Zobrazit vše
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

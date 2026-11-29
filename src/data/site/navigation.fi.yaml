@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: Tuotteet
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Alusasusarjat
+          href: /lingerie-sets/
+        - text: Babydollit ja yöpaidat
+          href: /babydolls-slips/
+        - text: Teddyt ja bodyt
+          href: /teddies-bodysuits/
+        - text: Silkkiyöasut
+          href: /silk-nightwear/
+        - text: Sukanauhavyöt ja sukat
+          href: /garters-hosiery/
+        - text: Kokovartalosukkahousut
+          href: /bodystockings/
+        - text: Asusteet & hoito
+          href: /accessories/
+        - text: Näytä kaikki
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: Tuotteet
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Alusasusarjat
+          href: /lingerie-sets/
+        - text: Babydollit ja yöpaidat
+          href: /babydolls-slips/
+        - text: Teddyt ja bodyt
+          href: /teddies-bodysuits/
+        - text: Silkkiyöasut
+          href: /silk-nightwear/
+        - text: Sukanauhavyöt ja sukat
+          href: /garters-hosiery/
+        - text: Kokovartalosukkahousut
+          href: /bodystockings/
+        - text: Asusteet & hoito
+          href: /accessories/
+        - text: Näytä kaikki
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

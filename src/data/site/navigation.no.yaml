@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: Produkter
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Undertøyssett
+          href: /lingerie-sets/
+        - text: Babydolls & underkjoler
+          href: /babydolls-slips/
+        - text: Teddies & bodys
+          href: /teddies-bodysuits/
+        - text: Silke nattøy
+          href: /silk-nightwear/
+        - text: Strømpebærere & strømper
+          href: /garters-hosiery/
+        - text: Helkroppstrømper
+          href: /bodystockings/
+        - text: Tilbehør & pleie
+          href: /accessories/
+        - text: Se alle
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: Produkter
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Undertøyssett
+          href: /lingerie-sets/
+        - text: Babydolls & underkjoler
+          href: /babydolls-slips/
+        - text: Teddies & bodys
+          href: /teddies-bodysuits/
+        - text: Silke nattøy
+          href: /silk-nightwear/
+        - text: Strømpebærere & strømper
+          href: /garters-hosiery/
+        - text: Helkroppstrømper
+          href: /bodystockings/
+        - text: Tilbehør & pleie
+          href: /accessories/
+        - text: Se alle
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

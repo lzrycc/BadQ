@@ -3,10 +3,22 @@ header:
   links:
     - text: Tooted
       links:
-        - text: lingerie lauad
-          href: /lingerie/
-        - text: Tarvikud
-          href: /accessory/
+        - text: Aluspesu komplektid
+          href: /lingerie-sets/
+        - text: Babydollid ja öösärgid
+          href: /babydolls-slips/
+        - text: Teddyd ja bodysuitid
+          href: /teddies-bodysuits/
+        - text: Siidööriided
+          href: /silk-nightwear/
+        - text: Sukapaelad ja sukad
+          href: /garters-hosiery/
+        - text: Kehasukad
+          href: /bodystockings/
+        - text: Tarvikud ja hooldus
+          href: /accessories/
+        - text: Kuva kõik
+          href: /products/
     - text: Avastage BadQ
       links:
         - text: Miks BadQ
@@ -35,10 +47,22 @@ footer:
   links:
     - title: Tooted
       links:
-        - text: lingerie lauad
-          href: /lingerie/
-        - text: Tarvikud
-          href: /accessory/
+        - text: Aluspesu komplektid
+          href: /lingerie-sets/
+        - text: Babydollid ja öösärgid
+          href: /babydolls-slips/
+        - text: Teddyd ja bodysuitid
+          href: /teddies-bodysuits/
+        - text: Siidööriided
+          href: /silk-nightwear/
+        - text: Sukapaelad ja sukad
+          href: /garters-hosiery/
+        - text: Kehasukad
+          href: /bodystockings/
+        - text: Tarvikud ja hooldus
+          href: /accessories/
+        - text: Kuva kõik
+          href: /products/
     - title: Avastage BadQ
       links:
         - text: Miks BadQ

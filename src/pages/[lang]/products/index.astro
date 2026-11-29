@@ -42,9 +42,15 @@ const products = productsRaw.map((p) => {
     categoryLabel: (p.category && t('home.category.' + p.category.toLowerCase())) || p.categoryLabel,
   };
 });
-const rawCategory = (Astro.url?.searchParams?.get('category') ?? '') as 'accessory' | 'lingerie' | '';
-const activeCategory = rawCategory === 'accessory' || rawCategory === 'lingerie' ? rawCategory : null;
-const filteredProducts = activeCategory ? products.filter((p) => p.category === activeCategory) : products;
+const rawCategory = Astro.url?.searchParams?.get('category') ?? '';
+const activeCategory = categories.some((c) => c.slug === rawCategory) ? rawCategory : null;
+const rawSeries = Astro.url?.searchParams?.get('series') ?? '';
+const seriesSlugs = ['romance-honeymoon', 'bold-provocative', 'everyday-comfort', 'exotic-prints'];
+const activeSeries = seriesSlugs.includes(rawSeries) ? rawSeries : null;
+const filteredByCategory = activeCategory ? products.filter((p) => p.category === activeCategory) : products;
+const filteredProducts = activeSeries
+  ? filteredByCategory.filter((p) => p.series === activeSeries)
+  : filteredByCategory;
 const totalCount = products.length;
 const hidden = !isProductsEnabled() || !isProductsListEnabled();
 
@@ -99,6 +105,29 @@ const metadata = merge(
                 ]}
               >
                 {c.title} ({c.count})
+              </a>
+            ))}
+          </div>
+        </WidgetWrapper>
+      )
+    }
+
+    {
+      seriesSlugs.length > 0 && (
+        <WidgetWrapper containerClass="mb-10">
+          <div class="flex flex-wrap items-center justify-center gap-2">
+            <span class="text-sm font-medium text-gray-400 dark:text-slate-500">{t('product.shopByMood') || 'Mood'}:</span>
+            {seriesSlugs.map((s) => (
+              <a
+                href={`${withTrailingSlash(`/${lang}/products`)}?series=${encodeURIComponent(s)}`}
+                class:list={[
+                  'inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-medium border transition-colors',
+                  activeSeries === s
+                    ? 'bg-primary text-white border-primary dark:bg-blue-500 dark:border-blue-500'
+                    : 'bg-white dark:bg-slate-800 border-gray-200 dark:border-slate-700 text-default dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-700',
+                ]}
+              >
+                {t('home.series.' + s) || s.replace(/-/g, ' ')}
               </a>
             ))}
           </div>

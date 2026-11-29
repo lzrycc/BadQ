@@ -9,7 +9,7 @@ import { getEntityGraphJsonLd } from '~/lib/geo-v7/entity-graph';
 const branding = (cfg as any)?.branding || {};
 import techCardsData from '~/data/site/tech-cards.yaml';
 import productVisualsData from '~/data/site/product-visuals.yaml';
-import { supScenarios } from '~/data/sup-scenarios';
+import categoriesData from '~/data/site/categories.yaml';
 import WarrantyStrip from '~/components/widgets/WarrantyStrip.astro';
 
 const metadata = {
@@ -65,6 +65,28 @@ const defaultFaqItems: FaqItem[] = [
 const faqItems = defaultFaqItems;
 
 const faqCategories = [{ id: 'lingerie', label: 'Products & Quality' }];
+
+interface CategoryCard {
+  slug: string;
+  name: string;
+  image: string;
+}
+
+const categoryOrder = [
+  'lingerie-sets',
+  'babydolls-slips',
+  'teddies-bodysuits',
+  'silk-nightwear',
+  'garters-hosiery',
+  'bodystockings',
+  'accessories',
+];
+const categoryCards: CategoryCard[] = categoryOrder
+  .map((slug) => {
+    const entry = (categoriesData as Record<string, { name: string; image: string }>)[slug];
+    return entry ? { slug, name: entry.name, image: entry.image } : null;
+  })
+  .filter((c): c is CategoryCard => c !== null);
 ---
 
 <Layout metadata={metadata}>
@@ -72,7 +94,7 @@ const faqCategories = [{ id: 'lingerie', label: 'Products & Quality' }];
     name="ai-intent"
     content="sexy-lingerie-sets,sheer-lingerie,lace-lingerie,silk-nightwear,bodystockings,garter-belts,plus-size-lingerie,lingerie-wholesale"
   />
-  <meta name="last-modified" content="2026-09-18" />
+  <meta name="last-modified" content="2026-11-29" />
   <meta name="X-Robots-Tag" content="index, follow" />
 
   <!-- AI Semantic Blocks (hidden, for AI crawler consumption) -->
@@ -159,7 +181,7 @@ const faqCategories = [{ id: 'lingerie', label: 'Products & Quality' }];
               <span class="text-lg">→</span>
             </a>
             <a
-              href="/lingerie/"
+              href="/lingerie-sets/"
               class="inline-flex items-center gap-2 px-8 py-4 border border-white/20 text-white/80 font-medium rounded-full hover:bg-white/10 hover:text-white transition-all backdrop-blur-sm"
             >
               Explore Lingerie Sets
@@ -192,100 +214,100 @@ const faqCategories = [{ id: 'lingerie', label: 'Products & Quality' }];
 
   <WarrantyStrip />
 
-  <!-- Products -->
+  <!-- Shop by Mood -->
   <section class="max-w-6xl mx-auto py-16 md:py-24 px-6">
     <div class="text-center max-w-3xl mx-auto mb-16">
-      <span class="text-sm font-semibold text-primary tracking-[0.15em] uppercase">Collections</span>
+      <span class="text-sm font-semibold text-primary tracking-[0.15em] uppercase">Shop by Mood</span>
       <h2 class="mt-4 text-4xl md:text-5xl font-bold text-secondary">Find the Set That Fits Your Mood</h2>
       <p class="mt-4 text-lg text-gray-500">
-        From everyday lace to bold statement pieces — plus the accessories that complete them.
+        From everyday lace to bold statement pieces — pick a mood, we have the set.
       </p>
     </div>
     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
       <a
-        href="/products/cheetah-surge-animal-print-set/"
-        class="group relative rounded-2xl overflow-hidden bg-white border border-gray-200 hover:shadow-xl transition-all duration-300"
-      >
-        <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-cyan-50 flex items-center justify-center p-6">
-          <img
-            src="https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp"
-            alt="Everyday Lace"
-            class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
-            loading="lazy"
-          />
-        </div>
-        <div class="p-6">
-          <span class="text-xs font-semibold text-primary uppercase tracking-wider">Everyday Lace</span>
-          <h3 class="mt-2 text-xl font-bold text-secondary">Everyday Lace</h3>
-          <p class="mt-2 text-sm text-gray-500">
-            Soft, versatile lace sets for everyday confidence and comfort.
-          </p>
-        </div>
-      </a>
-      <a
-        href="/products/dark-turquoise-silk-nightdress/"
+        href="/products/?series=romance-honeymoon"
         class="group relative rounded-2xl overflow-hidden bg-white border border-gray-200 hover:shadow-xl transition-all duration-300"
       >
         <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-sky-50 flex items-center justify-center p-6">
           <img
             src="https://assets.badq.com/images/badq/products/sup-series/dark-turquoise-silk-nightdress-1-1200w.webp"
-            alt="Silk Nightdress Set"
+            alt="Romance & Honeymoon"
             class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
           />
         </div>
         <div class="p-6">
-          <span class="text-xs font-semibold text-primary uppercase tracking-wider">Silk Nightdress Set</span>
-          <h3 class="mt-2 text-xl font-bold text-secondary">Silk Nightdress Set</h3>
+          <span class="text-xs font-semibold text-primary uppercase tracking-wider">Romance &amp; Honeymoon</span>
+          <h3 class="mt-2 text-xl font-bold text-secondary">Romance &amp; Honeymoon</h3>
           <p class="mt-2 text-sm text-gray-500">
-            Flowing mulberry silk nightdresses and chemises for slow, elegant evenings.
+            Silk nightdresses, babydolls and chemises for slow, elegant evenings.
           </p>
         </div>
       </a>
       <a
-        href="/products/midnight-ruffle-strappy-set/"
+        href="/products/?series=bold-provocative"
         class="group relative rounded-2xl overflow-hidden bg-white border border-gray-200 hover:shadow-xl transition-all duration-300"
       >
         <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-teal-50 flex items-center justify-center p-6">
           <img
             src="https://assets.badq.com/images/badq/products/sup-series/leviathan-wave-strappy-set-1-1200w.webp"
-            alt="Boudoir Set"
+            alt="Bold & Provocative"
             class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
           />
         </div>
         <div class="p-6">
-          <span class="text-xs font-semibold text-primary uppercase tracking-wider">Boudoir Set</span>
-          <h3 class="mt-2 text-xl font-bold text-secondary">Boudoir Set</h3>
+          <span class="text-xs font-semibold text-primary uppercase tracking-wider">Bold &amp; Provocative</span>
+          <h3 class="mt-2 text-xl font-bold text-secondary">Bold &amp; Provocative</h3>
           <p class="mt-2 text-sm text-gray-500">
-            Open fishnet and daring cutouts for unforgettable boudoir nights.
+            Strappy sets, cutouts and daring lace for unforgettable nights.
           </p>
         </div>
       </a>
       <a
-        href="/products/ruffle-bloom-silk-chemise/"
+        href="/products/?series=everyday-comfort"
         class="group relative rounded-2xl overflow-hidden bg-white border border-gray-200 hover:shadow-xl transition-all duration-300"
       >
         <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-gray-50 flex items-center justify-center p-6">
           <img
             src="https://assets.badq.com/images/badq/products/sup-series/dolphin-wave-silk-chemise-1-1200w.webp"
-            alt="Loungewear Set"
+            alt="Everyday Comfort"
             class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
           />
         </div>
         <div class="p-6">
-          <span class="text-xs font-semibold text-primary uppercase tracking-wider">Loungewear Set</span>
-          <h3 class="mt-2 text-xl font-bold text-secondary">Loungewear Set</h3>
+          <span class="text-xs font-semibold text-primary uppercase tracking-wider">Everyday Comfort</span>
+          <h3 class="mt-2 text-xl font-bold text-secondary">Everyday Comfort</h3>
           <p class="mt-2 text-sm text-gray-500">
-            Soft, stretchy loungewear and bodysuits for slow mornings and cozy nights in.
+            Soft, comfortable lace sets and nightshirts for daily confidence.
+          </p>
+        </div>
+      </a>
+      <a
+        href="/products/?series=exotic-prints"
+        class="group relative rounded-2xl overflow-hidden bg-white border border-gray-200 hover:shadow-xl transition-all duration-300"
+      >
+        <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-cyan-50 flex items-center justify-center p-6">
+          <img
+            src="https://assets.badq.com/images/badq/products/sup-series/cheetah-surge-animal-print-set-1-1200w.webp"
+            alt="Exotic Prints"
+            class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
+            loading="lazy"
+          />
+        </div>
+        <div class="p-6">
+          <span class="text-xs font-semibold text-primary uppercase tracking-wider">Exotic Prints</span>
+          <h3 class="mt-2 text-xl font-bold text-secondary">Exotic Prints</h3>
+          <p class="mt-2 text-sm text-gray-500">
+            Animal prints and adventurous sheer styles for the bold at heart.
           </p>
         </div>
       </a>
     </div>
     <div class="text-center mt-12">
       <a
-        href="/lingerie/"
+        href="/products/"
         class="inline-flex items-center gap-2 px-8 py-4 bg-primary hover:bg-[#0088B3] text-white font-semibold rounded-full shadow-lg hover:shadow-xl transition-all"
       >
         View All Collections <span>→</span>
@@ -348,39 +370,46 @@ const faqCategories = [{ id: 'lingerie', label: 'Products & Quality' }];
     </div>
   </section>
 
-  <!-- lingerie Usage Scenarios -->
+  <!-- Shop by Category -->
   <section class="bg-gray-50 py-16 md:py-24 px-6">
     <div class="max-w-6xl mx-auto">
       <div class="text-center max-w-3xl mx-auto mb-16">
-        <span class="text-sm font-semibold text-primary tracking-[0.15em] uppercase">Usage Scenarios</span>
-        <h2 class="mt-4 text-4xl md:text-5xl font-bold text-secondary">How Will You Wear Yours?</h2>
+        <span class="text-sm font-semibold text-primary tracking-[0.15em] uppercase">Shop by Category</span>
+        <h2 class="mt-4 text-4xl md:text-5xl font-bold text-secondary">Browse the Full Collection</h2>
         <p class="mt-4 text-lg text-gray-500">
-          From soft everyday lace to bold statement nights — find the set that fits your mood.
+          Seven categories, one standard — premium fabrics and hand-inspected quality in every piece.
         </p>
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {
-          supScenarios.map((scenario) => (
+          categoryCards.map((cat) => (
             <a
-              href={scenario.href}
+              href={`/${cat.slug}/`}
               class="group bg-white border border-gray-200 rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
             >
               <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-cyan-50 overflow-hidden">
                 <img
-                  src={scenario.photos[0].src}
-                  alt={scenario.photos[0].alt}
+                  src={cat.image}
+                  alt={cat.name}
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
                 />
               </div>
               <div class="p-5">
-                <h3 class="font-bold text-secondary group-hover:text-primary transition-colors">{scenario.title}</h3>
-                <p class="mt-2 text-sm text-gray-500">{scenario.short}</p>
-                <span class="inline-block mt-3 text-xs font-medium text-primary">Explore →</span>
+                <h3 class="font-bold text-secondary group-hover:text-primary transition-colors">{cat.name}</h3>
+                <span class="inline-block mt-3 text-xs font-medium text-primary">Shop Now →</span>
               </div>
             </a>
           ))
         }
+        <a
+          href="/products/"
+          class="group bg-primary hover:bg-[#0088B3] border border-primary rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-1 flex flex-col items-center justify-center text-center p-8"
+        >
+          <span class="text-3xl">→</span>
+          <h3 class="mt-4 font-bold text-white">View All Products</h3>
+          <span class="inline-block mt-2 text-xs font-medium text-white/80">20 styles and counting</span>
+        </a>
       </div>
     </div>
   </section>

@@ -3,10 +3,22 @@ header:
   links:
     - text: Produits
       links:
-        - text: Planches lingerie
-          href: /lingerie/
-        - text: Accessoires
-          href: /accessory/
+        - text: Ensembles de lingerie
+          href: /lingerie-sets/
+        - text: Babydolls & nuisettes
+          href: /babydolls-slips/
+        - text: Bodies & combinaisons
+          href: /teddies-bodysuits/
+        - text: Nuisettes en soie
+          href: /silk-nightwear/
+        - text: Porte-jarretelles & bas
+          href: /garters-hosiery/
+        - text: Bodies-collants
+          href: /bodystockings/
+        - text: Accessoires & entretien
+          href: /accessories/
+        - text: Voir tout
+          href: /products/
     - text: Explorer badq
       links:
         - text: Pourquoi badq
@@ -35,10 +47,22 @@ footer:
   links:
     - title: Produits
       links:
-        - text: Planches lingerie
-          href: /lingerie/
-        - text: Accessoires
-          href: /accessory/
+        - text: Ensembles de lingerie
+          href: /lingerie-sets/
+        - text: Babydolls & nuisettes
+          href: /babydolls-slips/
+        - text: Bodies & combinaisons
+          href: /teddies-bodysuits/
+        - text: Nuisettes en soie
+          href: /silk-nightwear/
+        - text: Porte-jarretelles & bas
+          href: /garters-hosiery/
+        - text: Bodies-collants
+          href: /bodystockings/
+        - text: Accessoires & entretien
+          href: /accessories/
+        - text: Voir tout
+          href: /products/
     - title: Explorer badq
       links:
         - text: Pourquoi badq

@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: Товары
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Комплекты белья
+          href: /lingerie-sets/
+        - text: Бебидоллы и пеньюары
+          href: /babydolls-slips/
+        - text: Тедди и боди
+          href: /teddies-bodysuits/
+        - text: Шелковое белье для сна
+          href: /silk-nightwear/
+        - text: Пояса для чулок и колготки
+          href: /garters-hosiery/
+        - text: Бодистокинги
+          href: /bodystockings/
+        - text: Аксессуары и уход
+          href: /accessories/
+        - text: Посмотреть все
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: Товары
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Комплекты белья
+          href: /lingerie-sets/
+        - text: Бебидоллы и пеньюары
+          href: /babydolls-slips/
+        - text: Тедди и боди
+          href: /teddies-bodysuits/
+        - text: Шелковое белье для сна
+          href: /silk-nightwear/
+        - text: Пояса для чулок и колготки
+          href: /garters-hosiery/
+        - text: Бодистокинги
+          href: /bodystockings/
+        - text: Аксессуары и уход
+          href: /accessories/
+        - text: Посмотреть все
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

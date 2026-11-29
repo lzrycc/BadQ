@@ -105,9 +105,13 @@ const LANGUAGES: Record<string, string> = {
 };
 
 const CATEGORY_LABELS: Record<string, string> = {
-  INFLATABLE: 'Sheer Babydolls',
-  lingerie: 'Lingerie Sets',
-  ACCESSORY: 'Accessories',
+  'lingerie-sets': 'Lingerie Sets',
+  'babydolls-slips': 'Babydolls & Slips',
+  'teddies-bodysuits': 'Teddies & Bodysuits',
+  'silk-nightwear': 'Silk Nightwear',
+  'garters-hosiery': 'Garter Belts & Hosiery',
+  bodystockings: 'Bodystockings',
+  accessories: 'Accessories & Care',
 };
 
 function readSource(file: string): string | null {
@@ -244,7 +248,7 @@ function getProductLines(): string[] {
     const heading = lang === 'en' ? 'English' : `${langName}${prefix}`;
     lines.push(`\n### ${heading}\n`);
 
-    const categories = ['INFLATABLE', 'lingerie', 'ACCESSORY'];
+    const categories = Object.keys(CATEGORY_LABELS);
     for (const cat of categories) {
       const catProducts = products.filter((p) => p.category === cat);
       if (catProducts.length === 0) continue;

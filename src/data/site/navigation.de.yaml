@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: Produkte
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Dessous-Sets
+          href: /lingerie-sets/
+        - text: Babydolls & Slips
+          href: /babydolls-slips/
+        - text: Teddies & Bodys
+          href: /teddies-bodysuits/
+        - text: Seiden-Nachtwäsche
+          href: /silk-nightwear/
+        - text: Strapse & Strümpfe
+          href: /garters-hosiery/
+        - text: Bodystockings
+          href: /bodystockings/
+        - text: Accessoires & Pflege
+          href: /accessories/
+        - text: Alle anzeigen
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: Produkte
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Dessous-Sets
+          href: /lingerie-sets/
+        - text: Babydolls & Slips
+          href: /babydolls-slips/
+        - text: Teddies & Bodys
+          href: /teddies-bodysuits/
+        - text: Seiden-Nachtwäsche
+          href: /silk-nightwear/
+        - text: Strapse & Strümpfe
+          href: /garters-hosiery/
+        - text: Bodystockings
+          href: /bodystockings/
+        - text: Accessoires & Pflege
+          href: /accessories/
+        - text: Alle anzeigen
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

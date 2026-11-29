@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: Termékek
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Fehérneműszettek
+          href: /lingerie-sets/
+        - text: Babydoll és hálóing
+          href: /babydolls-slips/
+        - text: Teddy és body
+          href: /teddies-bodysuits/
+        - text: Selyem hálóruha
+          href: /silk-nightwear/
+        - text: Harisnyakötő és harisnya
+          href: /garters-hosiery/
+        - text: Testharisnya
+          href: /bodystockings/
+        - text: Kiegészítők és ápolás
+          href: /accessories/
+        - text: Összes megtekintése
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: Termékek
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Fehérneműszettek
+          href: /lingerie-sets/
+        - text: Babydoll és hálóing
+          href: /babydolls-slips/
+        - text: Teddy és body
+          href: /teddies-bodysuits/
+        - text: Selyem hálóruha
+          href: /silk-nightwear/
+        - text: Harisnyakötő és harisnya
+          href: /garters-hosiery/
+        - text: Testharisnya
+          href: /bodystockings/
+        - text: Kiegészítők és ápolás
+          href: /accessories/
+        - text: Összes megtekintése
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

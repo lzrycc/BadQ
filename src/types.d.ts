@@ -43,20 +43,16 @@ export interface Taxonomy {
   title: string;
 }
 
-export type ProductCategory = 'lingerie' | 'accessory';
+export type ProductCategory =
+  | 'lingerie-sets'
+  | 'babydolls-slips'
+  | 'teddies-bodysuits'
+  | 'silk-nightwear'
+  | 'garters-hosiery'
+  | 'bodystockings'
+  | 'accessories';
 
-export type ProductSeries =
-  | 'all-around'
-  | 'fishing'
-  | 'kids-teens'
-  | 'mini'
-  | 'multi-person'
-  | 'multi-purpose'
-  | 'race'
-  | 'surf'
-  | 'touring'
-  | 'whitewater'
-  | 'yoga';
+export type ProductSeries = 'romance-honeymoon' | 'bold-provocative' | 'everyday-comfort' | 'exotic-prints';
 
 export interface ProductSpec {
   label: string;

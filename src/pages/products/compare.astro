@@ -70,8 +70,8 @@ const accessoryRows: ComparisonRow[] = [
   { label: 'Rating', value: () => '-', rating: true },
 ];
 
-const boardProducts = products.filter((p) => p.category === 'lingerie');
-const accessoryProducts = products.filter((p) => p.category === 'accessory');
+const boardProducts = products.filter((p) => p.category !== 'accessories');
+const accessoryProducts = products.filter((p) => p.category === 'accessories');
 
 const images = new Map<string, ImageMetadata | string | undefined>();
 for (const p of products) {
@@ -87,7 +87,7 @@ for (const p of products) {
       Compare all badq products side by side. Find the right lingerie set or accessory for your needs.
     </p>
 
-    <h2 id="garter-lingerie sets" class="mt-14 text-2xl font-semibold text-gray-900">Lingerie Sets</h2>
+    <h2 id="lingerie" class="mt-14 text-2xl font-semibold text-gray-900">Lingerie</h2>
     <div class="mt-6 overflow-x-auto">
       <table class="w-full text-sm border-collapse">
         <thead>
@@ -252,10 +252,10 @@ for (const p of products) {
 
     <section class="sr-only" data-ai-block="definition" aria-hidden="true">
       <p>
-        badq product comparison tables covering {products.length} products: {boardProducts.length} lingerie sets and {
+        badq product comparison tables covering {products.length} products: {boardProducts.length} lingerie pieces and {
           accessoryProducts.length
         } accessories. Compare best-for audience, skill level, length, width, weight, max load, and material. Includes a size
-        guide call-to-action for lingerie set selection help.
+        guide call-to-action for lingerie selection help.
       </p>
     </section>
   </section>

@@ -5,22 +5,20 @@ import { APP_PRODUCTS } from 'astrowind:config';
 import { cleanSlug, PRODUCT_PERMALINK_PATTERN } from './permalinks';
 
 const PRODUCT_CATEGORY_LABELS: Record<ProductCategory, string> = {
-  lingerie: 'Lingerie Sets',
-  accessory: 'Accessories',
+  'lingerie-sets': 'Lingerie Sets',
+  'babydolls-slips': 'Babydolls & Slips',
+  'teddies-bodysuits': 'Teddies & Bodysuits',
+  'silk-nightwear': 'Silk Nightwear',
+  'garters-hosiery': 'Garter Belts & Hosiery',
+  bodystockings: 'Bodystockings',
+  accessories: 'Accessories & Care',
 };
 
 const PRODUCT_SERIES_LABELS: Record<ProductSeries, string> = {
-  'all-around': 'Everyday Lace',
-  fishing: 'Fishnet & Boudoir',
-  'kids-teens': 'Signature',
-  mini: 'Mini Sets',
-  'multi-person': 'Statement Pieces',
-  'multi-purpose': 'Versatile Styles',
-  race: 'Strappy Sets',
-  surf: 'Animal & Exotic Prints',
-  touring: 'Silk Nightwear',
-  whitewater: 'Bold Lace',
-  yoga: 'Bodysuits & Loungewear',
+  'romance-honeymoon': 'Romance & Honeymoon',
+  'bold-provocative': 'Bold & Provocative',
+  'everyday-comfort': 'Everyday Comfort',
+  'exotic-prints': 'Exotic Prints',
 };
 
 export const productCategoryLabels = PRODUCT_CATEGORY_LABELS;
@@ -188,6 +186,16 @@ export const findRelatedProducts = async (product: Product, max = 3): Promise<Ar
     .map((x) => x.p);
 };
 
+const CATEGORY_ORDER: ProductCategory[] = [
+  'lingerie-sets',
+  'babydolls-slips',
+  'teddies-bodysuits',
+  'silk-nightwear',
+  'garters-hosiery',
+  'bodystockings',
+  'accessories',
+];
+
 export const getProductCategories = async (): Promise<
   Array<{ slug: ProductCategory; title: string; count: number }>
 > => {
@@ -198,11 +206,13 @@ export const getProductCategories = async (): Promise<
       map.set(p.category, (map.get(p.category) ?? 0) + 1);
     }
   });
-  return Array.from(map.entries()).map(([slug, count]) => ({
-    slug,
-    title: PRODUCT_CATEGORY_LABELS[slug],
-    count,
-  }));
+  return Array.from(map.entries())
+    .sort((a, b) => CATEGORY_ORDER.indexOf(a[0]) - CATEGORY_ORDER.indexOf(b[0]))
+    .map(([slug, count]) => ({
+      slug,
+      title: PRODUCT_CATEGORY_LABELS[slug],
+      count,
+    }));
 };
 
 export const getProductSeries = async (): Promise<Array<{ slug: ProductSeries; title: string; count: number }>> => {
@@ -213,19 +223,7 @@ export const getProductSeries = async (): Promise<Array<{ slug: ProductSeries; t
       map.set(p.series, (map.get(p.series) ?? 0) + 1);
     }
   });
-  const order: ProductSeries[] = [
-    'all-around',
-    'surf',
-    'touring',
-    'race',
-    'whitewater',
-    'yoga',
-    'fishing',
-    'mini',
-    'kids-teens',
-    'multi-person',
-    'multi-purpose',
-  ];
+  const order: ProductSeries[] = ['romance-honeymoon', 'bold-provocative', 'everyday-comfort', 'exotic-prints'];
   return Array.from(map.entries())
     .sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0]))
     .map(([slug, count]) => ({
@@ -236,8 +234,13 @@ export const getProductSeries = async (): Promise<Array<{ slug: ProductSeries; t
 };
 
 export const CATEGORY_SLUG_TO_URL: Record<ProductCategory, string> = {
-  lingerie: 'lingerie',
-  accessory: 'accessory',
+  'lingerie-sets': 'lingerie-sets',
+  'babydolls-slips': 'babydolls-slips',
+  'teddies-bodysuits': 'teddies-bodysuits',
+  'silk-nightwear': 'silk-nightwear',
+  'garters-hosiery': 'garters-hosiery',
+  bodystockings: 'bodystockings',
+  accessories: 'accessories',
 };
 
 export const CATEGORY_URL_SET = new Set(Object.values(CATEGORY_SLUG_TO_URL));

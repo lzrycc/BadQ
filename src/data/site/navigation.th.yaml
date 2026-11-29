@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: สินค้า
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: ชุดชั้นใน
+          href: /lingerie-sets/
+        - text: บาบี้ดอลล์และชุดนอน
+          href: /babydolls-slips/
+        - text: เท็ดดี้และบอดี้สูท
+          href: /teddies-bodysuits/
+        - text: ชุดนอนผ้าไหม
+          href: /silk-nightwear/
+        - text: เข็มขัดรั้งถุงเท้าและถุงเท้า
+          href: /garters-hosiery/
+        - text: ถุงนุ่งทั้งตัว
+          href: /bodystockings/
+        - text: อุปกรณ์เสริมและการดูแล
+          href: /accessories/
+        - text: ดูทั้งหมด
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: สินค้า
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: ชุดชั้นใน
+          href: /lingerie-sets/
+        - text: บาบี้ดอลล์และชุดนอน
+          href: /babydolls-slips/
+        - text: เท็ดดี้และบอดี้สูท
+          href: /teddies-bodysuits/
+        - text: ชุดนอนผ้าไหม
+          href: /silk-nightwear/
+        - text: เข็มขัดรั้งถุงเท้าและถุงเท้า
+          href: /garters-hosiery/
+        - text: ถุงนุ่งทั้งตัว
+          href: /bodystockings/
+        - text: อุปกรณ์เสริมและการดูแล
+          href: /accessories/
+        - text: ดูทั้งหมด
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

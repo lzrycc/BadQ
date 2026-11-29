@@ -17,7 +17,8 @@ const headerData = {
       text: 'Products',
       links: [
         { text: 'All Products', href: getPermalink(PRODUCT_LIST) },
-        { text: 'Accessories', href: getPermalink('/accessory') },
+        { text: 'Lingerie Sets', href: getPermalink('/lingerie-sets') },
+        { text: 'Accessories', href: getPermalink('/accessories') },
       ],
     },
   ],
@@ -34,7 +35,8 @@ export const footerData = {
       title: 'Products',
       links: [
         { text: 'All Products', href: getPermalink(PRODUCT_LIST) },
-        { text: 'Accessories', href: getPermalink('/accessory') },
+        { text: 'Lingerie Sets', href: getPermalink('/lingerie-sets') },
+        { text: 'Accessories', href: getPermalink('/accessories') },
       ],
     },
   ],

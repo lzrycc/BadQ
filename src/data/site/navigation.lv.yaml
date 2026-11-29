@@ -3,10 +3,22 @@ header:
   links:
     - text: Produkti
       links:
-        - text: lingerie dēļi
-          href: /lingerie/
-        - text: Piederumi
-          href: /accessory/
+        - text: Veļas komplekti
+          href: /lingerie-sets/
+        - text: Babydoll un naktskrekli
+          href: /babydolls-slips/
+        - text: Teddy un bodiji
+          href: /teddies-bodysuits/
+        - text: Zīda nakasveļa
+          href: /silk-nightwear/
+        - text: Zeķu jostas un zeķes
+          href: /garters-hosiery/
+        - text: Bodystocking
+          href: /bodystockings/
+        - text: Aksesuāri un kopšana
+          href: /accessories/
+        - text: Skatīt visus
+          href: /products/
     - text: Atklājiet BadQ
       links:
         - text: Kāpēc BadQ
@@ -35,10 +47,22 @@ footer:
   links:
     - title: Produkti
       links:
-        - text: lingerie dēļi
-          href: /lingerie/
-        - text: Piederumi
-          href: /accessory/
+        - text: Veļas komplekti
+          href: /lingerie-sets/
+        - text: Babydoll un naktskrekli
+          href: /babydolls-slips/
+        - text: Teddy un bodiji
+          href: /teddies-bodysuits/
+        - text: Zīda nakasveļa
+          href: /silk-nightwear/
+        - text: Zeķu jostas un zeķes
+          href: /garters-hosiery/
+        - text: Bodystocking
+          href: /bodystockings/
+        - text: Aksesuāri un kopšana
+          href: /accessories/
+        - text: Skatīt visus
+          href: /products/
     - title: Atklājiet BadQ
       links:
         - text: Kāpēc BadQ

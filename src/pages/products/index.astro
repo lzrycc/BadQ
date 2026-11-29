@@ -17,27 +17,15 @@ import {
   productSeriesLabels,
 } from '~/utils/products';
 import { PRODUCT_LIST, getCanonical, getPermalink } from '~/utils/permalinks';
-import type { MetaData } from '~/types';
+import type { MetaData, ProductCategory, ProductSeries } from '~/types';
 
 const products = await getProducts();
 const categories = await getProductCategories();
 const seriesArr = await getProductSeries();
-const rawCategory = (Astro.url?.searchParams?.get('category') ?? '') as 'accessory' | 'lingerie' | '';
-const activeCategory = rawCategory === 'accessory' || rawCategory === 'lingerie' ? rawCategory : null;
-const rawSeries = (Astro.url?.searchParams?.get('series') ?? '') as
-  | 'all-around'
-  | 'fishing'
-  | 'kids-teens'
-  | 'mini'
-  | 'multi-person'
-  | 'multi-purpose'
-  | 'race'
-  | 'sheer'
-  | 'touring'
-  | 'whitewater'
-  | 'yoga'
-  | '';
-const activeSeries = seriesArr.some((s) => s.slug === rawSeries) ? rawSeries : null;
+const rawCategory = Astro.url?.searchParams?.get('category') ?? '';
+const activeCategory = categories.some((c) => c.slug === rawCategory) ? (rawCategory as ProductCategory) : null;
+const rawSeries = Astro.url?.searchParams?.get('series') ?? '';
+const activeSeries = seriesArr.some((s) => s.slug === rawSeries) ? (rawSeries as ProductSeries) : null;
 const filteredByCategory = activeCategory ? products.filter((p) => p.category === activeCategory) : products;
 const filteredProducts = activeSeries
   ? filteredByCategory.filter((p) => p.series === activeSeries)
@@ -53,8 +41,8 @@ const metadata = merge(
       ? `${activeSeriesTitle} Sexy Lingerie Sets | ${SITE.name}`
       : `Lingerie Products | ${SITE.name}`,
     description: activeSeriesTitle
-      ? `Browse the ${activeSeriesTitle} collection of sexy lingerie sets from ${SITE.name} – factory-direct craftsmanship with OEM/ODM manufacturing for intimate apparel partners.`
-      : `Browse the full ${SITE.name} product catalog — sexy lingerie sets and accessories. Country distribution and co-branding available for qualified intimate apparel partners.`,
+      ? `Shop the ${activeSeriesTitle} collection of sexy lingerie from ${SITE.name} — beautifully made, ready to wear, shipped discreetly.`
+      : `Shop the full ${SITE.name} catalog — sexy lingerie sets, silk nightwear and accessories. Discreet worldwide shipping.`,
     canonical: getCanonical(getPermalink(PRODUCT_LIST)),
     robots: { index: !hidden, follow: true },
     openGraph: { type: 'website' },

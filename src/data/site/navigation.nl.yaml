@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: Producten
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Lingerie-sets
+          href: /lingerie-sets/
+        - text: Babydolls & slips
+          href: /babydolls-slips/
+        - text: Teddies & bodys
+          href: /teddies-bodysuits/
+        - text: Zijden nachtkleding
+          href: /silk-nightwear/
+        - text: Kousenbanden & kousen
+          href: /garters-hosiery/
+        - text: Bodystockings
+          href: /bodystockings/
+        - text: Accessoires & verzorging
+          href: /accessories/
+        - text: Alles bekijken
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: Producten
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Lingerie-sets
+          href: /lingerie-sets/
+        - text: Babydolls & slips
+          href: /babydolls-slips/
+        - text: Teddies & bodys
+          href: /teddies-bodysuits/
+        - text: Zijden nachtkleding
+          href: /silk-nightwear/
+        - text: Kousenbanden & kousen
+          href: /garters-hosiery/
+        - text: Bodystockings
+          href: /bodystockings/
+        - text: Accessoires & verzorging
+          href: /accessories/
+        - text: Alles bekijken
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

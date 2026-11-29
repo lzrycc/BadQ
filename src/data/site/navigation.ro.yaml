@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: Produse
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Seturi de lenjerie
+          href: /lingerie-sets/
+        - text: Babydolls și cămăși de noapte
+          href: /babydolls-slips/
+        - text: Teddy și body-uri
+          href: /teddies-bodysuits/
+        - text: Lenjerie de noapte din mătase
+          href: /silk-nightwear/
+        - text: Jartiere și ciorapi
+          href: /garters-hosiery/
+        - text: Dresuri de corp
+          href: /bodystockings/
+        - text: Accesorii și îngrijire
+          href: /accessories/
+        - text: Vezi toate
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: Produse
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Seturi de lenjerie
+          href: /lingerie-sets/
+        - text: Babydolls și cămăși de noapte
+          href: /babydolls-slips/
+        - text: Teddy și body-uri
+          href: /teddies-bodysuits/
+        - text: Lenjerie de noapte din mătase
+          href: /silk-nightwear/
+        - text: Jartiere și ciorapi
+          href: /garters-hosiery/
+        - text: Dresuri de corp
+          href: /bodystockings/
+        - text: Accesorii și îngrijire
+          href: /accessories/
+        - text: Vezi toate
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

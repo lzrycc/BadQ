@@ -20,6 +20,63 @@ import type { MetaData } from '~/types';
 
 export const prerender = true;
 
+const CATEGORY_META: Record<string, { title: string; headline: string; intro: string; description: string }> = {
+  'lingerie-sets': {
+    title: 'Lingerie Sets — Lace Bra & Panty Sets',
+    headline: 'Lingerie Sets',
+    intro:
+      'Matching lace bra and panty sets in signature black, blush and jewel tones. Underwired lift, scalloped edges and gold-tone hardware — designed to be seen.',
+    description:
+      'Shop BadQ lingerie sets: premium lace bra and panty sets with silk-touch mesh, gold-tone hardware and sizes 32A–38DD. Discreet worldwide shipping.',
+  },
+  'babydolls-slips': {
+    title: 'Babydolls & Slips — Sheer Nightwear',
+    headline: 'Babydolls & Slips',
+    intro:
+      'Floaty babydolls, silk chemises and mesh slips that move with you. Romantic silhouettes for slow evenings and honeymoon nights.',
+    description:
+      'Shop BadQ babydolls and slips: sheer babydoll sets, silk chemises and mesh slip dresses in soft, romantic silhouettes. Discreet worldwide shipping.',
+  },
+  'teddies-bodysuits': {
+    title: 'Teddies & Bodysuits — One-Piece Lingerie',
+    headline: 'Teddies & Bodysuits',
+    intro:
+      'One-piece teddies and lace bodysuits with adjustable strapping and stretch-fit mesh. Sculpted lines, zero fuss.',
+    description:
+      'Shop BadQ teddies and bodysuits: one-piece lace bodysuits and adjustable strappy teddies with stretch-fit mesh. Discreet worldwide shipping.',
+  },
+  'silk-nightwear': {
+    title: 'Silk Nightwear — Satin & Silk Nightdresses',
+    headline: 'Silk Nightwear',
+    intro:
+      'Pure-touch silk and satin nightdresses and nightshirts. Cool against skin, elegant at breakfast, unmistakably BadQ.',
+    description:
+      'Shop BadQ silk nightwear: satin nightshirts and silk nightdresses in turquoise, ivory and classic black. Discreet worldwide shipping.',
+  },
+  'garters-hosiery': {
+    title: 'Garter Belts & Hosiery — Lace Garters & Stockings',
+    headline: 'Garter Belts & Hosiery',
+    intro:
+      'Lace garter belts, pro suspension sets and sheer stockings. The finishing layer that turns an outfit into a statement.',
+    description:
+      'Shop BadQ garter belts and hosiery: lace garter belts, stocking sets and sheer hosiery in black and jewel tones. Discreet worldwide shipping.',
+  },
+  bodystockings: {
+    title: 'Bodystockings — Open-Fishnet & Sheer Styles',
+    headline: 'Bodystockings',
+    intro: 'Head-to-toe fishnet and sheer bodystockings. One size, maximal drama, minimal effort.',
+    description:
+      'Shop BadQ bodystockings: open-fishnet and sheer all-in-one bodystockings for boudoir looks. Discreet worldwide shipping.',
+  },
+  accessories: {
+    title: 'Accessories & Care — Lingerie Care Kit',
+    headline: 'Accessories & Care',
+    intro: 'Everything that keeps your favorite pieces perfect: wash bags, delicate detergent and storage.',
+    description:
+      'Shop BadQ lingerie accessories: fabric care kits to keep lace, silk and mesh looking new. Discreet worldwide shipping.',
+  },
+};
+
 export async function getStaticPaths() {
   const categories = await getProductCategories();
   return categories.map((c) => ({
@@ -39,11 +96,17 @@ const categories = await getProductCategories();
 const filteredProducts = products.filter((p) => p.category === activeCategory);
 const totalCount = products.length;
 const hidden = !isProductsEnabled() || !isProductsListEnabled();
+const meta = CATEGORY_META[activeCategory] ?? {
+  title: (urlSlug || '').replace(/-/g, ' '),
+  headline: (urlSlug || '').replace(/-/g, ' '),
+  intro: 'Premium BadQ lingerie, designed in-house.',
+  description: 'Shop BadQ lingerie — premium lace, silk and mesh pieces with discreet worldwide shipping.',
+};
 
 const metadata = merge(
   {
-    title: `${activeCategory.toUpperCase()} — Sheer lingerie Products | ${SITE.name}`,
-    description: `Browse ${SITE.name} ${activeCategory} products — OEM/ODM available. Factory-direct pricing.`,
+    title: `${meta.title} | ${SITE.name}`,
+    description: meta.description,
     canonical: getCanonical(`/${urlSlug}`),
     robots: { index: !hidden, follow: true },
     openGraph: { type: 'website' },
@@ -53,15 +116,20 @@ const metadata = merge(
 ---
 
 <Layout metadata={metadata}>
-  <section class="px-4 md:px-6 py-12 sm:py-16 lg:py-20 mx-auto max-w-6xl">
+  <section class="px-4 md:px-6 pt-12 sm:pt-16 lg:pt-20 pb-8 mx-auto max-w-6xl">
     <header class="mb-8 md:mb-12 text-center max-w-3xl mx-auto">
-      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">Catalog</p>
-      <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading capitalize">
-        BadQ {urlSlug}
+      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">Shop by Category</p>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">
+        {meta.headline}
       </h1>
-      <p class="mt-3 md:mt-4 mx-auto text-xl text-gray-500 dark:text-slate-400 font-medium">
-        Premium {urlSlug} — built for life on the water.
+      <p class="mt-3 md:mt-4 mx-auto text-lg md:text-xl text-gray-500 dark:text-slate-400 font-medium">
+        {meta.intro}
       </p>
+      <ul class="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-gray-500 dark:text-slate-400">
+        <li class="inline-flex items-center gap-1.5"><Icon name="tabler:package" class="w-4 h-4" /> Discreet packaging</li>
+        <li class="inline-flex items-center gap-1.5"><Icon name="tabler:truck" class="w-4 h-4" /> Worldwide shipping</li>
+        <li class="inline-flex items-center gap-1.5"><Icon name="tabler:shield-check" class="w-4 h-4" /> Quality guaranteed</li>
+      </ul>
     </header>
 
     {
@@ -124,6 +192,6 @@ const metadata = merge(
   {filteredProducts.map((p) => <QuickViewModal productId={p.slug} />)}
 
   <section class="sr-only" data-ai-block="definition" aria-hidden="true">
-    <p>BadQ product catalog — {urlSlug} category.</p>
+    <p>BadQ product catalog — {meta.headline} category.</p>
   </section>
 </Layout>

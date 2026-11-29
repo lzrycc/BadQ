@@ -83,6 +83,7 @@ export const VALID_ICON_NAMES = new Set([
   "tabler:test-pipe",
   "tabler:tool",
   "tabler:trademark",
+  "tabler:truck",
   "tabler:truck-delivery",
   "tabler:user",
   "tabler:user-check",

@@ -1,7 +1,16 @@
+export type ProductCategorySlug =
+  | 'lingerie-sets'
+  | 'babydolls-slips'
+  | 'teddies-bodysuits'
+  | 'silk-nightwear'
+  | 'garters-hosiery'
+  | 'bodystockings'
+  | 'accessories';
+
 export interface ProductRecord {
   id: string;
   name: string;
-  category: 'lingerie' | 'ACCESSORY';
+  category: ProductCategorySlug;
   region: string[];
   skill: 'beginner' | 'intermediate' | 'advanced' | 'professional';
   environment: string[];
@@ -24,7 +33,7 @@ export const products: ProductRecord[] = [
   {
     id: 'classic-lace-garter-belt',
     name: 'Classic Lace Garter Belt',
-    category: 'ACCESSORY',
+    category: 'garters-hosiery',
     region: ['GLOBAL'],
     skill: 'beginner',
     environment: ['boudoir', 'special occasion'],
@@ -63,7 +72,7 @@ export const products: ProductRecord[] = [
   {
     id: 'garter-belt-stockings-pro-set',
     name: 'Garter Belt & Stockings Pro Set',
-    category: 'ACCESSORY',
+    category: 'garters-hosiery',
     region: ['GLOBAL'],
     skill: 'advanced',
     environment: ['boudoir', 'bedroom'],
@@ -103,7 +112,7 @@ export const products: ProductRecord[] = [
   {
     id: 'lingerie-care-kit',
     name: 'Lingerie Care Kit',
-    category: 'ACCESSORY',
+    category: 'accessories',
     region: ['GLOBAL'],
     skill: 'beginner',
     environment: ['care', 'storage'],
@@ -142,7 +151,7 @@ export const products: ProductRecord[] = [
   {
     id: 'black-luxury-underwear-set',
     name: 'Black Luxury Underwear Set',
-    category: 'lingerie',
+    category: 'lingerie-sets',
     region: ['GLOBAL'],
     skill: 'intermediate',
     environment: ['everyday', 'special occasion'],
@@ -182,7 +191,7 @@ export const products: ProductRecord[] = [
   {
     id: 'cheetah-surge-animal-print-set',
     name: 'Cheetah Surge Animal-Print Set',
-    category: 'lingerie',
+    category: 'lingerie-sets',
     region: ['GLOBAL'],
     skill: 'advanced',
     environment: ['boudoir', 'bedroom'],
@@ -222,7 +231,7 @@ export const products: ProductRecord[] = [
   {
     id: 'midnight-ruffle-strappy-set',
     name: 'Midnight Ruffle Strappy Set',
-    category: 'lingerie',
+    category: 'lingerie-sets',
     region: ['GLOBAL'],
     skill: 'advanced',
     environment: ['boudoir', 'special occasion'],
@@ -262,7 +271,7 @@ export const products: ProductRecord[] = [
   {
     id: 'medusa-glow-sheer-lace-set',
     name: 'Medusa Glow Sheer Lace Set',
-    category: 'lingerie',
+    category: 'lingerie-sets',
     region: ['GLOBAL'],
     skill: 'intermediate',
     environment: ['bedroom', 'boudoir'],
@@ -302,7 +311,7 @@ export const products: ProductRecord[] = [
   {
     id: 'sky-pulse-blue-lace-set',
     name: 'Sky Pulse Blue Lace Set',
-    category: 'lingerie',
+    category: 'lingerie-sets',
     region: ['GLOBAL'],
     skill: 'beginner',
     environment: ['everyday', 'bedroom'],
@@ -342,7 +351,7 @@ export const products: ProductRecord[] = [
   {
     id: 'dark-turquoise-silk-nightdress',
     name: 'Dark Turquoise Silk Nightdress',
-    category: 'lingerie',
+    category: 'silk-nightwear',
     region: ['GLOBAL'],
     skill: 'intermediate',
     environment: ['nightwear', 'bedroom'],
@@ -382,7 +391,7 @@ export const products: ProductRecord[] = [
   {
     id: 'ruffle-bloom-silk-chemise',
     name: 'Ruffle Bloom Silk Chemise',
-    category: 'lingerie',
+    category: 'babydolls-slips',
     region: ['GLOBAL'],
     skill: 'beginner',
     environment: ['nightwear', 'lounge'],
@@ -422,7 +431,7 @@ export const products: ProductRecord[] = [
   {
     id: 'flowing-lotus-lace-bodysuit',
     name: 'Flowing Lotus Lace Bodysuit',
-    category: 'lingerie',
+    category: 'teddies-bodysuits',
     region: ['GLOBAL'],
     skill: 'advanced',
     environment: ['boudoir', 'layering'],
@@ -462,7 +471,7 @@ export const products: ProductRecord[] = [
   {
     id: 'jungle-mandala-exotic-lace-set',
     name: 'Jungle Mandala Exotic Lace Set',
-    category: 'lingerie',
+    category: 'lingerie-sets',
     region: ['GLOBAL'],
     skill: 'advanced',
     environment: ['boudoir', 'bedroom'],
@@ -502,7 +511,7 @@ export const products: ProductRecord[] = [
   {
     id: 'soft-breeze-sheer-babydoll',
     name: 'Soft Breeze Sheer Babydoll',
-    category: 'lingerie',
+    category: 'babydolls-slips',
     region: ['GLOBAL'],
     skill: 'beginner',
     environment: ['nightwear', 'bedroom'],
@@ -542,7 +551,7 @@ export const products: ProductRecord[] = [
   {
     id: 'clean-lines-cutout-set',
     name: 'Clean Lines Cutout Set',
-    category: 'lingerie',
+    category: 'lingerie-sets',
     region: ['GLOBAL'],
     skill: 'professional',
     environment: ['boudoir', 'photoshoot'],
@@ -582,7 +591,7 @@ export const products: ProductRecord[] = [
   {
     id: 'flex-adjustable-strappy-teddy',
     name: 'Flex Adjustable Strappy Teddy',
-    category: 'lingerie',
+    category: 'teddies-bodysuits',
     region: ['GLOBAL'],
     skill: 'advanced',
     environment: ['boudoir', 'bedroom'],
@@ -622,7 +631,7 @@ export const products: ProductRecord[] = [
   {
     id: 'open-fishnet-bodystocking',
     name: 'Open-Fishnet Bodystocking',
-    category: 'lingerie',
+    category: 'bodystockings',
     region: ['GLOBAL'],
     skill: 'professional',
     environment: ['bedroom', 'boudoir'],
@@ -662,7 +671,7 @@ export const products: ProductRecord[] = [
   {
     id: 'mini-lace-bra-panty-set',
     name: 'Mini Lace Bra & Panty Set',
-    category: 'lingerie',
+    category: 'lingerie-sets',
     region: ['GLOBAL'],
     skill: 'beginner',
     environment: ['everyday', 'bedroom'],
@@ -702,7 +711,7 @@ export const products: ProductRecord[] = [
   {
     id: 'giant-bow-babydoll-set',
     name: 'Giant Bow Babydoll Set',
-    category: 'lingerie',
+    category: 'babydolls-slips',
     region: ['GLOBAL'],
     skill: 'intermediate',
     environment: ['nightwear', 'special occasion'],
@@ -742,7 +751,7 @@ export const products: ProductRecord[] = [
   {
     id: 'lure-mesh-slip-dress',
     name: 'Lure Mesh Slip Dress',
-    category: 'lingerie',
+    category: 'babydolls-slips',
     region: ['GLOBAL'],
     skill: 'intermediate',
     environment: ['nightwear', 'layering'],
@@ -782,7 +791,7 @@ export const products: ProductRecord[] = [
   {
     id: 'classic-satin-nightshirt',
     name: 'Classic Satin Nightshirt',
-    category: 'lingerie',
+    category: 'silk-nightwear',
     region: ['GLOBAL'],
     skill: 'beginner',
     environment: ['nightwear', 'lounge'],

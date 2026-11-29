@@ -3,10 +3,22 @@ header:
   links:
     - text: Izdelki
       links:
-        - text: lingerie deske
-          href: /lingerie/
-        - text: Dodatki
-          href: /accessory/
+        - text: Kompleti spodnjega perila
+          href: /lingerie-sets/
+        - text: Babydoll in nočne obleke
+          href: /babydolls-slips/
+        - text: Teddy in body
+          href: /teddies-bodysuits/
+        - text: Svilena nočna perila
+          href: /silk-nightwear/
+        - text: Pasovi za nogavice in nogavice
+          href: /garters-hosiery/
+        - text: Body nogavice
+          href: /bodystockings/
+        - text: Dodatki in nega
+          href: /accessories/
+        - text: Poglej vse
+          href: /products/
     - text: Raziščite BadQ
       links:
         - text: Zakaj BadQ
@@ -35,10 +47,22 @@ footer:
   links:
     - title: Izdelki
       links:
-        - text: lingerie deske
-          href: /lingerie/
-        - text: Dodatki
-          href: /accessory/
+        - text: Kompleti spodnjega perila
+          href: /lingerie-sets/
+        - text: Babydoll in nočne obleke
+          href: /babydolls-slips/
+        - text: Teddy in body
+          href: /teddies-bodysuits/
+        - text: Svilena nočna perila
+          href: /silk-nightwear/
+        - text: Pasovi za nogavice in nogavice
+          href: /garters-hosiery/
+        - text: Body nogavice
+          href: /bodystockings/
+        - text: Dodatki in nega
+          href: /accessories/
+        - text: Poglej vse
+          href: /products/
     - title: Raziščite BadQ
       links:
         - text: Zakaj BadQ

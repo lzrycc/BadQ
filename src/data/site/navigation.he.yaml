@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: מוצרים
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: סטים של הלבשה תחתונה
+          href: /lingerie-sets/
+        - text: בייבידול וכתונות לילה
+          href: /babydolls-slips/
+        - text: טדי ובודי
+          href: /teddies-bodysuits/
+        - text: בגדי לילה ממשי
+          href: /silk-nightwear/
+        - text: חגורות גרטר וגרביים
+          href: /garters-hosiery/
+        - text: בודיסטוקינג
+          href: /bodystockings/
+        - text: אביזרים וטיפול
+          href: /accessories/
+        - text: צפו בהכל
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: מוצרים
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: סטים של הלבשה תחתונה
+          href: /lingerie-sets/
+        - text: בייבידול וכתונות לילה
+          href: /babydolls-slips/
+        - text: טדי ובודי
+          href: /teddies-bodysuits/
+        - text: בגדי לילה ממשי
+          href: /silk-nightwear/
+        - text: חגורות גרטר וגרביים
+          href: /garters-hosiery/
+        - text: בודיסטוקינג
+          href: /bodystockings/
+        - text: אביזרים וטיפול
+          href: /accessories/
+        - text: צפו בהכל
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

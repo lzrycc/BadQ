@@ -3,10 +3,22 @@ header:
   links:
     - text: Produktai
       links:
-        - text: lingerie lentos
-          href: /lingerie/
-        - text: Priedai
-          href: /accessory/
+        - text: Apatinių rūbų rinkiniai
+          href: /lingerie-sets/
+        - text: Babydoll ir naktinukai
+          href: /babydolls-slips/
+        - text: Teddy ir kombinezonai
+          href: /teddies-bodysuits/
+        - text: Šilkiniai naktiniai
+          href: /silk-nightwear/
+        - text: Kojinių diržai ir kojinės
+          href: /garters-hosiery/
+        - text: Kūno kojinės
+          href: /bodystockings/
+        - text: Aksesuarai ir priežiūra
+          href: /accessories/
+        - text: Žiūrėti visus
+          href: /products/
     - text: Atraskite BadQ
       links:
         - text: Kodėl BadQ
@@ -35,10 +47,22 @@ footer:
   links:
     - title: Produktai
       links:
-        - text: lingerie lentos
-          href: /lingerie/
-        - text: Priedai
-          href: /accessory/
+        - text: Apatinių rūbų rinkiniai
+          href: /lingerie-sets/
+        - text: Babydoll ir naktinukai
+          href: /babydolls-slips/
+        - text: Teddy ir kombinezonai
+          href: /teddies-bodysuits/
+        - text: Šilkiniai naktiniai
+          href: /silk-nightwear/
+        - text: Kojinių diržai ir kojinės
+          href: /garters-hosiery/
+        - text: Kūno kojinės
+          href: /bodystockings/
+        - text: Aksesuarai ir priežiūra
+          href: /accessories/
+        - text: Žiūrėti visus
+          href: /products/
     - title: Atraskite BadQ
       links:
         - text: Kodėl BadQ

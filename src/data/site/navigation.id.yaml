@@ -1,12 +1,24 @@
 header:
   topBar: []
   links:
-    - text: Products
+    - text: Produk
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Set Lingerie
+          href: /lingerie-sets/
+        - text: Babydoll & Gaun Tidur
+          href: /babydolls-slips/
+        - text: Teddy & Bodysuit
+          href: /teddies-bodysuits/
+        - text: Pakaian Tidur Sutra
+          href: /silk-nightwear/
+        - text: Ikat Kaus Kaki & Stokin
+          href: /garters-hosiery/
+        - text: Bodystocking
+          href: /bodystockings/
+        - text: Aksesori & Perawatan
+          href: /accessories/
+        - text: Lihat Semua
+          href: /products/
     - text: Explore BadQ
       links:
         - text: Why BadQ
@@ -33,12 +45,24 @@ header:
       variant: primary
 footer:
   links:
-    - title: Products
+    - title: Produk
       links:
-        - text: lingerie Boards
-          href: /lingerie/
-        - text: Accessories
-          href: /accessory/
+        - text: Set Lingerie
+          href: /lingerie-sets/
+        - text: Babydoll & Gaun Tidur
+          href: /babydolls-slips/
+        - text: Teddy & Bodysuit
+          href: /teddies-bodysuits/
+        - text: Pakaian Tidur Sutra
+          href: /silk-nightwear/
+        - text: Ikat Kaus Kaki & Stokin
+          href: /garters-hosiery/
+        - text: Bodystocking
+          href: /bodystockings/
+        - text: Aksesori & Perawatan
+          href: /accessories/
+        - text: Lihat Semua
+          href: /products/
     - title: Explore BadQ
       links:
         - text: Why BadQ

@@ -3,10 +3,22 @@ header:
   links:
     - text: Производи
       links:
-        - text: lingerie даске
-          href: /lingerie/
-        - text: Опрема
-          href: /accessory/
+        - text: Комплети доњег рубља
+          href: /lingerie-sets/
+        - text: Бебидол и спавачице
+          href: /babydolls-slips/
+        - text: Теди и боди
+          href: /teddies-bodysuits/
+        - text: Свилено спаваће рубље
+          href: /silk-nightwear/
+        - text: Корсетни појасеви и чарапе
+          href: /garters-hosiery/
+        - text: Бодистокингс
+          href: /bodystockings/
+        - text: Аксесоари и нега
+          href: /accessories/
+        - text: Прикажи све
+          href: /products/
     - text: Откријте BadQ
       links:
         - text: Зашто BadQ
@@ -35,10 +47,22 @@ footer:
   links:
     - title: Производи
       links:
-        - text: lingerie даске
-          href: /lingerie/
-        - text: Опрема
-          href: /accessory/
+        - text: Комплети доњег рубља
+          href: /lingerie-sets/
+        - text: Бебидол и спавачице
+          href: /babydolls-slips/
+        - text: Теди и боди
+          href: /teddies-bodysuits/
+        - text: Свилено спаваће рубље
+          href: /silk-nightwear/
+        - text: Корсетни појасеви и чарапе
+          href: /garters-hosiery/
+        - text: Бодистокингс
+          href: /bodystockings/
+        - text: Аксесоари и нега
+          href: /accessories/
+        - text: Прикажи све
+          href: /products/
     - title: Откријте BadQ
       links:
         - text: Зашто BadQ
