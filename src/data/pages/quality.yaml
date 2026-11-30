@@ -22,25 +22,25 @@ stats:
 tests:
   - title: Fabric Strength Testing
     description: Fabric samples are subjected to tensile and tear testing beyond normal wear requirements. This verifies the strength and integrity of the material and seams, ensuring every piece withstands intended use without failure.
-    image: https://assets.badq.com/images/badq/factory/badq-pressure-testing-1200w.webp
+    image: https://assets.badq.com/images/badq/products/lingerie-care-kit-2-1200w.webp
   - title: Seam Strength Testing
     description: Seams are subjected to controlled stress testing to verify stitch density, seam strength, and elastic attachment. This assesses resistance to tearing and seam separation, demonstrating durability and longevity.
     image: https://assets.badq.com/images/badq/factory/badq-production-department-1200w.webp
   - title: Colorfastness Testing
     description: Fabric samples undergo wash, rub, and light fastness testing simulating years of wear and laundering, then are re-tested for color retention. This verifies fabrics resist fading, bleeding, and discoloration, keeping every piece beautiful wash after wash.
-    image: https://assets.badq.com/images/badq/factory/badq-uv-resistance-testing-1200w.webp
+    image: https://assets.badq.com/images/badq/products/midnight-ruffle-strappy-set-2-1200w.webp
   - title: Pilling & Abrasion Testing
     description: Material samples are rubbed against abrasive surfaces for a specified number of cycles under controlled pressure. This measures the fabric's ability to withstand wear and pilling, ensuring long-term beauty and comfort.
-    image: https://assets.badq.com/images/badq/factory/badq-pvc-material-testing-1200w.webp
+    image: https://assets.badq.com/images/badq/products/lure-mesh-slip-dress-2-1200w.webp
   - title: Stretch Recovery Testing
     description: Elastic fabrics and components are subjected to repeated cyclic loading to verify stretch recovery and shape retention. This prevents sagging and loss of fit, ensuring every piece keeps its shape wear after wear.
     image: https://assets.badq.com/images/badq/factory/badq-factory-exterior-1200w.webp
   - title: Support & Structure Testing
     description: Structured pieces are tested to verify boning, underwire, and panel construction deliver the intended support and silhouette. Every style's fit and support are verified before release.
-    image: https://assets.badq.com/images/badq/factory/badq-stock-boat-inventory-300w.webp
+    image: https://assets.badq.com/images/badq/products/medusa-glow-sheer-lace-set-2-1200w.webp
   - title: Hardware Durability Testing
     description: Clasps, hooks, sliders, and adjustable components are tested through repeated open-close cycles to verify they function smoothly and hold securely. Every hardware component passes function testing before approval.
-    image: https://assets.badq.com/images/badq/factory/badq-sup-manufacturing-1200w.webp
+    image: https://assets.badq.com/images/badq/products/midnight-cordelia-overbust-corset-2-1200w.webp
   - title: Fit & Wear Testing
     description: Every style is wear-tested on live models across the full size range to verify fit, comfort, and appearance on real bodies. Every style passes mandatory fit testing before production approval.
     image: https://assets.badq.com/images/badq/factory/badq-production-department-2-1200w.webp

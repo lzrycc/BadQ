@@ -20,11 +20,11 @@ const metadata = {
 };
 
 const defaultVisuals: Record<string, string> = {
-  'black-luxury-underwear-set': 'https://assets.badq.com/images/badq/products/sup-series/sup-jungle-mandala-app-1-1200w.webp',
+  'black-luxury-underwear-set': 'https://assets.badq.com/images/badq/products/blush-satin-wrap-dress-2-1200w.webp',
 
-  'classic-lace-garter-belt': 'https://assets.badq.com/images/badq/products/sup-series/sup-ocean-voyager-1-1200w.webp',
-  'garter-belt-stockings-pro-set': 'https://assets.badq.com/images/badq/products/sup-series/sup-ocean-voyager-2-1200w.webp',
-  'lingerie-care-kit': 'https://assets.badq.com/images/badq/products/badq-electric-pump-768w.webp',
+  'classic-lace-garter-belt': 'https://assets.badq.com/images/badq/products/cheetah-surge-animal-print-set-2-1200w.webp',
+  'garter-belt-stockings-pro-set': 'https://assets.badq.com/images/badq/products/classic-lace-garter-belt-2-1200w.webp',
+  'lingerie-care-kit': 'https://assets.badq.com/images/badq/products/velvet-waspie-waist-cincher-1-1200w.webp',
 };
 const rawVisuals = ((productVisualsData as any)?.visuals || []) as Array<{ id: string; image: string }>;
 const yamlVisuals = Object.fromEntries(rawVisuals.map((v) => [v.id, v.image]).filter(([, img]) => img));
@@ -145,7 +145,7 @@ const categoryCards: CategoryCard[] = categoryOrder
   <section class="relative min-h-screen flex items-center overflow-hidden bg-secondary">
     <div class="absolute inset-0">
       <img
-        src="https://assets.badq.com/images/badq/hero/lakeside-badq-1200w.webp"
+        src="https://assets.badq.com/images/badq/products/velvet-bow-mary-janes-1-1200w.webp"
         alt="BadQ sexy lingerie sets"
         class="w-full h-full object-cover opacity-65"
         style="object-position: center 40%;"
@@ -234,7 +234,7 @@ const categoryCards: CategoryCard[] = categoryOrder
       >
         <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-sky-50 flex items-center justify-center p-6">
           <img
-            src="https://assets.badq.com/images/badq/products/sup-series/sup-touring-1-1200w.webp"
+            src="https://assets.badq.com/images/badq/products/classic-satin-nightshirt-2-1200w.webp"
             alt="Romance & Honeymoon"
             class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
@@ -254,7 +254,7 @@ const categoryCards: CategoryCard[] = categoryOrder
       >
         <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-teal-50 flex items-center justify-center p-6">
           <img
-            src="https://assets.badq.com/images/badq/products/sup-series/sup-leviathan-wake-1-1200w.webp"
+            src="https://assets.badq.com/images/badq/products/celestial-balconette-bra-2-1200w.webp"
             alt="Bold & Provocative"
             class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
@@ -274,7 +274,7 @@ const categoryCards: CategoryCard[] = categoryOrder
       >
         <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-gray-50 flex items-center justify-center p-6">
           <img
-            src="https://assets.badq.com/images/badq/products/sup-series/sup-dolphin-wave-app-1-1200w.webp"
+            src="https://assets.badq.com/images/badq/products/black-luxury-underwear-set-2-1200w.webp"
             alt="Everyday Comfort"
             class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
@@ -294,7 +294,7 @@ const categoryCards: CategoryCard[] = categoryOrder
       >
         <div class="aspect-[4/3] bg-gradient-to-br from-blue-50 to-cyan-50 flex items-center justify-center p-6">
           <img
-            src="https://assets.badq.com/images/badq/products/sup-series/sup-cheetah-surge-1-1200w.webp"
+            src="https://assets.badq.com/images/badq/products/wicked-schoolgirl-set-1-1200w.webp"
             alt="Exotic Prints"
             class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
@@ -335,7 +335,7 @@ const categoryCards: CategoryCard[] = categoryOrder
           .map((p) => {
             const img =
               productVisuals[p.id] ||
-              'https://assets.badq.com/images/badq/products/sup-series/sup-jungle-mandala-app-1-1200w.webp';
+              'https://assets.badq.com/images/badq/products/blush-satin-wrap-dress-2-1200w.webp';
             return (
               <a
                 href={'/products/' + p.id + '/'}
@@ -436,7 +436,7 @@ const categoryCards: CategoryCard[] = categoryOrder
               <img
                 src={
                   card.image ||
-                  'https://assets.badq.com/images/badq/products/sup-series/sup-jungle-mandala-app-1-1200w.webp'
+                  'https://assets.badq.com/images/badq/products/blush-satin-wrap-dress-2-1200w.webp'
                 }
                 alt={card.title || 'badq technology'}
                 class="w-full h-full object-cover"
@@ -660,7 +660,7 @@ const categoryCards: CategoryCard[] = categoryOrder
         <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden text-center">
           <div
             class="h-32 bg-cover bg-center"
-            style="background-image: url('https://assets.badq.com/images/badq/use-cases/badq-professional-use-case-768w.webp')"
+            style="background-image: url('https://assets.badq.com/images/badq/products/clean-lines-cutout-set-2-1200w.webp')"
           >
           </div>
           <div class="p-6">

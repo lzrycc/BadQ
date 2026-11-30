@@ -1,4 +1,4 @@
-import { readFileSync, statSync } from 'node:fs';
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { globSync } from 'glob';
@@ -51,6 +51,16 @@ async function uploadFile(filePath, r2Key, contentType) {
       'Content-Type': contentType,
     },
     body: content,
+  });
+  const data = await res.json();
+  if (!data.success) throw new Error(JSON.stringify(data.errors));
+}
+
+async function deleteObject(r2Key) {
+  const url = `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/r2/buckets/${BUCKET}/objects/${encodeURIComponent(r2Key)}`;
+  const res = await fetch(url, {
+    method: 'DELETE',
+    headers: { Authorization: `Bearer ${API_TOKEN}` },
   });
   const data = await res.json();
   if (!data.success) throw new Error(JSON.stringify(data.errors));
@@ -130,6 +140,46 @@ async function main() {
   }
 
   console.log(`Uploaded ${uploaded} assets, ${skipped} already existed (skipped)`);
+
+  // Prune stale image variants: R2 keys under images/ ending in -Nw.webp whose
+  // source file no longer exists in the repo's public/images tree. This removes
+  // deleted photos (e.g. retired product lines) from the CDN bucket.
+  const REPO_PUBLIC = path.join(ROOT, 'public');
+  const stale = [];
+  for (const key of existing.keys()) {
+    if (!key.startsWith('images/')) continue;
+    const match = key.match(/^(.*)-\d+w\.webp$/);
+    if (!match) continue;
+    const sourcePath = path.join(REPO_PUBLIC, `${match[1]}.webp`);
+    if (!existsSync(sourcePath)) stale.push(key);
+  }
+  if (stale.length) {
+    console.log(`Pruning ${stale.length} stale image variants from R2...`);
+    const failed = [];
+    for (let i = 0; i < stale.length; i += 10) {
+      const batch = stale.slice(i, i + 10);
+      await Promise.all(
+        batch.map(async (key) => {
+          for (let attempt = 0; attempt < 2; attempt++) {
+            try {
+              await deleteObject(key);
+              return;
+            } catch (error) {
+              if (attempt === 1) {
+                console.warn(`  FAILED to prune ${key}: ${error.message}`);
+                failed.push(key);
+              }
+            }
+          }
+        })
+      );
+      process.stdout.write(`  pruned ${Math.min(i + 10, stale.length)}/${stale.length}\n`);
+    }
+    if (failed.length) {
+      throw new Error(`Failed to prune ${failed.length} stale R2 objects (e.g. ${failed[0]})`);
+    }
+    console.log(`Pruned ${stale.length} stale image variants from R2`);
+  }
 
   // data/* was force-reuploaded above; purge its edge cache so the 30-day
   // hard cache doesn't keep serving stale content after this deploy.

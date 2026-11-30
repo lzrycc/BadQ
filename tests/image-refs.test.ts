@@ -11,16 +11,16 @@ const manifest = manifestData as Record<string, { width: number; height: number;
 // Unit behaviour: manifest-driven width snapping
 // ---------------------------------------------------------------------------
 
-const SUP_BASE = 'https://assets.badq.com/images/badq/products/sup-series/sup-medusa-glow-1.webp';
-const SUP_1200 = 'https://assets.badq.com/images/badq/products/sup-series/sup-medusa-glow-1-1200w.webp';
+const SUP_BASE = 'https://assets.badq.com/images/badq/products/black-luxury-underwear-set-1.webp';
+const SUP_1200 = 'https://assets.badq.com/images/badq/products/black-luxury-underwear-set-1-1200w.webp';
 
 describe('manifest-driven responsive URLs', () => {
   it('snaps arbitrary request widths to an existing variant', () => {
     expect(responsiveImageSrc(SUP_1200, 432)).toBe(
-      'https://assets.badq.com/images/badq/products/sup-series/sup-medusa-glow-1-480w.webp'
+      'https://assets.badq.com/images/badq/products/black-luxury-underwear-set-1-480w.webp'
     );
     expect(responsiveImageSrc(SUP_BASE, 432)).toBe(
-      'https://assets.badq.com/images/badq/products/sup-series/sup-medusa-glow-1-480w.webp'
+      'https://assets.badq.com/images/badq/products/black-luxury-underwear-set-1-480w.webp'
     );
   });
 
@@ -42,9 +42,9 @@ describe('manifest-driven responsive URLs', () => {
   it('drops srcset widths that have no matching variant on the CDN', () => {
     expect(responsiveImageSrcset(SUP_1200)).toBe(
       [
-        'https://assets.badq.com/images/badq/products/sup-series/sup-medusa-glow-1-480w.webp 480w',
-        'https://assets.badq.com/images/badq/products/sup-series/sup-medusa-glow-1-768w.webp 768w',
-        'https://assets.badq.com/images/badq/products/sup-series/sup-medusa-glow-1-1200w.webp 1200w',
+        'https://assets.badq.com/images/badq/products/black-luxury-underwear-set-1-480w.webp 480w',
+        'https://assets.badq.com/images/badq/products/black-luxury-underwear-set-1-768w.webp 768w',
+        'https://assets.badq.com/images/badq/products/black-luxury-underwear-set-1-1200w.webp 1200w',
       ].join(', ')
     );
   });
